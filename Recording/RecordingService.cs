@@ -1,5 +1,7 @@
+using Dalamud.Game.Text.SeStringHandling;
 using Dalamud.Plugin.Services;
-using OmenTools.OmenService;
+using FFXIVClientStructs.FFXIV.Client.System.String;
+using FFXIVClientStructs.FFXIV.Client.UI;
 using Recorder.Capture;
 using Recorder.Diagnostics;
 using Recorder.Encoding;
@@ -859,7 +861,7 @@ internal sealed class RecordingService : IDisposable
     }
 #endif
 
-    private void ShowNvencDriverUpdateToast(bool throttle)
+    private unsafe void ShowNvencDriverUpdateToast(bool throttle)
     {
         long nowTicks = Stopwatch.GetTimestamp();
         long previousTicks = Volatile.Read(ref _lastNvencDriverToastTicks);
@@ -875,9 +877,16 @@ internal sealed class RecordingService : IDisposable
         {
             try
             {
-                NotifyHelper.ToastError(Loc.T("NvencDriver.ToastMessage"));
-                NotifyHelper.Instance().ChatError(Loc.T("NvencDriver.ChatMessage"));
-                ChatManager.Instance().SendMessage($"/e {Loc.T("NvencDriver.ChatMessage")}<se.1>");
+                string message = Loc.T("NvencDriver.ChatMessage");
+                Plugin.ToastGui.ShowError(Loc.T("NvencDriver.ToastMessage"));
+                Plugin.ChatGui.PrintError(new SeStringBuilder().AddUiForeground(message, 17).Build());
+
+                var uiModule = UIModule.Instance();
+                if (uiModule != null)
+                {
+                    using var command = new Utf8String($"/e {message}<se.1>");
+                    uiModule->ProcessChatBoxEntry(&command, (nint)(&command), false);
+                }
             }
             catch (Exception notifyEx)
             {
