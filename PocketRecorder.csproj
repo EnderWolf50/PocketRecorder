@@ -60,18 +60,11 @@
     <Content Include="$(NativeRecorderFfmpegRoot)\COPYING*" Condition="Exists('$(NativeRecorderFfmpegRoot)')" Link="licenses\FFmpeg\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(NativeRecorderFfmpegRoot)\BUILDINFO.txt" Condition="Exists('$(NativeRecorderFfmpegRoot)\BUILDINFO.txt')" Link="licenses\FFmpeg\BUILDINFO.txt" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="$(OneVplRuntimeDir)\..\..\..\vpl\license.txt" Condition="Exists('$(OneVplRuntimeDir)\..\..\..\vpl\license.txt')" Link="licenses\oneVPL\license.txt" CopyToOutputDirectory="PreserveNewest" />
-    <Compile Remove="OmenTools\**\*.cs" />
-    <EmbeddedResource Remove="OmenTools\**\*" />
-    <None Remove="OmenTools\**\*" />
   </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="DalamudPackager" Version="13.1.0" />
     <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <ProjectReference Include="OmenTools\OmenTools.csproj" />
   </ItemGroup>
 
   <ItemGroup>
