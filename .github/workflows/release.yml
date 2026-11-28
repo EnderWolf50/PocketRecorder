@@ -16,7 +16,7 @@ jobs:
         shell: pwsh
 
     env:
-      DALAMUD_HOME: ${{ github.workspace }}\lib
+      DALAMUD_HOME: ${{ github.workspace }}\obj\dalamud-api13\lib
       USE_MINIMAL_FFMPEG: true
       FFMPEG_REF: n8.1.2
       VIDEO_CODEC_SDK_12_URL: ${{ secrets.VIDEO_CODEC_SDK_12_URL || vars.VIDEO_CODEC_SDK_12_URL }}
@@ -57,6 +57,16 @@ jobs:
           $manifest | ConvertTo-Json -Depth 10 | Set-Content "PocketRecorder.json"
           Write-Host "Updated PocketRecorder.json"
 
+      - name: Checkout API 13 build references
+        uses: actions/checkout@v4
+        with:
+          repository: cycleapple/PocketRecorder
+          ref: dccd79ba1e3d8bf7a9d71ff765be6a4bf7f65da3
+          path: obj/dalamud-api13
+          sparse-checkout: /lib/*.dll
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+
       - name: Setup .NET 10
         uses: actions/setup-dotnet@v4
         with:
@@ -87,7 +97,7 @@ jobs:
             /p:AssemblyVersion="$version" `
             /p:FileVersion="$version" `
             /p:InformationalVersion="$version" `
-            /p:DALAMUD_HOME="${{ github.workspace }}\lib" `
+            /p:DALAMUD_HOME="$env:DALAMUD_HOME" `
             /p:NativeRecorderFfmpegRoot="$env:NATIVE_RECORDER_FFMPEG_ROOT" `
             /p:NativeRecorderAutoBuild=false
 
@@ -140,7 +150,7 @@ jobs:
           if (-not (Test-Path $outputDir)) {
             throw "Build output directory not found: $outputDir"
           }
-          Compress-Archive -Path "$outputDir\*" -DestinationPath "latest.zip" -Force
+          Copy-Item -LiteralPath "$outputDir\PocketRecorder\latest.zip" -Destination "latest.zip" -Force -ErrorAction Stop
           if (-not (Test-Path "latest.zip")) { throw "latest.zip was not created!" }
           Write-Host "latest.zip created: $(Get-Item latest.zip | Select-Object Length)"
 
