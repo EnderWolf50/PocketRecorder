@@ -9,7 +9,7 @@
   "TestingAssemblyVersion": "1.0.5.25",
   "RepoUrl": "https://github.com/kanyeishere/PocketRecorder",
   "ApplicableVersion": "any",
-  "DalamudApiLevel": 15,
+  "DalamudApiLevel": 13,
   "LoadRequiredState": 0,
   "LoadSync": false,
   "LoadPriority": 0,
