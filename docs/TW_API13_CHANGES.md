@@ -13,12 +13,12 @@
 - `937ee44`, `Plugin.cs` and `Windows/FloatingRecordWindow.cs`. Resolve the same floating-button textures through Dalamud's injected texture provider.
 - `34768e9`, `Plugin.cs` and `Recording/RecordingService.cs`. Preserve the NVENC error toast, colored chat error and audible `/e ...<se.1>` message through the injected Dalamud services and the Taiwan ClientStructs chat entry point. Keep the framework-thread dispatch and throttle.
 - `6e94ade`, `Plugin.cs`, `PocketRecorder.csproj`, `PocketRecorder.sln`, `.gitmodules` and `OmenTools`. Remove the dependency and its eager startup after replacing PocketRecorder's uses. The exact upstream pin was `fcdd18f586cb38819b392cb1ef2fbe23a7ddeff2`. The historical OmenTools `API13` tip `4b2af073b7450af17808fbb1a7813d3319aa2c07` successfully compiled against Taiwan Dalamud 13.0.0.16, but its scan found one missing packet opcode pattern among 72 declarations. Its service APIs also predate the ones PocketRecorder uses, including instance textures and the current helper namespaces. There are no remaining submodules.
-- `505b6e8`, `.github/workflows/build.yml` and `.github/workflows/release.yml`. Fetch only the build-reference DLLs from cycleapple's immutable `dccd79b` commit for CI. Use the standard Packager ZIP in the tag workflow. A local sparse checkout and managed build against those exact 13.0.0.6 references passed.
 
 ### Reference changes omitted
 
 - Localization and defaults from `dccd79b` and locale validation from `8ffb4dc`. Upstream's manifest text, command help, locale resources and language defaults are retained.
-- Reference version bumps, release notes, repository metadata and custom packaging scripts. The source tree retains its upstream host DLLs and CI obtains the pinned reference DLLs at build time. The installation ZIP contains the plugin's runtime dependencies and excludes host DLLs.
+- Reference version bumps, release notes, repository metadata and custom packaging scripts. The source tree retains its upstream host DLLs. The installation ZIP contains the plugin's runtime dependencies and excludes host DLLs.
+- CI: `505b6e8` made the GitHub workflows fetch the build-reference DLLs from cycleapple's `dccd79b`; `fffa381` reverted it on 2026-11-29 to keep upstream's workflows. Upstream's `PR Build Check` therefore fails on this branch (its run for `fffa381` failed). Releases do not depend on it: `scripts/publish.py` in the home repo uploads a local build under an `api13-v*` tag, and upstream's release workflow runs only on `v*` tags.
 - Fixes already represented upstream, as paired by `git range-diff`: `1422f72` with `caffd31` for the stale VC++ runtime, `3b6442c` with `3db65ba` for the ReShade Present lifecycle, and `0f70c6b` with `cf0ebcf` for post-ImGui overlay capture. The base also contains the adapter LUID and FFmpeg argument fix.
 - Reference-only behavior: deferred capture retirement and overlay guidance (`720e097`), restoring the overlay command (`cc5907b`), and live queued swap-chain resolution plus overlay propagation (`47a0023`). The base already contains the overlay command and preference propagation. Reflection confirmed that Taiwan's `UiBuilder` exposes the manager and `RunAfterImGuiRender(Action)` used by the existing upstream scheduler.
 
@@ -36,12 +36,12 @@ dotnet build PocketRecorder.csproj -c Release --no-restore "-p:DalamudLibPath=$l
 
 The native project uses the upstream v143 C++ toolset and links Windows and codec libraries. The native dependency script writes a gitignored props file and selects the same minimal FFmpeg distribution as upstream CI. The managed project has no lockfile. Build the project after preparing the native dependencies.
 
-Last verified on 2026-11-28 at `505b6e85b204e19a60e490fe7fd085b1bed13b5e`. The maintenance docs leave that build's source unchanged.
+Last verified on 2026-11-29 at `fffa381e9fa87d2e1538440bf0eccee5eb19cd30`, through `scripts/build_plugins.py` in the home repo. The maintenance docs leave that build's source unchanged.
 
 - Managed Release build completed with zero warnings and zero errors against Dalamud `13.0.0.16`. The native Release DLL built with the upstream dependency setup and existing C++ warnings.
-- `bin/Release/PocketRecorder/latest.zip` contains a manifest with `DalamudApiLevel` 13 and `AssemblyVersion` 1.0.5.25. SHA-256 `ffd365edba07a3d953af2d0a206ebbc50452d620c255c4e8dfa7380bc376f9fa`.
+- `bin/Release/PocketRecorder/latest.zip` contains a manifest with `DalamudApiLevel` 13 and `AssemblyVersion` 1.0.5.25, the DLL's version. The published package, `.local/packages/PocketRecorder/latest.zip` in the home repo, carries 1.0.5.2501 in its manifest (Taiwan patch 1; see the home repo's `AGENTS.md`, Registry). SHA-256 `bad2758380fc49a426886caf98fad462eca3fe7a547a252b2ffdc8a6d4839299`.
 - Verified the package contains the built native DLL, shared FFmpeg libraries, oneVPL, NAudio and all three star textures. Packager emits the listing icon alongside the ZIP. Host assemblies and private VC++ runtime DLLs are absent from the ZIP.
-- The home registry build script needs a PocketRecorder entry to run. The manual commands require the native dependency preparation above and no extra registry build properties.
+- The manual commands require the native dependency preparation above and no extra registry build properties.
 
 ## Runtime verification
 
