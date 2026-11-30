@@ -1094,8 +1094,8 @@ b74c302c96	Plugin.cs	493	translate	P0	[Pocket Recorder] {0}
 48a983856b	Plugin.cs	501	translate	P1	Cmd.HelpLine4			
 e5b6bfd71e	Plugin.cs	502	translate	P1	Cmd.HelpLine5			
 59939074c7	Plugin.cs	503	translate	P1	Cmd.HelpLine6			
-125a8831db	PocketRecorder.json	4	hardcoded	P0	一键录制 FFXIV 音画，支持倒计时自动开录。			
-1b52cd5377	PocketRecorder.json	5	hardcoded	P0	通过 D3D11 捕获游戏画面，可选择显卡原生录制或 FFmpeg 录制。支持悬浮录制按钮、命令控制、可调 FPS/码率。支持倒计时自动录制，灭团、切换区域或登出会自动停录并保存。			
+dcd81ce062	PocketRecorder.json	4	hardcoded	P0	一鍵錄製 FFXIV 影音，支援倒數計時自動開始錄製。			
+0cd5bccee6	PocketRecorder.json	5	hardcoded	P0	透過 D3D11 擷取遊戲畫面，可選擇顯示卡原生錄製或 FFmpeg 錄製。支援懸浮錄製按鈕、指令控制、可調整 FPS／位元率。支援倒數計時自動錄製，團滅、切換區域或登出時會自動停止錄製並儲存。			
 4e1e1aae74	Recording/AutoDutyRecordingService.cs	16	parser	-	[{0}]+			
 ba799c5911	Recording/AutoDutyRecordingService.cs	53	translate	P1	AutoDuty.Recording			
 aba36e4352	Recording/AutoDutyRecordingService.cs	55	translate	P1	AutoDuty.Waiting			
