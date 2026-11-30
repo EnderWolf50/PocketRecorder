@@ -13,6 +13,7 @@
 - `937ee44`, `Plugin.cs` and `Windows/FloatingRecordWindow.cs`. Resolve the same floating-button textures through Dalamud's injected texture provider.
 - `34768e9`, `Plugin.cs` and `Recording/RecordingService.cs`. Preserve the NVENC error toast, colored chat error and audible `/e ...<se.1>` message through the injected Dalamud services and the Taiwan ClientStructs chat entry point. Keep the framework-thread dispatch and throttle.
 - `6e94ade`, `Plugin.cs`, `PocketRecorder.csproj`, `PocketRecorder.sln`, `.gitmodules` and `OmenTools`. Remove the dependency and its eager startup after replacing PocketRecorder's uses. The exact upstream pin was `fcdd18f586cb38819b392cb1ef2fbe23a7ddeff2`. The historical OmenTools `API13` tip `4b2af073b7450af17808fbb1a7813d3319aa2c07` successfully compiled against Taiwan Dalamud 13.0.0.16, but its scan found one missing packet opcode pattern among 72 declarations. Its service APIs also predate the ones PocketRecorder uses, including instance textures and the current helper namespaces. There are no remaining submodules.
+- Traditional Chinese for Taiwan, `Localization/Loc.cs` and `Localization/locales/zh-TW.json`. Upstream's own locale mechanism is kept; no catalog is added. `Auto` now also maps Dalamud's `UiLanguage` `tw` to `zh-TW` (it matched only `zh-tw`, so the Taiwan client fell back to English). 47 upstream `zh-TW` values are corrected to Taiwan usage, the glossary rendering of overlay (覆蓋層), Dalamud instead of 衛月, or a literal rendering of the English; every key was already present. `docs/zh-TW-inventory.tsv` records the inventory. The manifest stays upstream's Simplified Chinese text (see below).
 
 ### Reference changes omitted
 
@@ -56,6 +57,7 @@ Pending on the Taiwan client:
 - Start from a real duty countdown, check the duty name in the filename, and test stopping on wipe, territory change and logout.
 - Compare overlay-on and overlay-off output with and without ReShade, including repeated start and stop.
 - Confirm the NVENC driver warning shows the toast and colored chat error and plays its notification sound.
+- With Dalamud's language `tw` and the plugin language on Auto, check that the settings window, floating button, recording list and chat messages show Traditional Chinese; after switching Dalamud to English, check they show English.
 
 ## Rebase policy
 

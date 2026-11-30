@@ -1,0 +1,1630 @@
+id	file	line	state	priority	en	terms	zh	note
+1f8051a8eb	Capture/AudioCaptureService.cs	24	review	-	VAD\\Process_Loopback			
+d2e24632e8	Capture/AudioCaptureService.cs	74	review	-	not-finalized			
+392f8b0b80	Capture/AudioCaptureService.cs	100	review	-	Recorder-AudioCapture			
+0dc64e071a	Capture/AudioCaptureService.cs	124	review	-	[Audio] Starting capture mode={0}, microphone={1}, targetProcessId={2}...			
+d80c17e0f1	Capture/AudioCaptureService.cs	144	review	-	[Audio] NAudio initialization failed: {0}			
+a2d4835138	Capture/AudioCaptureService.cs	186	review	-	[Audio] Capture thread exiting.			
+eeb8b50b87	Capture/AudioCaptureService.cs	202	review	-	[Audio] System WaveFormat: {0}Hz, {1}ch, {2}bit, encoding={3}, float={4}			
+20b69b23e7	Capture/AudioCaptureService.cs	203	log	-	[Audio] BlockAlign={0}, AvgBytesPerSec={1}			
+fdbfa8e4b3	Capture/AudioCaptureService.cs	211	log	-	[Audio] Starting system loopback recording...			
+36439c4269	Capture/AudioCaptureService.cs	213	log	-	[Audio] System loopback recording started successfully.			
+9c98abf444	Capture/AudioCaptureService.cs	244	review	-	[Audio] Game process loopback ready for microphone mix: pid={0}, {1}Hz, {2}ch float.			
+4b2fe6d678	Capture/AudioCaptureService.cs	249	review	-	[Audio] Game audio could not start: {0}			
+d5a69aade8	Capture/AudioCaptureService.cs	265	review	-	[Audio] Mixed capture initialized: playback={0}, microphone={1}, 			
+a5742a4b12	Capture/AudioCaptureService.cs	266	review	-	format={0}Hz {1}ch {2}bit float.			
+620799b364	Capture/AudioCaptureService.cs	304	review	-	[Audio] Mixer clock fell behind; resynchronizing packet cadence.			
+962dfda79e	Capture/AudioCaptureService.cs	324	review	-	[Audio] Default microphone started: format={0}Hz {1}ch float.			
+3185943deb	Capture/AudioCaptureService.cs	329	review	-	[Audio] Default microphone could not start: {0}			
+cce8da354d	Capture/AudioCaptureService.cs	352	review	-	[Audio] System loopback ready for microphone mix: format={0}Hz {1}ch float.			
+433381f3e2	Capture/AudioCaptureService.cs	357	review	-	[Audio] System audio could not start: {0}			
+a19bc0f5c6	Capture/AudioCaptureService.cs	369	review	-	麦克风和回放音频都无法启动。麦克风: {0}; 回放: {1}			
+441eab63bb	Capture/AudioCaptureService.cs	371	review	-	默认麦克风无法启动: {0}			
+21053024ce	Capture/AudioCaptureService.cs	373	review	-	回放音频无法启动: {0}			
+b5bd0bbf79	Capture/AudioCaptureService.cs	374	review	-	没有可用的音频来源。			
+4ff33ba9c2	Capture/AudioCaptureService.cs	451	review	-	[Audio] Game process loopback: pid={0}, {1}Hz, {2}ch, {3}bit, bufferFrames={4}			
+c2b2c9eb93	Capture/AudioCaptureService.cs	456	log	-	[Audio] Game process loopback recording started successfully.			
+6a131256ad	Capture/AudioCaptureService.cs	468	log	-	无法确定游戏进程 ID。			
+13062dd3b2	Capture/AudioCaptureService.cs	591	review	-	not-finalized			
+2dd0578683	Capture/AudioCaptureService.cs	680	review	-	no-audio-packets			
+79cf6139bf	Capture/AudioCaptureService.cs	682	review	-	invalid-samples			
+347b3f82ce	Capture/AudioCaptureService.cs	684	review	-	all-silent			
+e9e8141458	Capture/AudioCaptureService.cs	686	review	-	discontinuity			
+6dd174e704	Capture/AudioCaptureService.cs	687	review	-	ok			
+71f7379bc7	Capture/AudioCaptureService.cs	689	review	-	signalHealth={0}, packets={1}, sampleValues={2}, 			
+4c428f05d2	Capture/AudioCaptureService.cs	690	review	-	rms={0:0.000000}, peak={1:0.000000}, silentPackets={2}, 			
+147e261b9f	Capture/AudioCaptureService.cs	691	review	-	clippedValues={0}, invalidValues={1}, 			
+da7fca7a25	Capture/AudioCaptureService.cs	692	review	-	wasapiSilentBuffers={0}, 			
+14e225fb27	Capture/AudioCaptureService.cs	693	review	-	wasapiDiscontinuities={0}, wasapiTimestampErrors={1}			
+3ef4245fc4	Capture/AudioCaptureService.cs	695	review	-	, mixPlaybackActive={0}, mixMicrophoneActive={1}, 			
+bf186da5d2	Capture/AudioCaptureService.cs	696	review	-	mixPlaybackDroppedValues={0}, mixMicrophoneDroppedValues={1}, 			
+5998ef6971	Capture/AudioCaptureService.cs	697	review	-	mixPlaybackMissingValues={0}, mixMicrophoneMissingValues={1}			
+ab5285c584	Capture/AudioCaptureService.cs	700	review	-	[Audio] Signal diagnostics: {0}			
+195e070f72	Capture/AudioCaptureService.cs	701	review	-	Audio			
+7f8bcea3c8	Capture/AudioCaptureService.cs	701	review	-	signal diagnostics: {0}			
+d05820919c	Capture/AudioCaptureService.cs	708	review	-	[Audio] Recording stopped with exception: {0}			
+0a22a084b9	Capture/AudioCaptureService.cs	712	review	-	[Audio] Recording stopped normally.			
+a8ad1d349a	Capture/AudioCaptureService.cs	863	preserve	-	Mmdevapi.dll			
+4103186c7a	Capture/AudioCaptureService.cs	882	log	-	ActivateAudioInterfaceAsync failed.			
+8a67a14a80	Capture/AudioCaptureService.cs	893	review	-	94ea2b94-e9cc-49e0-c0ff-ee64ca8f5b90			
+fa426e5f25	Capture/D3D11InteropHelpers.cs	29	review	-	swapchain pointer is null			
+dad61471f2	Capture/D3D11InteropHelpers.cs	41	review	-	IDXGISwapChain::GetDevice(ID3D11Device) failed: 0x{0:X8}			
+2a5c4dbb72	Capture/D3D11InteropHelpers.cs	56	review	-	D3D11 device pointer is null			
+b6aee52c81	Capture/D3D11InteropHelpers.cs	62	review	-	ID3D11Device::QueryInterface(IDXGIDevice) failed			
+b7064ed010	Capture/D3D11InteropHelpers.cs	76	review	-	IDXGIDevice::GetAdapter failed: 0x{0:X8}			
+edf4af12a0	Capture/D3D11InteropHelpers.cs	88	review	-	IDXGIAdapter::GetDesc failed: 0x{0:X8}			
+6bf74187af	Capture/D3D11InteropHelpers.cs	109	review	-	Could not resolve the game D3D11 device through its adapter LUID: {0}			
+0174e3620e	Capture/D3D11InteropHelpers.cs	163	review	-	ID3D11Texture2D::QueryInterface(IDXGIResource1) failed			
+8cec635c72	Capture/D3D11InteropHelpers.cs	181	review	-	IDXGIResource1::CreateSharedHandle failed: 0x{0:X8}			
+86ba1ee8ca	Capture/D3D11InteropHelpers.cs	201	review	-	source D3D11 device pointer is null			
+8fe3df3a3d	Capture/D3D11InteropHelpers.cs	207	review	-	Could not read source adapter LUID: {0}			
+95cd03dd92	Capture/D3D11InteropHelpers.cs	226	review	-	System32 D3D11CreateDevice(same adapter by LUID) failed: 			
+27802e878e	Capture/D3D11InteropHelpers.cs	227	review	-	source=[{0}], system=[{1}], 			
+8fc149f956	Capture/D3D11InteropHelpers.cs	228	review	-	bgra=0x{0:X8}, default=0x{1:X8}			
+5896220f15	Capture/D3D11InteropHelpers.cs	256	review	-	System32 CreateDXGIFactory1 failed: 0x{0:X8}; 			
+542abd37fb	Capture/D3D11InteropHelpers.cs	257	review	-	source=[{0}]			
+0e66b523e5	Capture/D3D11InteropHelpers.cs	276	review	-	System32 IDXGIFactory1::EnumAdapters1({0}) failed: 0x{1:X8}; 			
+6c2dac81b9	Capture/D3D11InteropHelpers.cs	277	review	-	source=[{0}], systemAdapters=[{1}]			
+310aa5354d	Capture/D3D11InteropHelpers.cs	291	review	-	System32 IDXGIAdapter1::GetDesc1({0}) failed: 0x{1:X8}; 			
+c3b55b4325	Capture/D3D11InteropHelpers.cs	292	review	-	source=[{0}], systemAdapters=[{1}]			
+07839b529a	Capture/D3D11InteropHelpers.cs	305	preserve	-	 | 			
+ab6e3f877b	Capture/D3D11InteropHelpers.cs	306	preserve	-	#{0} {1}			
+ce3e2e047d	Capture/D3D11InteropHelpers.cs	327	review	-	System32 DXGI factory did not find the source adapter LUID; 			
+029831476d	Capture/D3D11InteropHelpers.cs	328	review	-	source=[{0}], systemAdapters=[{1}]			
+6580b78ca3	Capture/D3D11InteropHelpers.cs	349	review	-	D3D11 device or shared handle is null			
+ce7e066aa7	Capture/D3D11InteropHelpers.cs	357	review	-	ID3D11Device::QueryInterface(ID3D11Device1) failed			
+d30cea7ac8	Capture/D3D11InteropHelpers.cs	371	review	-	ID3D11Device1::OpenSharedResource1(ID3D11Texture2D) failed: 0x{0:X8}			
+c6165e6e60	Capture/D3D11InteropHelpers.cs	391	review	-	ID3D11Device::OpenSharedResource(ID3D11Texture2D) failed: 0x{0:X8}			
+b3c0d1cc9d	Capture/D3D11InteropHelpers.cs	471	preserve	-	d3d11.dll			
+d44cb41228	Capture/D3D11InteropHelpers.cs	485	preserve	-	dxgi.dll			
+76aaa7b366	Capture/D3D11InteropHelpers.cs	488	preserve	-	kernel32.dll			
+469b44a8c2	Capture/D3D11InteropHelpers.cs	569	review	-	nvidia			
+5280921c7e	Capture/D3D11InteropHelpers.cs	570	review	-	amd			
+abced80f46	Capture/D3D11InteropHelpers.cs	571	review	-	intel			
+22e7931f51	Capture/D3D11InteropHelpers.cs	572	review	-	unknown			
+a866751cdb	Capture/D3D11InteropHelpers.cs	576	review	-	vendor={0}, vendorId=0x{1:X4}, deviceId=0x{2:X4}, adapter={3}, luid={4}:{5}			
+c3a222a440	Capture/D3D11InteropHelpers.cs	579	review	-	<none>			
+eacf2ba276	Capture/D3D11ReadbackTextureRing.cs	54	review	-	[Video] CreateTexture2D(staging #{0}) failed: 0x{1:X8}			
+fa3d54c89e	Capture/DalamudPostImGuiScheduler.cs	25	review	-	Dalamud post-ImGui render queue is unavailable.			
+97948341a3	Capture/DalamudPostImGuiScheduler.cs	40	preserve	-	{0}: {1}			
+ee3db45fe5	Capture/DalamudPostImGuiScheduler.cs	50	preserve	-	InterfaceManagerWithScene			
+1b6a687f7a	Capture/DalamudPostImGuiScheduler.cs	51	preserve	-	interfaceManager			
+64073eb112	Capture/DalamudPostImGuiScheduler.cs	55	review	-	Dalamud UiBuilder does not expose an interface manager accessor.			
+854197a648	Capture/DalamudPostImGuiScheduler.cs	62	review	-	Dalamud interface scene is not ready.			
+3c57c8ba96	Capture/DalamudPostImGuiScheduler.cs	67	preserve	-	RunAfterImGuiRender			
+7a3e220347	Capture/DalamudPostImGuiScheduler.cs	75	review	-	Dalamud RunAfterImGuiRender(Action) was not found.			
+2b82f69910	Capture/GameGraphicsDeviceProbe.cs	16	review	-	Device.Instance() returned null			
+03db21ac5c	Capture/GameGraphicsDeviceProbe.cs	20	review	-	Device->SwapChain is null			
+72468ecb1f	Capture/GameGraphicsDeviceProbe.cs	24	review	-	SwapChain->DXGISwapChain is null			
+3b54f9f30c	Capture/GameGraphicsDeviceProbe.cs	28	review	-	game swapchain probe exception: {0}			
+75d09fe9f5	Capture/GameGraphicsDeviceProbe.cs	44	review	-	D3D11 device probe exception: {0}			
+f40591c1b8	Capture/GameGraphicsDeviceProbe.cs	61	review	-	unknown			
+42472f0a4d	Capture/GameGraphicsDeviceProbe.cs	67	review	-	<none>			
+376bbdb774	Capture/GameGraphicsDeviceProbe.cs	67	preserve	-	0x{0:X}			
+4051361578	Capture/GameGraphicsDeviceProbe.cs	69	review	-	available=true, {0}, swapChain={1}, reason={2}			
+27c8d41674	Capture/GameGraphicsDeviceProbe.cs	70	review	-	available=false, reason={0}, swapChain={1}, probeReason={2}			
+d73d19bcc2	Capture/GameGraphicsDeviceProbe.cs	75	review	-	ok			
+7588b76d57	Capture/GameGraphicsDeviceProbe.cs	84	review	-	<none>			
+b9c7113108	Capture/GameGraphicsDeviceProbeCache.cs	36	review	-	Recorder-D3DDeviceWarmup			
+279ee87ee3	Capture/GameGraphicsDeviceProbeCache.cs	46	review	-	{0}; cachedFrom={1}			
+9917256ca6	Capture/GameGraphicsDeviceProbeCache.cs	50	review	-	startup game D3D11 device probe is not ready; using FFmpeg fallback to avoid recording-start stall			
+a9a1b999a1	Capture/GameGraphicsDeviceProbeCache.cs	64	review	-	[D3DProbe] Startup warmup ready after {0} attempt(s), elapsed={1}ms: {2}			
+7a2566812c	Capture/GameGraphicsDeviceProbeCache.cs	69	review	-	[D3DProbe] Startup warmup attempt {0}/{1} unavailable: {2}			
+adbecc9329	Capture/GameGraphicsDeviceProbeCache.cs	81	review	-	plugin startup warmup attempt {0}			
+01a725f519	Capture/GameGraphicsDeviceProbeCache.cs	88	review	-	startup game D3D11 device probe exception: {0}			
+0331931d63	Capture/GameGraphicsDeviceProbeCache.cs	89	review	-	plugin startup warmup attempt {0}			
+f2f38d04ad	Capture/Nv12ComputeShader.cs	5	review	-	\nTexture2D<float4> SourceTexture : register(t0);\nRWByteAddressBuffer Nv12Output : register(u0);\n\ncbuffer Nv12Constants : register(b0)\n{\n    uint SourceWidth;\n    uint SourceHeight;\n    uint OutputWidth;\n    uint OutputHeight;\n};\n\nfloat3 LoadRgb(uint2 p)\n{\n    if (p.x >= SourceWidth || p.y >= SourceHeight)\n        return float3(0.0, 0.0, 0.0);\n\n    float4 c = SourceTexture.Load(int3(p, 0));\n    return c.rgb;\n}\n\nuint PackByte(uint value, uint byteIndex)\n{\n    return (value & 0xffu) << (byteIndex * 8u);\n}\n\nuint Pack4(uint b0, uint b1, uint b2, uint b3)\n{\n    return PackByte(b0, 0u) | PackByte(b1, 1u) | PackByte(b2, 2u) | PackByte(b3, 3u);\n}\n\nuint ToY(float3 rgb)\n{\n    float y = 16.0 + 219.0 * dot(rgb, float3(0.2126, 0.7152, 0.0722));\n    return (uint)clamp(round(y), 16.0, 235.0);\n}\n\nuint ToU(float3 rgb)\n{\n    float u = 128.0 + 224.0 * dot(rgb, float3(-0.114572, -0.385428, 0.500000));\n    return (uint)clamp(round(u), 16.0, 240.0);\n}\n\nuint ToV(float3 rgb)\n{\n    float v = 128.0 + 224.0 * dot(rgb, float3(0.500000, -0.454153, -0.045847));\n    return (uint)clamp(round(v), 16.0, 240.0);\n}\n\n[numthreads(16, 16, 1)]\nvoid CSMain(uint3 dispatchThreadId : SV_DispatchThreadID)\n{\n    uint blockX = dispatchThreadId.x * 4u;\n    uint blockY = dispatchThreadId.y * 2u;\n    if (blockX >= OutputWidth || blockY >= OutputHeight)\n        return;\n\n    float3 c00 = LoadRgb(uint2(blockX + 0u, blockY + 0u));\n    float3 c10 = LoadRgb(uint2(blockX + 1u, blockY + 0u));\n    float3 c20 = LoadRgb(uint2(blockX + 2u, blockY + 0u));\n    float3 c30 = LoadRgb(uint2(blockX + 3u, blockY + 0u));\n    float3 c01 = LoadRgb(uint2(blockX + 0u, blockY + 1u));\n    float3 c11 = LoadRgb(uint2(blockX + 1u, blockY + 1u));\n    float3 c21 = LoadRgb(uint2(blockX + 2u, blockY + 1u));\n    float3 c31 = LoadRgb(uint2(blockX + 3u, blockY + 1u));\n\n    uint yBase0 = blockY * OutputWidth + blockX;\n    uint yBase1 = (blockY + 1u) * OutputWidth + blockX;\n    Nv12Output.Store(yBase0, Pack4(ToY(c00), ToY(c10), ToY(c20), ToY(c30)));\n    Nv12Output.Store(yBase1, Pack4(ToY(c01), ToY(c11), ToY(c21), ToY(c31)));\n\n    uint uvBase = OutputWidth * OutputHeight + (blockY / 2u) * OutputWidth + blockX;\n    float3 avg0 = (c00 + c10 + c01 + c11) * 0.25;\n    float3 avg1 = (c20 + c30 + c21 + c31) * 0.25;\n    Nv12Output.Store(uvBase, Pack4(ToU(avg0), ToV(avg0), ToU(avg1), ToV(avg1)));\n}\n			
+9adfa13588	Capture/VideoCaptureFramePacer.cs	54	review	-	pacerLateResyncs=			
+0d9b81ff61	Capture/VideoCaptureFramePacer.cs	55	review	-	, pacerLateResyncThresholdMs=			
+418f8c11a2	Capture/VideoCaptureFramePacer.cs	56	review	-	, pacerMaxLateMs=			
+ce2cea9f95	Capture/VideoCaptureFramePacer.cs	59	preserve	-	0.###			
+1629153a2f	Capture/VideoCaptureService.NativeShared.cs	32	review	-	Native D3D11 texture path does not support MSAA sampleCount={0}; falling back to readback.			
+ec42d19c7e	Capture/VideoCaptureService.NativeShared.cs	34	review	-	[Video] {0}			
+ab7b44fd16	Capture/VideoCaptureService.NativeShared.cs	35	review	-	Video			
+fd9001047f	Capture/VideoCaptureService.NativeShared.cs	42	review	-	Native D3D11 texture path does not support source format={0}; falling back to readback.			
+473b49426c	Capture/VideoCaptureService.NativeShared.cs	43	review	-	[Video] {0}			
+04dd443aed	Capture/VideoCaptureService.NativeShared.cs	44	review	-	Video			
+8c992a03b6	Capture/VideoCaptureService.NativeShared.cs	60	review	-	Native shared texture has no IDXGIKeyedMutex interface.			
+db624af64f	Capture/VideoCaptureService.NativeShared.cs	78	review	-	IDXGIKeyedMutex::AcquireSync(game-write) failed: 0x{0:X8}.			
+9e6f95c6d0	Capture/VideoCaptureService.NativeShared.cs	91	review	-	Native keyed texture GPU bridge resources were incomplete.			
+f4a92c51b1	Capture/VideoCaptureService.NativeShared.cs	116	review	-	IDXGIKeyedMutex::ReleaseSync(encoder-read) failed: 0x{0:X8}.			
+d87c7e73bc	Capture/VideoCaptureService.NativeShared.cs	134	review	-	[Video] {0}x{1} D3D11 shared texture update #{2}, method={3}			
+77791fd3fa	Capture/VideoCaptureService.NativeShared.cs	261	review	-	game-plain-shared-gpu-bridge->helper-keyed-mutex			
+dbf5c670a9	Capture/VideoCaptureService.NativeShared.cs	262	review	-	direct-keyed-mutex			
+49ee0e812d	Capture/VideoCaptureService.NativeShared.cs	263	review	-	[Video] native shared texture ready: {0}x{1}, format={2}, slots=1, sync=keyed-mutex, transfer={3}			
+383d671a31	Capture/VideoCaptureService.NativeShared.cs	304	review	-	[Video] native keyed texture accepted: owner=game-device, handle=legacy, mode={0}, 			
+1e4097d587	Capture/VideoCaptureService.NativeShared.cs	305	review	-	bind=0x{0:X}, misc=0x{1:X}			
+1a7a4e3cbb	Capture/VideoCaptureService.NativeShared.cs	328	review	-	[Video] native keyed texture accepted: owner=game-device, handle=nt, mode={0}, 			
+e792288399	Capture/VideoCaptureService.NativeShared.cs	329	review	-	bind=0x{0:X}, misc=0x{1:X}			
+124b409cac	Capture/VideoCaptureService.NativeShared.cs	344	review	-	Game device rejected all keyed textures and a same-adapter owner device could not be created; 			
+1fc632c5b2	Capture/VideoCaptureService.NativeShared.cs	345	review	-	gameLegacyAttempts:{0} gameNtAttempts:{1} helper={2}.			
+dcc58c35ee	Capture/VideoCaptureService.NativeShared.cs	391	review	-	CreateTexture2D(keyed shared native texture) failed on both devices; 			
+c15a43c240	Capture/VideoCaptureService.NativeShared.cs	392	review	-	desc={0}x{1}, format={2}; 			
+fc75804aa2	Capture/VideoCaptureService.NativeShared.cs	393	review	-	gameLegacyAttempts:{0} gameNtAttempts:{1} 			
+50838a28c1	Capture/VideoCaptureService.NativeShared.cs	394	review	-	helperLegacyAttempts:{0} helperNtAttempts:{1}			
+24161a7b5a	Capture/VideoCaptureService.NativeShared.cs	402	review	-	Same-adapter owner created a keyed texture but returned no immediate context; 			
+41ead35852	Capture/VideoCaptureService.NativeShared.cs	403	review	-	handle={0}, mode={1}, 			
+f0f5dea416	Capture/VideoCaptureService.NativeShared.cs	403	review	-	nt			
+218f3ec06f	Capture/VideoCaptureService.NativeShared.cs	403	review	-	legacy			
+65a79d3317	Capture/VideoCaptureService.NativeShared.cs	404	review	-	bind=0x{0:X}.			
+a7636c73f8	Capture/VideoCaptureService.NativeShared.cs	418	review	-	Same-adapter owner created a keyed texture, but the game-to-helper GPU bridge failed; 			
+336dbb4c07	Capture/VideoCaptureService.NativeShared.cs	419	review	-	handle={0}, mode={1}, 			
+10b0b74088	Capture/VideoCaptureService.NativeShared.cs	419	review	-	nt			
+d79f7ee555	Capture/VideoCaptureService.NativeShared.cs	419	review	-	legacy			
+a90a3cdd0a	Capture/VideoCaptureService.NativeShared.cs	420	review	-	bind=0x{0:X}, bridgeError={1}; 			
+e3feb9bb92	Capture/VideoCaptureService.NativeShared.cs	421	review	-	gameLegacyAttempts:{0} gameNtAttempts:{1}			
+a064beccfe	Capture/VideoCaptureService.NativeShared.cs	428	review	-	[Video] native keyed texture accepted: owner=same-adapter-system-device, 			
+f9d3c71716	Capture/VideoCaptureService.NativeShared.cs	429	review	-	handle={0}, mode={1}, 			
+1b800ff3d1	Capture/VideoCaptureService.NativeShared.cs	429	review	-	nt			
+dcebe1563e	Capture/VideoCaptureService.NativeShared.cs	429	review	-	legacy			
+1c811c90da	Capture/VideoCaptureService.NativeShared.cs	430	review	-	bind=0x{0:X}, misc=0x{1:X}, 			
+a13341de6e	Capture/VideoCaptureService.NativeShared.cs	431	review	-	producer=game-plain-shared-gpu-bridge			
+23b9fef40c	Capture/VideoCaptureService.NativeShared.cs	485	review	-	game or helper D3D11 device was null			
+7222c782c4	Capture/VideoCaptureService.NativeShared.cs	507	review	-	CreateTexture2D(game plain-shared GPU bridge) failed: 0x{0:X8}; 			
+116d25e9a5	Capture/VideoCaptureService.NativeShared.cs	508	review	-	desc={0}x{1}, format={2}, bind=0x{3:X}, misc=0x{4:X}			
+7b6524223f	Capture/VideoCaptureService.NativeShared.cs	516	review	-	Game plain-shared GPU bridge was created but its legacy shared handle was unavailable			
+803d93e662	Capture/VideoCaptureService.NativeShared.cs	528	review	-	System helper device could not open the game plain-shared GPU bridge: {0}			
+aa643d6df8	Capture/VideoCaptureService.NativeShared.cs	570	review	-	native-format			
+736bb971c5	Capture/VideoCaptureService.NativeShared.cs	571	review	-	typed			
+8345264223	Capture/VideoCaptureService.NativeShared.cs	571	review	-	typeless			
+f8011bc4fb	Capture/VideoCaptureService.NativeShared.cs	574	review	-	keyed-copy-only			
+3f5b006a42	Capture/VideoCaptureService.NativeShared.cs	575	review	-	keyed-render-target			
+77b2d22acc	Capture/VideoCaptureService.NativeShared.cs	576	review	-	keyed-render-target-shader-resource			
+b72747e861	Capture/VideoCaptureService.NativeShared.cs	577	review	-	keyed-shader-resource			
+3f75288a39	Capture/VideoCaptureService.NativeShared.cs	585	preserve	-	{0}-{1}			
+2c29ab9022	Capture/VideoCaptureService.NativeShared.cs	603	review	-	 {0}(format={1},bind=0x{2:X})->0x{3:X8};			
+4e34536a94	Capture/VideoCaptureService.NativeShared.cs	615	preserve	-	({0})			
+97115cb60a	Capture/VideoCaptureService.NativeShared.cs	616	review	-	 {0}->no-{1}-handle{2};			
+22ae97e2d6	Capture/VideoCaptureService.NativeShared.cs	616	review	-	nt			
+67edb5ec4c	Capture/VideoCaptureService.NativeShared.cs	616	review	-	legacy			
+c605043616	Capture/VideoCaptureService.NativeShared.cs	626	review	-	 {0}->no-keyed-mutex;			
+5c2edf1256	Capture/VideoCaptureService.NativeShared.cs	662	review	-	, suppressed={0}			
+004f24a266	Capture/VideoCaptureService.NativeShared.cs	663	review	-	[Video] Native shared texture update skipped. busySkips={0}{1}			
+528331b8ae	Capture/VideoCaptureService.NativeShared.cs	676	review	-	[Video] Native D3D11 shared texture path disabled; falling back to readback. {0}			
+2c3f4891b1	Capture/VideoCaptureService.NativeShared.cs	678	review	-	Video			
+58cf7fac8b	Capture/VideoCaptureService.NativeShared.cs	679	review	-	Native D3D11 shared texture path disabled; fallback=readback. {0}			
+e122dcead8	Capture/VideoCaptureService.Nv12.cs	24	review	-	NV12 path is disabled			
+539c4330d2	Capture/VideoCaptureService.Nv12.cs	31	review	-	unsupported source for NV12 path: {0}x{1}, format={2}			
+23f87f2632	Capture/VideoCaptureService.Nv12.cs	33	review	-	source format or dimensions no longer support NV12 conversion			
+893fc4cae1	Capture/VideoCaptureService.Nv12.cs	48	review	-	NV12 resources could not be created			
+8b22239321	Capture/VideoCaptureService.Nv12.cs	98	review	-	NV12			
+fbab154fde	Capture/VideoCaptureService.Nv12.cs	114	review	-	[Video] NV12 path enabled: source={0}x{1}, encoded={2}x{3}, bytes={4}, sourceFormat={5}			
+51a5b515db	Capture/VideoCaptureService.Nv12.cs	121	review	-	NV12			
+22a6966358	Capture/VideoCaptureService.Nv12.cs	125	review	-	NV12 path produced consecutive empty frames before the encoder locked its input format.			
+e643c45ac9	Capture/VideoCaptureService.Nv12.cs	196	review	-	[Video] {0}x{1} NV12 frame #{2}, method={3}			
+c42f79b71f	Capture/VideoCaptureService.Nv12.cs	203	review	-	NV12 GPU conversion failed: {0}			
+4ec2b9c749	Capture/VideoCaptureService.Nv12.cs	205	review	-	NV12 GPU conversion failed after the encoder locked its input format			
+d5091e21b4	Capture/VideoCaptureService.Nv12.cs	228	review	-	NV12 resources changed while readback slots are still mapped.			
+c3d86e4fad	Capture/VideoCaptureService.Nv12.cs	255	review	-	CreateTexture2D(NV12 source) failed: 0x{0:X8}			
+3b1b98e825	Capture/VideoCaptureService.Nv12.cs	270	review	-	CreateShaderResourceView(NV12 source) failed: 0x{0:X8}			
+824f659684	Capture/VideoCaptureService.Nv12.cs	287	review	-	CreateBuffer(NV12 output) failed: 0x{0:X8}			
+3a8c173bcb	Capture/VideoCaptureService.Nv12.cs	303	review	-	CreateUnorderedAccessView(NV12 output) failed: 0x{0:X8}			
+f4ac787dc6	Capture/VideoCaptureService.Nv12.cs	317	review	-	CreateBuffer(NV12 constants) failed: 0x{0:X8}			
+9efca0787d	Capture/VideoCaptureService.Nv12.cs	336	review	-	CreateBuffer(NV12 readback #{0}) failed: 0x{1:X8}			
+cafa53a1c8	Capture/VideoCaptureService.Nv12.cs	364	review	-	CSMain			
+32acaf5273	Capture/VideoCaptureService.Nv12.cs	365	preserve	-	cs_5_0			
+5133bbfde5	Capture/VideoCaptureService.Nv12.cs	389	review	-	D3DCompile(NV12) failed: 0x{0:X8} {1}			
+544f22413f	Capture/VideoCaptureService.Nv12.cs	397	review	-	CreateComputeShader(NV12) failed: 0x{0:X8}			
+c6303d6d86	Capture/VideoCaptureService.Nv12.cs	493	review	-	[Video] NV12 GPU readback disabled; falling back to BGRA readback. {0}			
+e06da0b284	Capture/VideoCaptureService.Nv12.cs	560	review	-	, suppressed={0}			
+4ff1f7782f	Capture/VideoCaptureService.Nv12.cs	561	review	-	[Video] NV12 slot busy, skipped frame. slot={0}, busySkips={1}{2}			
+7809375a60	Capture/VideoCaptureService.Nv12.cs	574	review	-	[Video] NV12 diagnostics:			
+8cde9a1c34	Capture/VideoCaptureService.Nv12.cs	583	review	-	 ({0},{1})=[Y{2},U{3},V{4}]			
+ac21bf62ad	Capture/VideoCaptureService.Nv12.cs	597	review	-	[Video] Releasing NV12 resources with {0} mapped readback slot(s); skipping cross-thread Unmap.			
+65c170785e	Capture/VideoCaptureService.Nv12.cs	687	review	-	[Video] NV12 stop cleanup did not run on the render thread within {0}ms; pending mapped slots will not be unmapped from the finalize thread.			
+764bd8bf7d	Capture/VideoCaptureService.cs	82	review	-	NV12 capture			
+a66a2ebdfb	Capture/VideoCaptureService.cs	82	review	-	map			
+9a69c34357	Capture/VideoCaptureService.cs	82	review	-	copy			
+200a6f2064	Capture/VideoCaptureService.cs	82	preserve	-	onFrame			
+4ac02996fa	Capture/VideoCaptureService.cs	82	review	-	total			
+85bc7f0d66	Capture/VideoCaptureService.cs	109	review	-	unknown			
+be49e39735	Capture/VideoCaptureService.cs	205	preserve	-	PresentHook			
+2bf2a8b8ef	Capture/VideoCaptureService.cs	206	review	-	[Video] Capture started, targetFps={0}, captureFps={1}, method=PresentHook, includeOverlay={2}			
+53e3ff3764	Capture/VideoCaptureService.cs	211	review	-	Unavailable			
+6ef28ff40e	Capture/VideoCaptureService.cs	212	review	-	[Video] Present hook unavailable; capture was not started.			
+936c6f633d	Capture/VideoCaptureService.cs	233	review	-	nativeHandshake=attempts:{0},acquired:{1},			
+382d6dbb86	Capture/VideoCaptureService.cs	234	review	-	released:{0},published:{1},			
+c858f96b76	Capture/VideoCaptureService.cs	235	review	-	bridgeCopies:{0},directCopies:{1},			
+0cc814f01f	Capture/VideoCaptureService.cs	236	review	-	acquireAvgUs:{0:0.###},acquireMaxUs:{1:0.###}			
+bc7ca46728	Capture/VideoCaptureService.cs	237	review	-	Capture stopped. frames={0}, skipped={1}, backpressureSkips={2}, nonGameSwapChainSkips={3}, nativeBusySkips={4}, nv12BusySkips={5}, errors={6}, method={7}, {8}, {9}			
+bc8fb7a946	Capture/VideoCaptureService.cs	238	review	-	[Video] {0}			
+ac2cf555f3	Capture/VideoCaptureService.cs	239	review	-	Video			
+15bcf86013	Capture/VideoCaptureService.cs	240	review	-	Video			
+60dde5aa5f	Capture/VideoCaptureService.cs	254	review	-	[Video] Capture pacing changed: captureFps={0}, reason={1}			
+217df4eb39	Capture/VideoCaptureService.cs	272	review	-	install Present hook			
+3f0edf880d	Capture/VideoCaptureService.cs	280	review	-	[Video] Game IDXGISwapChain=0x{0:X}, Present addr=0x{1:X}			
+202bd08b5a	Capture/VideoCaptureService.cs	292	preserve	-	PresentHook			
+763d131c01	Capture/VideoCaptureService.cs	293	review	-	[Video] ✓ Present hook enabled.			
+7a7285ab88	Capture/VideoCaptureService.cs	300	review	-	[Video] Failed to install Present hook: {0}			
+0847641a48	Capture/VideoCaptureService.cs	315	review	-	[Video] ✓ Present hook disabled.			
+83194ddbae	Capture/VideoCaptureService.cs	344	review	-	before (post-ImGui fallback)			
+0fd66d3e7a	Capture/VideoCaptureService.cs	344	review	-	before			
+10b2abd190	Capture/VideoCaptureService.cs	372	review	-	[Video] ✓ Overlay capture scheduled after ImGui render and before Present.			
+3c81880906	Capture/VideoCaptureService.cs	380	review	-	[Video] Post-ImGui overlay capture is unavailable; falling back to safe pre-Present capture. {0}			
+36c69fd0ae	Capture/VideoCaptureService.cs	396	review	-	after ImGui render, before			
+4c0251d0fd	Capture/VideoCaptureService.cs	415	review	-	[Video] Capture {0} Present failed (#{1}): {2}			
+c087e8f687	Capture/VideoCaptureService.cs	438	review	-	[Video] Present: SwapChain->GetDevice failed: 0x{0:X8}			
+fc3a15e98b	Capture/VideoCaptureService.cs	458	review	-	[Video] Present: GetBuffer(0) failed: 0x{0:X8}			
+f25208f4a7	Capture/VideoCaptureService.cs	465	review	-	[Video] Present: GetBuffer(0) succeeded.			
+259497562e	Capture/VideoCaptureService.cs	491	review	-	Present swapchain mismatch			
+6d8a514e86	Capture/VideoCaptureService.cs	497	review	-	[Video] Game IDXGISwapChain refreshed: 0x{0:X} -> 0x{1:X}			
+76db55463a	Capture/VideoCaptureService.cs	520	review	-	[Video] Device.Instance() returned null, cannot resolve game swapchain. reason={0}			
+b8711daf00	Capture/VideoCaptureService.cs	527	review	-	[Video] Device->SwapChain is null, cannot resolve game swapchain. reason={0}			
+7fa53a0b06	Capture/VideoCaptureService.cs	534	review	-	[Video] SwapChain->DXGISwapChain is null, cannot resolve game swapchain. reason={0}			
+9ecf552846	Capture/VideoCaptureService.cs	566	review	-	[Video] Ignored non-game swapchain Present. current=0x{0:X}, game=0x{1:X}, ignored={2}			
+e692495b13	Capture/VideoCaptureService.cs	601	review	-	[Video] Unexpected format: {0}, skipping.			
+41703a61f6	Capture/VideoCaptureService.cs	607	review	-	[Video] PresentHook first frame: {0}x{1}, format={2}, 			
+8e5a3fedbc	Capture/VideoCaptureService.cs	608	review	-	usage={0}, bindFlags=0x{1:X}, cpuAccess=0x{2:X}, 			
+025ab9edb7	Capture/VideoCaptureService.cs	609	review	-	miscFlags=0x{0:X}, mips={1}, sample={2}/{3}			
+b6adb5a0cb	Capture/VideoCaptureService.cs	646	review	-	BGRA			
+28d2c9b49b	Capture/VideoCaptureService.cs	698	review	-	[Video] Skipping {0} frame because recording input is locked to {1}.			
+a98d0e399f	Capture/VideoCaptureService.cs	738	review	-	[Video] {0}x{1} frame #{2}, method={3}			
+4077dc2ad5	Capture/VideoCaptureService.cs	778	review	-	[Video] {0} consecutive empty {1} frames on {2}; skipping them.			
+84028350bd	Capture/VideoCaptureService.cs	786	review	-	[Video] Skipping frame because recording input is locked to NV12. {0}.			
+fdd33837d7	Capture/VideoCaptureService.cs	804	review	-	[Video] Capture backpressure check failed: {0}			
+3cd27d3c2a	Capture/VideoCaptureService.cs	814	review	-	[Video] Encoder queue backed up; skipped capture readback. backpressureSkips={0}			
+70ab856c13	Capture/VideoCaptureService.cs	841	review	-	[Video] {0} readback not ready; skipped without blocking. skipped={1}			
+0e294cd2fa	Capture/VideoCaptureService.cs	845	review	-	[Video] {0} Map failed: 0x{1:X8}			
+0dcdfcfac9	Capture/VideoCaptureService.cs	869	review	-	[Video] Pixel diagnostics:			
+811ea04164	Capture/VideoCaptureService.cs	877	preserve	-	 ({0},{1})=[{2},{3},{4},{5}]			
+b581afeae5	Capture/VideoCaptureService.cs	880	review	-	 → rgb={0}/9, rgba={1}/9 non-zero			
+200b66440f	Capture/VideoCaptureService.cs	884	log	-	[Video] ⚠ ALL sample points are empty (RGBA=0)!			
+bc0631ea2a	Capture/VideoCaptureService.cs	886	log	-	[Video] ⚠ ALL sample RGB values are black, but alpha is non-zero.			
+02d1fe3b2e	Capture/VideoCaptureService.cs	905	review	-	[Video] Capture callbacks did not drain within {0}ms 			
+1c9d990cab	Capture/VideoCaptureService.cs	906	review	-	(present={0}, postImGui={1}).			
+ebd2e1db22	Capture/VideoFrame.cs	115	log	-	D3D11 texture frames cannot be detached to managed rawvideo buffers.			
+a45842a7bb	Capture/VideoPipelinePerfStats.cs	34	log	-	At least one metric is required.			
+b70f2a7c46	Capture/VideoPipelinePerfStats.cs	61	log	-	Metric count mismatch.			
+c0571eb76c	Capture/VideoPipelinePerfStats.cs	91	review	-	[Perf] 			
+6432aa1f65	Capture/VideoPipelinePerfStats.cs	93	review	-	 window=			
+10bd3266f4	Capture/VideoPipelinePerfStats.cs	95	review	-	 samples=			
+3370a19f70	Capture/VideoPipelinePerfStats.cs	97	review	-	 total=			
+294d4319cb	Capture/VideoPipelinePerfStats.cs	99	review	-	 format=			
+36f4d96ae1	Capture/VideoPipelinePerfStats.cs	105	review	-	 bytes=			
+39c0f2d6db	Capture/VideoPipelinePerfStats.cs	128	preserve	-	p50/			
+84fdb1ba1f	Capture/VideoPipelinePerfStats.cs	130	review	-	ms,p95/			
+54d1bbc57d	Capture/VideoPipelinePerfStats.cs	132	review	-	ms,p99/			
+a38090bcb4	Capture/VideoPipelinePerfStats.cs	134	review	-	ms,avg/			
+ee8a8c8cd4	Capture/VideoPipelinePerfStats.cs	136	review	-	ms			
+8134e3aaf4	Capture/VideoPipelinePerfStats.cs	146	preserve	-	0.000			
+63868d4e2b	Capture/VideoPipelinePerfStats.cs	149	preserve	-	0.000			
+7ed5169590	Configuration.cs	15	preserve	-	N			
+80a79302ae	Configuration.cs	78	review	-	auto			
+bb91022192	Configuration.cs	81	review	-	auto			
+d12adf3e15	Configuration.cs	90	preserve	-	/pocketrecorder			
+940f21a662	Configuration.cs	122	review	-	Recordings			
+eb2f213417	Configuration.cs	134	review	-	ffmpeg			
+1665a1dcea	Configuration.cs	140	parser	-	auto			
+4c64e5cb60	Configuration.cs	143	review	-	auto			
+82d0f8251a	Configuration.cs	143	review	-	libx264			
+5afdd5ac19	Configuration.cs	150	parser	-	auto			
+0cb74c193e	Configuration.cs	151	review	-	auto			
+1409ade71b	ConfigurationMigrator.cs	14	parser	-	auto			
+6feb28fde8	ConfigurationMigrator.cs	16	parser	-	veryfast			
+11a100d0b7	ConfigurationMigrator.cs	17	parser	-	ultrafast			
+9a379f6962	ConfigurationMigrator.cs	19	preserve	-	p4			
+28aa11e235	ConfigurationMigrator.cs	27	parser	-	auto			
+75f0a6c240	ConfigurationMigrator.cs	28	review	-	auto			
+694ff2bd98	ConfigurationMigrator.cs	43	parser	-	/record			
+63685d661c	ConfigurationMigrator.cs	45	preserve	-	/pocketrecorder			
+754fb05da9	ConfigurationMigrator.cs	110	review	-	auto			
+b362b8e423	ConfigurationMigrator.cs	111	review	-	auto			
+3b9bdfada3	ConfigurationMigrator.cs	136	preserve	-	N			
+0ec7b6b6b5	ConfigurationMigrator.cs	183	parser	-	auto			
+f65f1b21f2	ConfigurationMigrator.cs	186	review	-	auto			
+cba1cfa189	ConfigurationMigrator.cs	208	preserve	-	N			
+93ac4a9f04	Diagnostics/AmdRecordingDiagnosticLog.cs	12	parser	-	amf			
+6ec08f371f	Diagnostics/AmdRecordingDiagnosticLog.cs	40	preserve	-	AMD.Record			
+1c06a85405	Diagnostics/AmdRecordingDiagnosticLog.cs	41	review	-	diagnostics enabled, sessionId={0}, fps={1}, bitrate={2}, 			
+05f7fe8bb1	Diagnostics/AmdRecordingDiagnosticLog.cs	42	review	-	codec={0}, preset={1}, hardware={2}, 			
+ef01764f2a	Diagnostics/AmdRecordingDiagnosticLog.cs	43	review	-	audio={0}, overlay={1}, scale={2}, 			
+2493cc7114	Diagnostics/AmdRecordingDiagnosticLog.cs	44	review	-	forceFFmpeg={0}, preferNative={1}			
+c421ce697a	Diagnostics/AmdRecordingDiagnosticLog.cs	51	preserve	-	AMD.Record			
+7a5d919792	Diagnostics/AmdRecordingDiagnosticLog.cs	51	review	-	implicit diagnostics enabled: {0}			
+4164c6335e	Diagnostics/AmdRecordingDiagnosticLog.cs	57	review	-	AMD.{0}			
+3aa9038707	Diagnostics/AmdRecordingDiagnosticLog.cs	65	review	-	AMD.{0}			
+7ae5535359	Diagnostics/AmdRecordingDiagnosticLog.cs	72	review	-	AMD.{0}			
+47561a3f8d	Diagnostics/AmdRecordingDiagnosticLog.cs	78	preserve	-	AMD.Record			
+5b82f954f9	Diagnostics/AmdRecordingDiagnosticLog.cs	78	review	-	diagnostics finished: {0}			
+bc140e2979	Diagnostics/AmdRecordingDiagnosticLog.cs	83	parser	-	amd			
+c95a5ed099	Diagnostics/AmdRecordingDiagnosticLog.cs	84	parser	-	amf			
+bcebe4b2fc	Diagnostics/AmdRecordingDiagnosticLog.cs	85	parser	-	radeon			
+bc6e139408	Diagnostics/RecordingDiagnosticLog.cs	21	parser	-	"(?i)\\b[a-z]:\\\\[^\\r\\n\\t""'<>|]*"			
+1b6b5afd31	Diagnostics/RecordingDiagnosticLog.cs	22	parser	-	"\\\\\\\\(?!\\.\\\\pipe\\\\)[^\\s""'<>|]+"			
+decb76b31b	Diagnostics/RecordingDiagnosticLog.cs	23	parser	-	\\\\\\\\\\.\\\\pipe\\\\RecAud_[A-Za-z0-9]+			
+0d4ceccb01	Diagnostics/RecordingDiagnosticLog.cs	24	parser	-	https://discord\\.com/api/webhooks/\\S+			
+f86181f9b0	Diagnostics/RecordingDiagnosticLog.cs	55	review	-	sessionId={0}			
+120e672c16	Diagnostics/RecordingDiagnosticLog.cs	56	review	-	pluginVersion={0}			
+2a8c664bbe	Diagnostics/RecordingDiagnosticLog.cs	57	review	-	runtime={0}, os={1}, processArch={2}			
+f51751d5fb	Diagnostics/RecordingDiagnosticLog.cs	58	review	-	requestedCodec={0}, preset={1}, bitrate={2}, fps={3}			
+ba60a0724e	Diagnostics/RecordingDiagnosticLog.cs	59	review	-	hardware={0}, audio={1}, preferNative={2}			
+49d16a26aa	Diagnostics/RecordingDiagnosticLog.cs	60	review	-	captureConfig=includeOverlay={0}, outputScale={1}, forceFFmpegRecording={2}			
+d66048a258	Diagnostics/RecordingDiagnosticLog.cs	64	review	-	gameGraphicsDevice={0}			
+4d9dc83413	Diagnostics/RecordingDiagnosticLog.cs	67	review	-	initialBackendReason={0}			
+c4a1133b27	Diagnostics/RecordingDiagnosticLog.cs	70	review	-	nativeProbe={0}			
+2e47d59eb5	Diagnostics/RecordingDiagnosticLog.cs	84	review	-	recording session			
+322af3e3d2	Diagnostics/RecordingDiagnosticLog.cs	101	review	-	Record | selectedBackendReason={0}, nativeProbe={1}			
+947fce6d06	Diagnostics/RecordingDiagnosticLog.cs	105	review	-	Record | selectedBackendReason={0}, nativeProbe={1}			
+5eab826892	Diagnostics/RecordingDiagnosticLog.cs	120	preserve	-	{0} | {1}			
+29f858f2b7	Diagnostics/RecordingDiagnosticLog.cs	140	preserve	-	{0} | {1}			
+c2238bc535	Diagnostics/RecordingDiagnosticLog.cs	148	review	-	NativeRecorder failure			
+8d93342a77	Diagnostics/RecordingDiagnosticLog.cs	166	preserve	-	{0} | {1}			
+899039302c	Diagnostics/RecordingDiagnosticLog.cs	183	review	-	Record | gpuVendor={0}, gpuAdapter={1}, 			
+2246f6ae9b	Diagnostics/RecordingDiagnosticLog.cs	184	review	-	backendMode={0}, backendLabel={1}, 			
+d52a3e5e89	Diagnostics/RecordingDiagnosticLog.cs	185	review	-	dalamudApiLevel={0}, nativeNvencSdk={1}, 			
+b51f1ec1f2	Diagnostics/RecordingDiagnosticLog.cs	186	review	-	cpuName={0}, totalMemoryMB={1}			
+5f93e95723	Diagnostics/RecordingDiagnosticLog.cs	216	review	-	FinalFrames | {0}			
+22ccf518fc	Diagnostics/RecordingDiagnosticLog.cs	217	review	-	Session | {0}			
+6422d292fd	Diagnostics/RecordingDiagnosticLog.cs	218	review	-	=== Native recorder diagnostics ended ===			
+0bc20ff557	Diagnostics/RecordingDiagnosticLog.cs	249	review	-	=== Native recorder diagnostics started ===			
+97fbbd6914	Diagnostics/RecordingDiagnosticLog.cs	250	review	-	enableReason={0}			
+9242a48e42	Diagnostics/RecordingDiagnosticLog.cs	262	review	-	Logs			
+7d1553a40d	Diagnostics/RecordingDiagnosticLog.cs	266	preserve	-	-s{0}			
+62b0d1a9f6	Diagnostics/RecordingDiagnosticLog.cs	266	review	-	-implicit			
+14add763e6	Diagnostics/RecordingDiagnosticLog.cs	267	review	-	native-recorder-{0:yyyyMMdd-HHmmss-fff}{1}.log			
+8338d9aed1	Diagnostics/RecordingDiagnosticLog.cs	277	review	-	native-recorder-*.log			
+e1c226625b	Diagnostics/RecordingDiagnosticLog.cs	296	preserve	-	{0:yyyy-MM-dd HH:mm:ss.fff zzz} | {1}{2}			
+80e1aa55f6	Diagnostics/RecordingDiagnosticLog.cs	318	review	-	[diagnostics truncated: middle omitted before upload]			
+67aafe7274	Diagnostics/RecordingDiagnosticLog.cs	333	review	-	native-recorder			
+762092df7b	Diagnostics/RecordingDiagnosticLog.cs	336	review	-	PocketRecorder native recorder diagnostics (sanitized).			
+b46f252210	Diagnostics/RecordingDiagnosticLog.cs	359	parser	-	\n			
+b0f6f5b9c1	Diagnostics/RecordingDiagnosticLog.cs	359	parser	-	\\r			
+cc34394342	Diagnostics/RecordingDiagnosticLog.cs	360	parser	-	\n			
+f0f838c05b	Diagnostics/RecordingDiagnosticLog.cs	360	parser	-	\\n			
+898f821460	Diagnostics/RecordingDiagnosticLog.cs	364	parser	-	<discord-webhook>			
+66ea33063c	Diagnostics/RecordingDiagnosticLog.cs	365	parser	-	\\\\.\\pipe\\<audio>			
+44f9604be6	Diagnostics/RecordingDiagnosticLog.cs	366	parser	-	<path>			
+9474165ab7	Diagnostics/RecordingDiagnosticLog.cs	367	parser	-	<unc-path>			
+a24c550417	Diagnostics/RecordingDiagnosticLog.cs	374	log	-	[Diagnostics] Failed to write native recorder diagnostics: {0}			
+aa91a3bd29	Encoding/FFmpegBootstrapper.cs	12	preserve	-	https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip			
+3cd7d970a2	Encoding/FFmpegBootstrapper.cs	13	review	-	FFmpeg			
+811426d154	Encoding/FFmpegBootstrapper.cs	29	review	-	FFmpeg not found			
+fc38e7eddf	Encoding/FFmpegBootstrapper.cs	52	review	-	Tools			
+3e971e27ad	Encoding/FFmpegBootstrapper.cs	52	review	-	bin			
+2656312e94	Encoding/FFmpegBootstrapper.cs	52	preserve	-	ffmpeg.exe			
+51b1a701f0	Encoding/FFmpegBootstrapper.cs	60	review	-	Manual install/update requested			
+709242b537	Encoding/FFmpegBootstrapper.cs	75	review	-	[FFmpeg] Configured FFmpeg path does not exist: {0}; trying bundled/PATH fallback.			
+b53875eb9a	Encoding/FFmpegBootstrapper.cs	79	parser	-	.exe			
+25a7fa8775	Encoding/FFmpegBootstrapper.cs	81	preserve	-	{0}.exe			
+62d07caa9e	Encoding/FFmpegBootstrapper.cs	85	parser	-	ffmpeg			
+9ce0c2204b	Encoding/FFmpegBootstrapper.cs	86	review	-	[FFmpeg] Configured FFmpeg command was not found on PATH: {0}; trying bundled fallback.			
+f28abb7d87	Encoding/FFmpegBootstrapper.cs	93	review	-	PATH			
+173204cfcf	Encoding/FFmpegBootstrapper.cs	119	review	-	Tools			
+602d7a8fde	Encoding/FFmpegBootstrapper.cs	121	review	-	Downloads			
+afcd26c8d6	Encoding/FFmpegBootstrapper.cs	122	review	-	ffmpeg-{0:N}			
+1b8bb16537	Encoding/FFmpegBootstrapper.cs	123	preserve	-	ffmpeg-latest-win64-gpl.zip			
+91b499d8c5	Encoding/FFmpegBootstrapper.cs	128	review	-	[FFmpeg] {0}. Downloading bundled FFmpeg to plugin config directory: {1}			
+104ba3a918	Encoding/FFmpegBootstrapper.cs	136	preserve	-	ffmpeg.exe			
+bc2c8c0522	Encoding/FFmpegBootstrapper.cs	139	log	-	Downloaded FFmpeg archive did not contain ffmpeg.exe.			
+538323349e	Encoding/FFmpegBootstrapper.cs	149	preserve	-	source.txt			
+0cd5285e14	Encoding/FFmpegBootstrapper.cs	150	review	-	Source: {0}{1}InstalledAt: {2:O}{3}			
+c42b19ed7a	Encoding/FFmpegBootstrapper.cs	152	review	-	[FFmpeg] Bundled FFmpeg installed: {0}			
+ba4ff6c00b	Encoding/FFmpegBootstrapper.cs	167	review	-	PocketRecorder-DalamudPlugin/1.0			
+b2990a15a8	Encoding/FFmpegBootstrapper.cs	192	review	-	[FFmpeg] Downloaded {0}MB / {1}MB...			
+d952b5bc98	Encoding/FFmpegBootstrapper.cs	194	review	-	[FFmpeg] Downloaded {0}MB...			
+f362900685	Encoding/FFmpegEncoderSelector.cs	29	review	-	[FFmpeg] AV1 codec '{0}' is disabled; falling back to auto hardware selection.			
+70bcba308b	Encoding/FFmpegEncoderSelector.cs	38	review	-	manual			
+418b5738b5	Encoding/FFmpegEncoderSelector.cs	39	review	-	manual codec={0}, preset={1}			
+4d13de6dcb	Encoding/FFmpegEncoderSelector.cs	46	review	-	libx264			
+bdcbf8b545	Encoding/FFmpegEncoderSelector.cs	47	review	-	libx264			
+2f7b17ee56	Encoding/FFmpegEncoderSelector.cs	49	review	-	software fallback requested			
+fa01258e80	Encoding/FFmpegEncoderSelector.cs	50	review	-	hardware encoder disabled by configuration			
+7ffac2ef28	Encoding/FFmpegEncoderSelector.cs	53	review	-	{0}|{1}|auto-hardware			
+49524cf185	Encoding/FFmpegEncoderSelector.cs	76	parser	-	h264_nvenc			
+52966f5ec2	Encoding/FFmpegEncoderSelector.cs	77	parser	-	hevc_nvenc			
+4370f20d81	Encoding/FFmpegEncoderSelector.cs	78	preserve	-	p4			
+2180d139f0	Encoding/FFmpegEncoderSelector.cs	80	parser	-	h264_amf			
+98016b23b1	Encoding/FFmpegEncoderSelector.cs	81	parser	-	hevc_amf			
+5f89ade21e	Encoding/FFmpegEncoderSelector.cs	82	review	-	speed			
+a81f38eafd	Encoding/FFmpegEncoderSelector.cs	84	parser	-	h264_qsv			
+9b3a096366	Encoding/FFmpegEncoderSelector.cs	85	parser	-	hevc_qsv			
+9e8fc175ee	Encoding/FFmpegEncoderSelector.cs	86	review	-	veryfast			
+fc51d387d7	Encoding/FFmpegEncoderSelector.cs	88	parser	-	libx			
+215ee9cb47	Encoding/FFmpegEncoderSelector.cs	89	review	-	ultrafast			
+28069c0781	Encoding/FFmpegEncoderSelector.cs	96	parser	-	_nvenc			
+3110f6d0a9	Encoding/FFmpegEncoderSelector.cs	97	parser	-	_amf			
+eefef53e44	Encoding/FFmpegEncoderSelector.cs	98	parser	-	_qsv			
+720b43b667	Encoding/FFmpegEncoderSelector.cs	104	parser	-	auto			
+2a2016b548	Encoding/FFmpegEncoderSelector.cs	110	parser	-	av1			
+5cf3c4aceb	Encoding/FFmpegEncoderSelector.cs	120	preserve	-	hevc_nvenc			
+89b9a02926	Encoding/FFmpegEncoderSelector.cs	121	preserve	-	hevc_amf			
+42f6b90c1e	Encoding/FFmpegEncoderSelector.cs	122	preserve	-	hevc_qsv			
+76688738f1	Encoding/FFmpegEncoderSelector.cs	123	preserve	-	h264_nvenc			
+ce14135530	Encoding/FFmpegEncoderSelector.cs	124	preserve	-	h264_amf			
+9f5a0e6051	Encoding/FFmpegEncoderSelector.cs	125	preserve	-	h264_qsv			
+a9a50e8c1c	Encoding/FFmpegEncoderSelector.cs	133	review	-	{0}: not listed by FFmpeg			
+3c71ee8bdc	Encoding/FFmpegEncoderSelector.cs	140	review	-	[FFmpeg] Auto encoder selected: {0}, preset={1}			
+d9a56d4bf5	Encoding/FFmpegEncoderSelector.cs	142	review	-	selected={0}; preset={1}; candidate={2}: one-frame probe passed			
+1c44df7e4e	Encoding/FFmpegEncoderSelector.cs	143	review	-	selected={0}; preset={1}; priorCandidates={2}			
+970c0d5da6	Encoding/FFmpegEncoderSelector.cs	143	preserve	-	 | 			
+1dec430448	Encoding/FFmpegEncoderSelector.cs	144	review	-	auto hardware probe			
+551e10d3ac	Encoding/FFmpegEncoderSelector.cs	147	preserve	-	{0}: {1}			
+0b04c97928	Encoding/FFmpegEncoderSelector.cs	150	review	-	libx264			
+30f6353bc5	Encoding/FFmpegEncoderSelector.cs	151	review	-	[FFmpeg] No hardware encoder passed probe; falling back to libx264. {0}			
+21b54d76c2	Encoding/FFmpegEncoderSelector.cs	151	preserve	-	 | 			
+8d42307076	Encoding/FFmpegEncoderSelector.cs	153	review	-	libx264			
+a10351dd73	Encoding/FFmpegEncoderSelector.cs	156	review	-	hardware probe failed			
+df8dd2c9b3	Encoding/FFmpegEncoderSelector.cs	157	preserve	-	 | 			
+0430ef851c	Encoding/FFmpegEncoderSelector.cs	161	review	-	libx264			
+25009f2076	Encoding/FFmpegEncoderSelector.cs	162	review	-	[FFmpeg] Hardware encoder probe failed unexpectedly; falling back to libx264. {0}			
+3a80a15c57	Encoding/FFmpegEncoderSelector.cs	164	review	-	libx264			
+12c0cc79bb	Encoding/FFmpegEncoderSelector.cs	167	review	-	hardware probe exception			
+25401ceaf2	Encoding/FFmpegEncoderSelector.cs	174	review	-	-hide_banner			
+727671e0b8	Encoding/FFmpegEncoderSelector.cs	174	review	-	-encoders			
+f1c63505f8	Encoding/FFmpegEncoderSelector.cs	182	parser	-	V			
+3781134191	Encoding/FFmpegEncoderSelector.cs	197	review	-	-nostdin			
+8d51ab1c60	Encoding/FFmpegEncoderSelector.cs	198	review	-	-hide_banner			
+1d76229c58	Encoding/FFmpegEncoderSelector.cs	199	review	-	-loglevel			
+acb5177c15	Encoding/FFmpegEncoderSelector.cs	199	review	-	error			
+42461c7b0b	Encoding/FFmpegEncoderSelector.cs	200	preserve	-	-f			
+84e23f67a8	Encoding/FFmpegEncoderSelector.cs	200	review	-	lavfi			
+826fe98668	Encoding/FFmpegEncoderSelector.cs	201	preserve	-	-i			
+6b40fe1bf7	Encoding/FFmpegEncoderSelector.cs	201	review	-	color=c=black:s=640x360:r=1:d=0.1			
+868eb40e8a	Encoding/FFmpegEncoderSelector.cs	202	review	-	-frames:v			
+1b1a00eb56	Encoding/FFmpegEncoderSelector.cs	202	preserve	-	1			
+5507ad6675	Encoding/FFmpegEncoderSelector.cs	203	review	-	-vf			
+7f706ffb61	Encoding/FFmpegEncoderSelector.cs	203	review	-	format=nv12			
+22401774e3	Encoding/FFmpegEncoderSelector.cs	204	review	-	-c:v			
+c363a3bddd	Encoding/FFmpegEncoderSelector.cs	209	review	-	-preset			
+75b7720e3c	Encoding/FFmpegEncoderSelector.cs	214	preserve	-	-f			
+7a3fad82d0	Encoding/FFmpegEncoderSelector.cs	215	review	-	null			
+eac64a2b60	Encoding/FFmpegEncoderSelector.cs	216	preserve	-	-			
+1f347782b5	Encoding/FFmpegEncoderSelector.cs	243	log	-	Failed to start FFmpeg.			
+0dfa1efe12	Encoding/FFmpegEncoderSelector.cs	262	review	-	probe timed out			
+d33ceec273	Encoding/FFmpegEncoderSelector.cs	280	parser	-	libx			
+e0cff31b94	Encoding/FFmpegEncoderSelector.cs	282	review	-	ultrafast			
+0b5cd711fa	Encoding/FFmpegEncoderSelector.cs	284	parser	-	_nvenc			
+e396ad7d46	Encoding/FFmpegEncoderSelector.cs	285	parser	-	_amf			
+2768d6ad25	Encoding/FFmpegEncoderSelector.cs	286	parser	-	_qsv			
+342059acdb	Encoding/FFmpegEncoderSelector.cs	287	parser	-	ultrafast			
+55473c6b49	Encoding/FFmpegEncoderSelector.cs	288	parser	-	veryfast			
+b7bb8d5d46	Encoding/FFmpegEncoderSelector.cs	290	review	-	auto			
+e38903f24c	Encoding/FFmpegEncoderSelector.cs	306	parser	-	\n			
+e44c2f7fd2	Encoding/FFmpegEncoderSelector.cs	306	parser	-	 			
+02844760ea	Encoding/FFmpegEncoderSelector.cs	306	parser	-	\n			
+0d75d79626	Encoding/FFmpegEncoderSelector.cs	306	parser	-	 			
+1539c058e5	Encoding/FFmpegEncoderSelector.cs	307	preserve	-	...			
+3032494a2b	Encoding/FFmpegEncodingOptions.cs	13	review	-	-tune			
+d9086a89b7	Encoding/FFmpegEncodingOptions.cs	13	review	-	ull			
+28749d0cd0	Encoding/FFmpegEncodingOptions.cs	14	review	-	-bf			
+e6fe84b114	Encoding/FFmpegEncodingOptions.cs	14	preserve	-	0			
+c3c8491e20	Encoding/FFmpegEncodingOptions.cs	15	review	-	-rc-lookahead			
+53bba71f43	Encoding/FFmpegEncodingOptions.cs	15	preserve	-	0			
+dde34dafd3	Encoding/FFmpegEncodingOptions.cs	16	review	-	-delay			
+e4589513d4	Encoding/FFmpegEncodingOptions.cs	16	preserve	-	0			
+10d8fabc9d	Encoding/FFmpegEncodingOptions.cs	17	review	-	-zerolatency			
+727a59eab2	Encoding/FFmpegEncodingOptions.cs	17	preserve	-	1			
+5f43e2434c	Encoding/FFmpegEncodingOptions.cs	24	review	-	-usage			
+0bc7ca73fc	Encoding/FFmpegEncodingOptions.cs	24	review	-	ultralowlatency			
+e9b17bed91	Encoding/FFmpegEncodingOptions.cs	25	review	-	-preanalysis			
+12dddbca62	Encoding/FFmpegEncodingOptions.cs	25	preserve	-	0			
+25daf12306	Encoding/FFmpegEncodingOptions.cs	26	review	-	-async_depth			
+81851f0998	Encoding/FFmpegEncodingOptions.cs	26	preserve	-	1			
+f51b07f68d	Encoding/FFmpegEncodingOptions.cs	28	parser	-	h264_amf			
+b4b4f253ae	Encoding/FFmpegEncodingOptions.cs	29	review	-	-bf			
+ad8fa4b79e	Encoding/FFmpegEncodingOptions.cs	29	preserve	-	0			
+271b90d2ae	Encoding/FFmpegEncodingOptions.cs	36	review	-	-async_depth			
+896adda6c6	Encoding/FFmpegEncodingOptions.cs	36	preserve	-	1			
+06f9fb3338	Encoding/FFmpegEncodingOptions.cs	37	review	-	-look_ahead			
+9957657271	Encoding/FFmpegEncodingOptions.cs	37	preserve	-	0			
+72d16e1377	Encoding/FFmpegEncodingOptions.cs	38	review	-	-bf			
+a4569a423d	Encoding/FFmpegEncodingOptions.cs	38	preserve	-	0			
+e78ebfb0c7	Encoding/FFmpegEncodingOptions.cs	42	parser	-	libx264			
+dde5619b9c	Encoding/FFmpegEncodingOptions.cs	45	review	-	-tune			
+d1aff31dc0	Encoding/FFmpegEncodingOptions.cs	45	review	-	zerolatency			
+66da3f914b	Encoding/FFmpegEncodingOptions.cs	46	review	-	-x264-params			
+1739016287	Encoding/FFmpegEncodingOptions.cs	46	review	-	bframes=0:sync-lookahead=0			
+f3cf12f204	Encoding/FFmpegEncodingOptions.cs	50	parser	-	libx265			
+7d24641c78	Encoding/FFmpegEncodingOptions.cs	53	review	-	-tune			
+a82ce23bf6	Encoding/FFmpegEncodingOptions.cs	53	review	-	zerolatency			
+e4ed239379	Encoding/FFmpegEncodingOptions.cs	54	review	-	-x265-params			
+10337f9a14	Encoding/FFmpegEncodingOptions.cs	54	review	-	bframes=0:rc-lookahead=0			
+6dda9ff155	Encoding/FFmpegEncodingOptions.cs	59	parser	-	_nvenc			
+5bb5f47fcf	Encoding/FFmpegEncodingOptions.cs	62	parser	-	_amf			
+bf2bf0f762	Encoding/FFmpegEncodingOptions.cs	65	parser	-	_qsv			
+3711ab7e7d	Encoding/FFmpegWriter.cs	39	review	-	not-started			
+1876fa1d78	Encoding/FFmpegWriter.cs	54	review	-	FFmpeg stdin.Write			
+12ae235711	Encoding/FFmpegWriter.cs	54	review	-	write			
+ffe3437362	Encoding/FFmpegWriter.cs	55	review	-	FFmpeg native frame snapshot			
+8b0f01b1a8	Encoding/FFmpegWriter.cs	55	review	-	copy			
+1887098823	Encoding/FFmpegWriter.cs	90	review	-	not-started			
+466b748f51	Encoding/FFmpegWriter.cs	103	preserve	-	-y			
+1689571ecc	Encoding/FFmpegWriter.cs	106	review	-	-use_wallclock_as_timestamps			
+738b137b93	Encoding/FFmpegWriter.cs	106	preserve	-	1			
+f5fd61be00	Encoding/FFmpegWriter.cs	107	review	-	-rtbufsize			
+cf33643e8f	Encoding/FFmpegWriter.cs	107	preserve	-	200M			
+ad0acf3652	Encoding/FFmpegWriter.cs	108	preserve	-	-f			
+9c30840bd9	Encoding/FFmpegWriter.cs	108	review	-	rawvideo			
+bb6513ba88	Encoding/FFmpegWriter.cs	109	review	-	-pix_fmt			
+35ab18b7cb	Encoding/FFmpegWriter.cs	110	review	-	-video_size			
+1b3c2f0cbd	Encoding/FFmpegWriter.cs	110	preserve	-	{0}x{1}			
+81cb5f2e69	Encoding/FFmpegWriter.cs	111	review	-	-framerate			
+848ce07f80	Encoding/FFmpegWriter.cs	111	preserve	-	{0}			
+4ae90c2467	Encoding/FFmpegWriter.cs	112	preserve	-	-i			
+b363b4efb0	Encoding/FFmpegWriter.cs	112	preserve	-	-			
+2ca03fc7bc	Encoding/FFmpegWriter.cs	116	review	-	RecAud_{0:N}			
+b5409671e1	Encoding/FFmpegWriter.cs	126	review	-	[FFmpeg] Waiting for audio pipe: {0}			
+ca3b6c2f91	Encoding/FFmpegWriter.cs	128	log	-	[FFmpeg] Audio pipe connected.			
+9d3cdf60b7	Encoding/FFmpegWriter.cs	132	review	-	[FFmpeg] Audio pipe connect failed: {0}			
+65b9cd7847	Encoding/FFmpegWriter.cs	135	review	-	FFmpeg-AudioPipe			
+bd09255821	Encoding/FFmpegWriter.cs	138	review	-	f32le			
+eea732b783	Encoding/FFmpegWriter.cs	138	review	-	s{0}le			
+bccd0939da	Encoding/FFmpegWriter.cs	139	preserve	-	-f			
+49754bd124	Encoding/FFmpegWriter.cs	140	review	-	-ar			
+2991bb9e6c	Encoding/FFmpegWriter.cs	140	preserve	-	{0}			
+c5406d5713	Encoding/FFmpegWriter.cs	141	review	-	-ac			
+db093bc25f	Encoding/FFmpegWriter.cs	141	preserve	-	{0}			
+500ca83959	Encoding/FFmpegWriter.cs	142	preserve	-	-i			
+3dd15f389f	Encoding/FFmpegWriter.cs	142	review	-	\\\\.\\pipe\\{0}			
+336ec88652	Encoding/FFmpegWriter.cs	144	review	-	[FFmpeg] Audio: {0} {1}Hz {2}ch			
+e1cfda6e3b	Encoding/FFmpegWriter.cs	150	review	-	-vf			
+4571a64278	Encoding/FFmpegWriter.cs	151	review	-	scale={0}:{1}:flags=bicubic			
+1788f3dae5	Encoding/FFmpegWriter.cs	154	review	-	-c:v			
+48db5b3c26	Encoding/FFmpegWriter.cs	157	review	-	-preset			
+5dd3a0fc30	Encoding/FFmpegWriter.cs	161	review	-	-b:v			
+a3d9881b36	Encoding/FFmpegWriter.cs	162	review	-	-maxrate			
+da755e8114	Encoding/FFmpegWriter.cs	163	review	-	-bufsize			
+c98923f9d4	Encoding/FFmpegWriter.cs	165	preserve	-	-g			
+9a669fa4c3	Encoding/FFmpegWriter.cs	168	review	-	-pix_fmt			
+6ead20fe77	Encoding/FFmpegWriter.cs	168	review	-	yuv420p			
+ac92b6ee7a	Encoding/FFmpegWriter.cs	169	review	-	-threads			
+dc27a0a17f	Encoding/FFmpegWriter.cs	172	review	-	-fps_mode			
+46c58a3cd6	Encoding/FFmpegWriter.cs	172	review	-	vfr			
+d3dacb9a80	Encoding/FFmpegWriter.cs	177	review	-	-c:a			
+6ca7238386	Encoding/FFmpegWriter.cs	177	review	-	aac			
+ba9ee7e3d9	Encoding/FFmpegWriter.cs	178	review	-	-b:a			
+57512e0f69	Encoding/FFmpegWriter.cs	178	preserve	-	192k			
+4725315529	Encoding/FFmpegWriter.cs	179	review	-	-ar			
+b06035716a	Encoding/FFmpegWriter.cs	179	preserve	-	48000			
+a79f09ccec	Encoding/FFmpegWriter.cs	183	review	-	-flush_packets			
+f653e70e84	Encoding/FFmpegWriter.cs	183	preserve	-	0			
+e825f3500a	Encoding/FFmpegWriter.cs	184	review	-	-movflags			
+fa3abf48c7	Encoding/FFmpegWriter.cs	184	review	-	+faststart			
+c769ae3c12	Encoding/FFmpegWriter.cs	189	review	-	FFmpeg			
+fb61b7a590	Encoding/FFmpegWriter.cs	190	review	-	starting process, video={0}@{1}, pixelFormat={2}/{3}, audio={4}, bitrate={5}, preset={6}, args={7}			
+54917ba159	Encoding/FFmpegWriter.cs	205	review	-	[FFmpeg] Starting: {0} {1}			
+999b5dffb7	Encoding/FFmpegWriter.cs	205	preserve	-	 			
+2fb612560a	Encoding/FFmpegWriter.cs	208	log	-	Failed to start FFmpeg process			
+70c7404e74	Encoding/FFmpegWriter.cs	216	review	-	[FFmpeg] {0}			
+cb17fa11d9	Encoding/FFmpegWriter.cs	217	review	-	FFmpeg stderr			
+f29e513790	Encoding/FFmpegWriter.cs	222	review	-	[FFmpeg] Process started (PID={0}), codec={1}, pix_fmt={2}, {3}@{4}fps			
+fc56e2d398	Encoding/FFmpegWriter.cs	225	review	-	FFmpeg			
+72ba27e6c7	Encoding/FFmpegWriter.cs	226	review	-	process started, pid={0}, codec={1}, pix_fmt={2}, size={3}, fps={4}			
+b46113b09e	Encoding/FFmpegWriter.cs	229	review	-	[FFmpeg] Video timing: rawvideo VFR uses wall-clock timestamps; stale queued frames are dropped instead of synthesized.			
+f74669cd47	Encoding/FFmpegWriter.cs	234	review	-	FFmpeg-VideoWriter			
+d6aab190ad	Encoding/FFmpegWriter.cs	244	review	-	FFmpeg-AudioWriter			
+e24438c85f	Encoding/FFmpegWriter.cs	252	parser	-	libx264			
+66084068a5	Encoding/FFmpegWriter.cs	253	parser	-	libx265			
+3a93755cdd	Encoding/FFmpegWriter.cs	277	review	-	rgba			
+1ce99c409f	Encoding/FFmpegWriter.cs	278	review	-	nv12			
+f2811a1af4	Encoding/FFmpegWriter.cs	279	review	-	bgra			
+5ad411a86b	Encoding/FFmpegWriter.cs	289	review	-	<output>			
+1fdcf93f80	Encoding/FFmpegWriter.cs	290	parser	-	\\\\.\\pipe\\			
+0525a9e9f6	Encoding/FFmpegWriter.cs	291	review	-	\\\\.\\pipe\\<audio>			
+b69cf59d2a	Encoding/FFmpegWriter.cs	296	preserve	-	 			
+a13030396f	Encoding/FFmpegWriter.cs	317	review	-	[FFmpeg] Detached native frame to managed buffer before enqueue. nativeCopies={0}			
+df66c53c3f	Encoding/FFmpegWriter.cs	323	review	-	[FFmpeg] Failed to detach native frame under writer pressure: {0}			
+33a47e0075	Encoding/FFmpegWriter.cs	335	review	-	[FFmpeg] Video queue full, dropped a captured frame. dropped={0}			
+1b4299e4d1	Encoding/FFmpegWriter.cs	355	review	-	[FFmpeg] Audio queue full, dropped oldest packet to catch up. droppedAudio={0}			
+716cc7e7a8	Encoding/FFmpegWriter.cs	363	review	-	[FFmpeg] Audio queue full, dropped incoming packet. droppedAudio={0}			
+8cd156bd26	Encoding/FFmpegWriter.cs	369	review	-	[FFmpeg] Video writer thread started.			
+6b871f7750	Encoding/FFmpegWriter.cs	391	review	-	[FFmpeg] Video writer stopped while writing: {0}			
+373ad5d8b0	Encoding/FFmpegWriter.cs	395	review	-	[FFmpeg] Video write failed: {0}			
+60619b8125	Encoding/FFmpegWriter.cs	396	review	-	FFmpeg			
+aaf387ecce	Encoding/FFmpegWriter.cs	396	review	-	video write failed, exception={0}			
+5618411da7	Encoding/FFmpegWriter.cs	397	review	-	FFmpeg video write failed: {0}			
+68860cfab7	Encoding/FFmpegWriter.cs	413	review	-	[FFmpeg] Final tail frame failed: {0}			
+7d801b9663	Encoding/FFmpegWriter.cs	421	review	-	[FFmpeg] Video writer thread exiting. input={0}, output={1}, tailDuplicates={2}, dropped={3}, staleDrops={4}, nativeCopies={5}, droppedAudio={6}			
+2ae3f3d96b	Encoding/FFmpegWriter.cs	478	review	-	[FFmpeg] Written {0} video frames (input={1}, tailDuplicates={2}, dropped={3}, staleDrops={4}, nativeCopies={5}), {6} audio packets, droppedAudio={7}			
+023af613b4	Encoding/FFmpegWriter.cs	512	review	-	[FFmpeg] Dropped stale queued video frames to catch up. staleDrops={0}, dropped={1}			
+c20e5ee7fc	Encoding/FFmpegWriter.cs	654	review	-	[FFmpeg] Audio writer thread started.			
+1294e66473	Encoding/FFmpegWriter.cs	664	review	-	[FFmpeg] Audio pipe not connected after 5s, abandoning audio.			
+e8d54f1f3d	Encoding/FFmpegWriter.cs	685	review	-	[FFmpeg] Audio writer thread exiting.			
+e431b8117a	Encoding/FFmpegWriter.cs	694	review	-	[FFmpeg] Stopping... input={0}, output={1}, tailDuplicates={2}, dropped={3}, staleDrops={4}, nativeCopies={5}, audioPackets={6}, droppedAudio={7}			
+73f8adb341	Encoding/FFmpegWriter.cs	697	review	-	FFmpeg			
+b4aff213d4	Encoding/FFmpegWriter.cs	698	review	-	stopping, input={0}, output={1}, tailDuplicates={2}, dropped={3}, staleDrops={4}, nativeCopies={5}, audioPackets={6}, droppedAudio={7}, finalDuration={8}			
+37d446bcd3	Encoding/FFmpegWriter.cs	709	log	-	[FFmpeg] Video writer did not finish in 5s; closing input to unblock quick stop.			
+82d0ab1e42	Encoding/FFmpegWriter.cs	710	review	-	FFmpeg			
+5e19dd9b8b	Encoding/FFmpegWriter.cs	710	review	-	video writer did not finish in 5s; closing stdin			
+f03afca833	Encoding/FFmpegWriter.cs	714	log	-	[FFmpeg] Video writer still did not exit after stdin close.			
+53f96118e4	Encoding/FFmpegWriter.cs	715	review	-	FFmpeg			
+026463b63b	Encoding/FFmpegWriter.cs	715	review	-	video writer still did not exit after stdin close			
+940c171c9c	Encoding/FFmpegWriter.cs	720	log	-	[FFmpeg] Audio writer did not finish in 5s; closing input with remaining packets unwritten.			
+b995d0632f	Encoding/FFmpegWriter.cs	721	review	-	FFmpeg			
+65af570bb1	Encoding/FFmpegWriter.cs	721	review	-	audio writer did not finish in 5s			
+18cc50282d	Encoding/FFmpegWriter.cs	733	log	-	[FFmpeg] Waiting for FFmpeg to finalize...			
+46fa601d5b	Encoding/FFmpegWriter.cs	734	review	-	FFmpeg			
+eef571bcbc	Encoding/FFmpegWriter.cs	734	review	-	waiting for process finalize			
+367775686e	Encoding/FFmpegWriter.cs	737	log	-	[FFmpeg] FFmpeg did not exit in 30s, killing.			
+11fee1fe06	Encoding/FFmpegWriter.cs	738	review	-	FFmpeg			
+dabe0d3d21	Encoding/FFmpegWriter.cs	738	review	-	process did not exit in 30s; killing			
+7a4d3c7b6f	Encoding/FFmpegWriter.cs	743	log	-	[FFmpeg] Process exited.			
+29542250cb	Encoding/FFmpegWriter.cs	744	review	-	unknown			
+0a8beb50c6	Encoding/FFmpegWriter.cs	745	parser	-	0			
+f461fac8de	Encoding/FFmpegWriter.cs	746	review	-	FFmpeg			
+1b4708b1ea	Encoding/FFmpegWriter.cs	746	review	-	process exited abnormally, exitCode={0}			
+62dd8f0b0f	Encoding/FFmpegWriter.cs	747	review	-	FFmpeg			
+0a241ef5a9	Encoding/FFmpegWriter.cs	747	review	-	process exited, exitCode={0}			
+2ebf1ca30e	Encoding/FFmpegWriter.cs	759	parser	-	0			
+c3a66870bd	Encoding/FFmpegWriter.cs	762	review	-	incomplete-observation			
+048044002d	Encoding/FFmpegWriter.cs	763	review	-	ok			
+ebc3dc9ba3	Encoding/FFmpegWriter.cs	763	review	-	fault			
+ce445ea467	Encoding/FFmpegWriter.cs	769	review	-	input={0}, 			
+00c3cb8430	Encoding/FFmpegWriter.cs	770	review	-	output={0}, 			
+b02c723c3f	Encoding/FFmpegWriter.cs	771	review	-	tailDuplicates={0}, 			
+477923f671	Encoding/FFmpegWriter.cs	772	review	-	dropped={0}, 			
+9547971ddc	Encoding/FFmpegWriter.cs	773	review	-	staleDrops={0}, 			
+98d4a30022	Encoding/FFmpegWriter.cs	774	review	-	nativeCopies={0}, 			
+1568df53aa	Encoding/FFmpegWriter.cs	775	review	-	audioPackets={0}, 			
+c895d28440	Encoding/FFmpegWriter.cs	776	review	-	droppedAudio={0}, 			
+e1eceda08d	Encoding/FFmpegWriter.cs	777	review	-	exitCode={0}, 			
+3290b55ead	Encoding/FFmpegWriter.cs	778	review	-	ffmpegLayerDiagnosis=overall:{0},rawInput:{1},			
+ed1efecb15	Encoding/FFmpegWriter.cs	779	review	-	delivery:{0},			
+d488ecb023	Encoding/FFmpegWriter.cs	779	review	-	no-drops			
+4337e58219	Encoding/FFmpegWriter.cs	779	review	-	missing-or-dropped			
+bc51913d96	Encoding/FFmpegWriter.cs	780	review	-	process:{0},			
+ff6fb27c99	Encoding/FFmpegWriter.cs	780	review	-	exit-0			
+abcf3837f0	Encoding/FFmpegWriter.cs	780	review	-	nonzero-or-missing-exit			
+b736eb5667	Encoding/FFmpegWriter.cs	781	review	-	audio:{0}, 			
+e86dd8013e	Encoding/FFmpegWriter.cs	781	review	-	ok			
+e3ac3a40e4	Encoding/FFmpegWriter.cs	781	review	-	missing-or-dropped			
+4d073226d7	Encoding/FFmpegWriter.cs	782	preserve	-	{0}, 			
+4e26e0a1d3	Encoding/FFmpegWriter.cs	783	review	-	outputFileBytes={0},approxContainerBitrateBps={1}			
+178ee066c3	Encoding/FFmpegWriter.cs	792	review	-	[FFmpeg] Raw encoder-input diagnostics: {0}			
+dff093bd4f	Encoding/FFmpegWriter.cs	793	review	-	FFmpeg			
+b8d3e5e42c	Encoding/FFmpegWriter.cs	793	review	-	raw encoder-input diagnostics: {0}			
+7d01de25a8	Encoding/FFmpegWriter.cs	821	review	-	[FFmpeg] Fatal error callback failed: {0}			
+b797efd6f6	Encoding/NativeRecorderDllResolver.cs	25	review	-	plugin interface			
+1b6c182fc9	Encoding/NativeRecorderDllResolver.cs	27	preserve	-	InstalledPlugins			
+13c2c8b370	Encoding/NativeRecorderDllResolver.cs	36	review	-	installed plugin			
+731c174c14	Encoding/NativeRecorderDllResolver.cs	58	parser	-	PocketRecorder			
+8e250453ba	Encoding/NativeRecorderDllResolver.cs	95	log	-	[NativeRecorder] Native search directories from {0}: {1}			
+fb3b236a9e	Encoding/NativeRecorderDllResolver.cs	95	preserve	-	; 			
+b8ec4347c0	Encoding/NativeRecorderDllResolver.cs	101	preserve	-	InternalName			
+a8cca633bb	Encoding/NativeRecorderDllResolver.cs	102	review	-	Name			
+9c9c199a4d	Encoding/NativeRecorderDllResolver.cs	103	parser	-	PocketRecorder			
+872e5f5902	Encoding/NativeRecorderDllResolver.cs	104	parser	-	Pocket Recorder			
+397cfed538	Encoding/NativeRecorderDllResolver.cs	118	parser	-	Path			
+7d5277ca4a	Encoding/NativeRecorderDllResolver.cs	119	parser	-	Directory			
+12d21961e7	Encoding/NativeRecorderDllResolver.cs	120	parser	-	Location			
+1b3cafdba3	Encoding/NativeRecorderDllResolver.cs	121	parser	-	Assembly			
+294f632707	Encoding/NativeRecorderDllResolver.cs	122	parser	-	Source			
+950306acd9	Encoding/NativeRecorderRuntime.cs	13	review	-	abi13			
+0594bbbb0d	Encoding/NativeRecorderRuntime.cs	14	review	-	NativeRecorder ABI13			
+0c562abb00	Encoding/NativeRecorderRuntime.cs	16	preserve	-	NativeRecorder.abi13.dll			
+d413401e19	Encoding/NativeRecorderRuntime.cs	17	preserve	-	NativeRecorder.dll			
+a77f9d0b06	Encoding/NativeRecorderRuntime.cs	19	review	-	single ABI13 native DLL; NVENC is built with SDK 12.x for lower driver requirements.			
+2f8a8fa05d	Encoding/NativeRecorderRuntime.cs	88	review	-	{0} native DLL was not found.			
+5184136bed	Encoding/NativeRecorderRuntime.cs	97	review	-	NativeRecorder ABI mismatch: expected {0}, got {1}.			
+e511ca0d30	Encoding/NativeRecorderRuntime.cs	105	review	-	NativeRecorder probe failed: 0x{0:X8}.			
+ba0863a974	Encoding/NativeRecorderRuntime.cs	115	review	-	NativeRecorder probe reported unavailable.			
+37ceef30e4	Encoding/NativeRecorderRuntime.cs	123	review	-	{0} D3D11 texture recorder available.			
+d53513525b	Encoding/NativeRecorderRuntime.cs	131	review	-	NativeRecorder probe exception: {0}			
+bfeb99993c	Encoding/NativeRecorderRuntime.cs	143	review	-	{0} native DLL was not found.			
+3c32bfbf4f	Encoding/NativeRecorderRuntime.cs	152	review	-	NativeRecorder ABI mismatch: expected {0}, got {1}.			
+72fef088b0	Encoding/NativeRecorderRuntime.cs	158	review	-	{0} native DLL loaded.			
+9c188850ac	Encoding/NativeRecorderRuntime.cs	159	review	-	diagnostics unavailable			
+34d15cf47b	Encoding/NativeRecorderRuntime.cs	163	review	-	NativeRecorder runtime probe exception: {0}			
+d78a899fb4	Encoding/NativeRecorderRuntime.cs	179	log	-	{0} native DLL was not found.			
+c6d159b37d	Encoding/NativeRecorderRuntime.cs	183	log	-	NativeRecorder ABI mismatch: expected {0}, got {1}.			
+622f21b06b	Encoding/NativeRecorderRuntime.cs	215	review	-	NativeRecorder create failed			
+7795e516f2	Encoding/NativeRecorderRuntime.cs	217	log	-	NativeRecorder create returned a null handle.			
+6c279f33c0	Encoding/NativeRecorderRuntime.cs	234	review	-	{0} native DLL was not found.			
+c8cd485728	Encoding/NativeRecorderRuntime.cs	245	review	-	NativeRecorder ABI mismatch: expected {0}, got {1}.			
+03b4f03d70	Encoding/NativeRecorderRuntime.cs	251	review	-	NativeRecorder diagnostics exception: {0}			
+867fcdba86	Encoding/NativeRecorderRuntime.cs	259	preserve	-	nvencBuildSdk			
+0bb8ef7ff4	Encoding/NativeRecorderRuntime.cs	260	preserve	-	nvencBuildApi			
+8f47d2ebdd	Encoding/NativeRecorderRuntime.cs	261	preserve	-	nvencDriverApi			
+5b612361ee	Encoding/NativeRecorderRuntime.cs	266	review	-	dll={0}			
+74aa7f5fdc	Encoding/NativeRecorderRuntime.cs	268	review	-	sdk={0}			
+6c9541c14c	Encoding/NativeRecorderRuntime.cs	270	review	-	api={0}			
+7c092d70a9	Encoding/NativeRecorderRuntime.cs	272	review	-	driverApi={0}			
+5c5b7a7e00	Encoding/NativeRecorderRuntime.cs	274	preserve	-	, 			
+d2e9166fd9	Encoding/NativeRecorderRuntime.cs	288	review	-	NativeRecorder texture submit failed			
+75d4f32203	Encoding/NativeRecorderRuntime.cs	297	review	-	NativeRecorder audio submit failed			
+864aa7f4e9	Encoding/NativeRecorderRuntime.cs	307	review	-	NativeRecorder stop failed			
+37a54032ad	Encoding/NativeRecorderRuntime.cs	337	review	-	{0} [native status reached the {1}-byte managed buffer and may be truncated]			
+c071669f6b	Encoding/NativeRecorderRuntime.cs	369	preserve	-	{0} ({1})			
+f221b38a25	Encoding/NativeRecorderRuntime.cs	370	review	-	Failed to load {0}: {1}. {2}			
+ea1bee7ee1	Encoding/NativeRecorderRuntime.cs	374	preserve	-	pr_get_abi_version			
+bb5f34c848	Encoding/NativeRecorderRuntime.cs	375	preserve	-	pr_probe			
+0b1a76def1	Encoding/NativeRecorderRuntime.cs	376	preserve	-	pr_create			
+951b44083f	Encoding/NativeRecorderRuntime.cs	377	preserve	-	pr_submit_d3d11_shared_texture			
+3fa5be428a	Encoding/NativeRecorderRuntime.cs	378	preserve	-	pr_submit_audio			
+4db6088a10	Encoding/NativeRecorderRuntime.cs	379	preserve	-	pr_stop			
+676fbdf6a5	Encoding/NativeRecorderRuntime.cs	380	preserve	-	pr_destroy			
+f346055d30	Encoding/NativeRecorderRuntime.cs	381	preserve	-	pr_get_last_error			
+411aa9672d	Encoding/NativeRecorderRuntime.cs	385	review	-	NativeRecorder exports are incomplete in {0}.			
+37d794fabc	Encoding/NativeRecorderRuntime.cs	392	preserve	-	pr_get_diagnostics_report			
+9342b85559	Encoding/NativeRecorderRuntime.cs	393	log	-	[NativeRecorder] Loaded {0}: {1} (ABI {2}, {3}, NvEncoderD3D11/libavformat preferred, AMF/libavformat AMD path available, oneVPL/libavformat Intel path available)			
+2e851b04f9	Encoding/NativeRecorderRuntime.cs	399	review	-	Failed to load {0}. 			
+c4dd8d96b6	Encoding/NativeRecorderRuntime.cs	400	review	-	Failed candidates: {0}			
+0747d16e7e	Encoding/NativeRecorderRuntime.cs	400	preserve	-	; 			
+4090385836	Encoding/NativeRecorderRuntime.cs	404	review	-	{0} native DLL was not found. 			
+ea03ac44cc	Encoding/NativeRecorderRuntime.cs	405	review	-	Searched: {0}			
+ec022ab8d6	Encoding/NativeRecorderRuntime.cs	405	preserve	-	; 			
+869d634ef5	Encoding/NativeRecorderRuntime.cs	433	review	-	abi={0}/{1}			
+cb30d06537	Encoding/NativeRecorderRuntime.cs	434	review	-	runtime={0}			
+617654685b	Encoding/NativeRecorderRuntime.cs	435	review	-	loadedDll={0}			
+190a039f93	Encoding/NativeRecorderRuntime.cs	436	review	-	nativeDllOrder={0}			
+5cb716e5f5	Encoding/NativeRecorderRuntime.cs	437	review	-	adapter={0}			
+c6e484894c	Encoding/NativeRecorderRuntime.cs	438	review	-	isSupportedAdapter={0}			
+1b0f732c3e	Encoding/NativeRecorderRuntime.cs	439	review	-	supportsD3D11TextureInput={0}			
+2b01d0f20f	Encoding/NativeRecorderRuntime.cs	440	review	-	message={0}			
+f3065dc090	Encoding/NativeRecorderRuntime.cs	445	review	-	nativeReport={0}			
+7fc73750cb	Encoding/NativeRecorderRuntime.cs	451	review	-	lastStatus={0}			
+db4c2dd027	Encoding/NativeRecorderRuntime.cs	457	review	-	reason={0}			
+c3c3327fb5	Encoding/NativeRecorderRuntime.cs	460	preserve	-	; 			
+996f3704a0	Encoding/NativeRecorderRuntime.cs	467	review	-	abi=not-loaded/{0}			
+14798a4cca	Encoding/NativeRecorderRuntime.cs	468	review	-	runtime={0}			
+7c4fbfb57c	Encoding/NativeRecorderRuntime.cs	469	review	-	nativeDllOrder={0}			
+4885608d10	Encoding/NativeRecorderRuntime.cs	470	review	-	reason={0}			
+5eac47f5bc	Encoding/NativeRecorderRuntime.cs	475	review	-	nativeReport={0}			
+181256f23c	Encoding/NativeRecorderRuntime.cs	479	review	-	lastStatus={0}			
+645d9768e7	Encoding/NativeRecorderRuntime.cs	481	preserve	-	; 			
+8503408357	Encoding/NativeRecorderRuntime.cs	517	preserve	-	=			
+8e040417b3	Encoding/NativeRecorderRuntime.cs	531	review	-	<none>			
+8821fc6658	Encoding/NativeRecorderRuntime.cs	551	log	-	{0}: 0x{1:X8}. {2}			
+3cc8937971	Encoding/NativeRecorderRuntime.cs	553	log	-	{0}: 0x{1:X8}.			
+16ba7855c1	Encoding/NativeRecorderSession.cs	26	log	-	NativeRecorder requires a D3D11 shared texture handle.			
+25285e22a8	Encoding/NativeRecorderSession.cs	28	log	-	NativeRecorder requires the source D3D11 device for adapter matching.			
+d1d347f2ee	Encoding/NativeRecorderSession.cs	44	log	-	NativeRecorder requires a D3D11 shared texture handle.			
+f2e20793f7	Encoding/NativeRecorderSession.cs	46	log	-	NativeRecorder requires the source D3D11 device for adapter matching.			
+de7c7763ca	Encoding/NativeRecorderTimingDiagnostics.cs	106	review	-	outputTiming=obsStyleSharedTextureCfr			
+83af0fbb42	Encoding/NativeRecorderTimingDiagnostics.cs	107	review	-	, targetFrameMs=			
+0bed7eaa1f	Encoding/NativeRecorderTimingDiagnostics.cs	108	review	-	, captureDeltaMs=			
+afa785dcdf	Encoding/NativeRecorderTimingDiagnostics.cs	109	review	-	, captureJitterMs=			
+1bd784e69d	Encoding/NativeRecorderTimingDiagnostics.cs	110	review	-	, earlyFrames=			
+caae34cc58	Encoding/NativeRecorderTimingDiagnostics.cs	111	review	-	, lateFrames=			
+af71a7ad17	Encoding/NativeRecorderTimingDiagnostics.cs	112	review	-	, longGapFrames=			
+5d4490325d	Encoding/NativeRecorderTimingDiagnostics.cs	113	review	-	, maxConsecutiveLongGaps=			
+00ddd5d1cc	Encoding/NativeRecorderTimingDiagnostics.cs	114	review	-	, nonMonotonicCaptureFrames=			
+f1230d7663	Encoding/NativeRecorderTimingDiagnostics.cs	115	review	-	, sampleAgeMs=			
+92426c1013	Encoding/NativeRecorderTimingDiagnostics.cs	116	review	-	, sampleAgeOverBudgetFrames=			
+fc48c1b57d	Encoding/NativeRecorderTimingDiagnostics.cs	117	review	-	, submitMs=			
+6c42840d32	Encoding/NativeRecorderTimingDiagnostics.cs	118	review	-	, acceptedSubmitMs=			
+b9441b4c76	Encoding/NativeRecorderTimingDiagnostics.cs	119	review	-	, rejectedSubmitMs=			
+6ba3815307	Encoding/NativeRecorderTimingDiagnostics.cs	120	review	-	, submitOverBudgetFrames=			
+7ef8a61d0b	Encoding/NativeRecorderTimingDiagnostics.cs	121	review	-	, thresholds=early<75%,late>125%,longGap>200%			
+59ea47dc7b	Encoding/NativeRecorderTimingDiagnostics.cs	128	review	-	count=0			
+bd8644b5c7	Encoding/NativeRecorderTimingDiagnostics.cs	137	review	-	count=0			
+1028578961	Encoding/NativeRecorderTimingDiagnostics.cs	155	review	-	count=			
+640b38d99d	Encoding/NativeRecorderTimingDiagnostics.cs	156	review	-	,sampled=			
+908e0489cb	Encoding/NativeRecorderTimingDiagnostics.cs	157	review	-	,avg=			
+c2c440789c	Encoding/NativeRecorderTimingDiagnostics.cs	158	preserve	-	,p50=			
+0dea8802a7	Encoding/NativeRecorderTimingDiagnostics.cs	159	preserve	-	,p95=			
+562c49b5c1	Encoding/NativeRecorderTimingDiagnostics.cs	160	preserve	-	,p99=			
+c77a2b076d	Encoding/NativeRecorderTimingDiagnostics.cs	161	review	-	,max=			
+9a226d9c13	Encoding/NativeRecorderTimingDiagnostics.cs	175	preserve	-	0.###			
+575ccbb676	Encoding/NativeRecorderWriter.cs	67	preserve	-	H.264			
+33a87047f2	Encoding/NativeRecorderWriter.cs	67	review	-	HEVC			
+9fe601f54a	Encoding/NativeRecorderWriter.cs	81	log	-	NativeRecorder requires D3D11 texture frames, got {0}.			
+de5488f857	Encoding/NativeRecorderWriter.cs	114	review	-	starting native writer, video={0}@{1}, codec={2}, requested={3}, audio={4}, bitrate={5}			
+180e46dbab	Encoding/NativeRecorderWriter.cs	115	preserve	-	NativeRecorder			
+4922edc0e9	Encoding/NativeRecorderWriter.cs	116	preserve	-	NativeRecorder			
+4b58c4cfcc	Encoding/NativeRecorderWriter.cs	128	review	-	NativeRecorder create status			
+704e298faa	Encoding/NativeRecorderWriter.cs	134	review	-	NativeRecorder-VideoWriter			
+a1deb1fdea	Encoding/NativeRecorderWriter.cs	144	review	-	NativeRecorder-AudioWriter			
+6d79f6649d	Encoding/NativeRecorderWriter.cs	149	review	-	[NativeRecorder] Started native D3D11 texture writer: {0}@{1}fps, codec={2}, requested={3}, audio={4}, bitrate={5}			
+680262f2bf	Encoding/NativeRecorderWriter.cs	150	review	-	video timing: CFR output clock sampling the current shared texture, frameDurationHns={0}; capture notifications are not queued as historical frames.			
+46e75e8743	Encoding/NativeRecorderWriter.cs	151	review	-	[NativeRecorder] {0}			
+ab36c7f908	Encoding/NativeRecorderWriter.cs	152	preserve	-	NativeRecorder			
+919a38aa4d	Encoding/NativeRecorderWriter.cs	153	preserve	-	NativeRecorder			
+6f7d908bc4	Encoding/NativeRecorderWriter.cs	165	review	-	[NativeRecorder] Dropped non-mailbox D3D11 frame: {0}.			
+5fc1651594	Encoding/NativeRecorderWriter.cs	194	review	-	[NativeRecorder] Audio queue full, dropped a packet.			
+e5893854ec	Encoding/NativeRecorderWriter.cs	203	log	-	NativeRecorder did not accept the first video frame within {0}ms.			
+ef14ddb0fe	Encoding/NativeRecorderWriter.cs	206	log	-	NativeRecorder failed to submit the first video frame.			
+b9cb96aa5f	Encoding/NativeRecorderWriter.cs	211	review	-	[NativeRecorder] Video writer thread started.			
+e24373df20	Encoding/NativeRecorderWriter.cs	282	review	-	[NativeRecorder] Video writer stopped while submitting: {0}			
+848b8eacc6	Encoding/NativeRecorderWriter.cs	286	review	-	[NativeRecorder] Video submit failed: {0}			
+87a522c79e	Encoding/NativeRecorderWriter.cs	288	preserve	-	NativeRecorder			
+92da99aa5d	Encoding/NativeRecorderWriter.cs	289	review	-	video submit failed, exception={0}, lastStatus={1}			
+2cc81e6b33	Encoding/NativeRecorderWriter.cs	291	preserve	-	NativeRecorder			
+8d8ddb15f2	Encoding/NativeRecorderWriter.cs	292	review	-	video submit failed, exception={0}, lastStatus={1}			
+3a424ba8f2	Encoding/NativeRecorderWriter.cs	294	review	-	NativeRecorder video submit failed: {0}			
+a735529639	Encoding/NativeRecorderWriter.cs	304	review	-	[NativeRecorder] Video writer thread exiting. input={0}, submitted={1}, duplicates={2}, {3}, {4}			
+77fc064085	Encoding/NativeRecorderWriter.cs	305	review	-	[NativeRecorder] Timing diagnostics: {0}			
+d09bd26a3b	Encoding/NativeRecorderWriter.cs	307	preserve	-	NativeRecorder			
+2f7abc7a6c	Encoding/NativeRecorderWriter.cs	308	review	-	video writer exiting, input={0}, submitted={1}, duplicates={2}, {3}, {4}			
+c8f0cef047	Encoding/NativeRecorderWriter.cs	310	preserve	-	NativeRecorder			
+96c3b50315	Encoding/NativeRecorderWriter.cs	311	review	-	timing diagnostics: {0}			
+d11028f452	Encoding/NativeRecorderWriter.cs	313	preserve	-	NativeRecorder			
+54ae009d64	Encoding/NativeRecorderWriter.cs	314	review	-	video writer exiting, input={0}, submitted={1}, duplicates={2}, {3}, {4}			
+1d5a75e3e9	Encoding/NativeRecorderWriter.cs	316	preserve	-	NativeRecorder			
+2b772f612a	Encoding/NativeRecorderWriter.cs	317	review	-	timing diagnostics: {0}			
+2a18ace20d	Encoding/NativeRecorderWriter.cs	416	review	-	 lastStatus={0}			
+a3cbc40b4a	Encoding/NativeRecorderWriter.cs	417	review	-	duplicate			
+e3d0cb651b	Encoding/NativeRecorderWriter.cs	417	review	-	real			
+3f1f209826	Encoding/NativeRecorderWriter.cs	418	review	-	[NativeRecorder] Native texture was not ready, dropped one {0} output tick. dropped={1}, realTickDrops={2}, duplicateTickDrops={3}.{4}			
+5349fbd970	Encoding/NativeRecorderWriter.cs	426	log	-	NativeRecorder did not accept the startup texture.			
+3488cb0db0	Encoding/NativeRecorderWriter.cs	427	log	-	NativeRecorder did not accept the startup texture. {0}			
+1e6fae4dc1	Encoding/NativeRecorderWriter.cs	446	review	-	, nativeStatus=[{0}]			
+367d46f13b	Encoding/NativeRecorderWriter.cs	447	review	-	Submitted {0} texture frames (input={1}, duplicates={2}, {3}), audioPackets={4}, audioInput={5}, audioQueueDrops={6}{7}			
+207e6b3909	Encoding/NativeRecorderWriter.cs	448	review	-	[NativeRecorder] {0}			
+f41e0ab585	Encoding/NativeRecorderWriter.cs	449	preserve	-	NativeRecorder			
+41ff20ba91	Encoding/NativeRecorderWriter.cs	478	review	-	[NativeRecorder] Source frame id regressed. outputTimestampHns={0}, sourceFrameId={1}, previousSourceFrameId={2}, maxSourceFrameId={3}, regressionDistance={4}, distanceFromMax={5}, duplicate={6}, regressions={7}			
+e557e60f08	Encoding/NativeRecorderWriter.cs	511	review	-	Native backend status			
+5906a05c94	Encoding/NativeRecorderWriter.cs	512	review	-	First texture submit status			
+f462f723ec	Encoding/NativeRecorderWriter.cs	532	review	-	[NativeRecorder] First texture accepted after retry. attempts={0}, retryMs={1}			
+87af275433	Encoding/NativeRecorderWriter.cs	539	review	-	 lastStatus={0}			
+30497b64ff	Encoding/NativeRecorderWriter.cs	540	review	-	[NativeRecorder] First texture was not ready after retry. attempts={0}, retryMs={1}.{2}			
+96f98be029	Encoding/NativeRecorderWriter.cs	542	preserve	-	NativeRecorder			
+3c560f4c97	Encoding/NativeRecorderWriter.cs	543	review	-	first texture was not ready after retry, attempts={0}, retryMs={1}, lastStatus={2}			
+a4d690ee7e	Encoding/NativeRecorderWriter.cs	555	review	-	[NativeRecorder] Audio writer thread started.			
+d2457a46c9	Encoding/NativeRecorderWriter.cs	567	review	-	[NativeRecorder] Audio writer stopped while submitting: {0}			
+af5b53443c	Encoding/NativeRecorderWriter.cs	570	review	-	[NativeRecorder] Audio submit failed: {0}			
+217dc8cfea	Encoding/NativeRecorderWriter.cs	572	preserve	-	NativeRecorder			
+f9193f1f13	Encoding/NativeRecorderWriter.cs	573	review	-	audio submit failed, exception={0}, lastStatus={1}			
+34a3d6f417	Encoding/NativeRecorderWriter.cs	575	preserve	-	NativeRecorder			
+c6d5a2960b	Encoding/NativeRecorderWriter.cs	576	review	-	audio submit failed, exception={0}, lastStatus={1}			
+97ee318a53	Encoding/NativeRecorderWriter.cs	582	review	-	[NativeRecorder] Audio writer thread exiting.			
+4346b38060	Encoding/NativeRecorderWriter.cs	596	review	-	[NativeRecorder] Stopping... input={0}, submitted={1}, duplicates={2}, {3}, audioPackets={4}			
+fd3901ab03	Encoding/NativeRecorderWriter.cs	598	preserve	-	NativeRecorder			
+7f66f0ea47	Encoding/NativeRecorderWriter.cs	599	review	-	stopping, input={0}, submitted={1}, duplicates={2}, {3}, audioPackets={4}, finalDuration={5}			
+36e903fa60	Encoding/NativeRecorderWriter.cs	601	preserve	-	NativeRecorder			
+9b2e328d68	Encoding/NativeRecorderWriter.cs	602	review	-	stopping, input={0}, submitted={1}, duplicates={2}, {3}, audioPackets={4}, finalDuration={5}			
+942bd2d406	Encoding/NativeRecorderWriter.cs	609	review	-	[NativeRecorder] Video writer did not finish in 5s.			
+2738fab901	Encoding/NativeRecorderWriter.cs	610	preserve	-	NativeRecorder			
+1b92758629	Encoding/NativeRecorderWriter.cs	610	review	-	video writer did not finish in 5s			
+9ad4d65f12	Encoding/NativeRecorderWriter.cs	611	preserve	-	NativeRecorder			
+d81f1e1a68	Encoding/NativeRecorderWriter.cs	611	review	-	video writer did not finish in 5s			
+b6f3699fdf	Encoding/NativeRecorderWriter.cs	616	review	-	[NativeRecorder] Audio writer did not finish in 5s.			
+fcf0b395f8	Encoding/NativeRecorderWriter.cs	617	preserve	-	NativeRecorder			
+3ff96731ea	Encoding/NativeRecorderWriter.cs	617	review	-	audio writer did not finish in 5s			
+e6384dba5e	Encoding/NativeRecorderWriter.cs	618	preserve	-	NativeRecorder			
+755363086e	Encoding/NativeRecorderWriter.cs	618	review	-	audio writer did not finish in 5s			
+1bdcc9eed2	Encoding/NativeRecorderWriter.cs	621	preserve	-	NativeRecorder			
+fd3e37b002	Encoding/NativeRecorderWriter.cs	621	review	-	entering native session stop			
+2edc2fe40f	Encoding/NativeRecorderWriter.cs	622	preserve	-	NativeRecorder			
+eecbfe4476	Encoding/NativeRecorderWriter.cs	622	review	-	entering native session stop			
+9320e95a56	Encoding/NativeRecorderWriter.cs	624	preserve	-	NativeRecorder			
+c9eaa41a60	Encoding/NativeRecorderWriter.cs	624	review	-	native session stop returned			
+260606da82	Encoding/NativeRecorderWriter.cs	625	preserve	-	NativeRecorder			
+6b6911a284	Encoding/NativeRecorderWriter.cs	625	review	-	native session stop returned			
+4e2f057474	Encoding/NativeRecorderWriter.cs	627	review	-	Native writer finalized			
+6a357bbe2c	Encoding/NativeRecorderWriter.cs	628	review	-	Native writer finalized			
+5dac76524e	Encoding/NativeRecorderWriter.cs	656	review	-	dropped={0}, 			
+1e1675e151	Encoding/NativeRecorderWriter.cs	657	review	-	realTickDrops={0}, 			
+65f1e03e31	Encoding/NativeRecorderWriter.cs	658	review	-	duplicateTickDrops={0}			
+c25658fba3	Encoding/NativeRecorderWriter.cs	663	review	-	sourceFrameRepeats={0}, 			
+bfccccb428	Encoding/NativeRecorderWriter.cs	664	review	-	sourceFrameRegressions={0}, 			
+b1b2e1b449	Encoding/NativeRecorderWriter.cs	665	review	-	maxSourceFrameRegressionDistance={0}, 			
+a6f5e738c0	Encoding/NativeRecorderWriter.cs	666	review	-	lastSourceFrameId={0}, 			
+49187404af	Encoding/NativeRecorderWriter.cs	667	review	-	maxSourceFrameId={0}			
+26e3304951	Encoding/NativeRecorderWriter.cs	672	review	-	input={0}, 			
+8e2cb838c8	Encoding/NativeRecorderWriter.cs	673	review	-	submitted={0}, 			
+16b4cc47c6	Encoding/NativeRecorderWriter.cs	674	review	-	duplicates={0}, 			
+fd5fbe209a	Encoding/NativeRecorderWriter.cs	675	preserve	-	{0}, 			
+a038fee0af	Encoding/NativeRecorderWriter.cs	676	preserve	-	{0}, 			
+c23b8a5aaf	Encoding/NativeRecorderWriter.cs	677	review	-	audioPackets={0}, 			
+3bdd449918	Encoding/NativeRecorderWriter.cs	678	review	-	audioInputPackets={0}, 			
+4169c92ab2	Encoding/NativeRecorderWriter.cs	679	review	-	audioQueueDroppedPackets={0}, 			
+31aaf1154b	Encoding/NativeRecorderWriter.cs	680	review	-	managedLayerDiagnosis=[{0}], 			
+e57933ae9b	Encoding/NativeRecorderWriter.cs	681	review	-	avClock={0}, 			
+8ae38e5108	Encoding/NativeRecorderWriter.cs	682	review	-	nativeStatusChars={0}, 			
+7942e0889a	Encoding/NativeRecorderWriter.cs	683	review	-	nativeStatus=[{0}], 			
+a2af515fb4	Encoding/NativeRecorderWriter.cs	684	review	-	timing={0}			
+7abd778a12	Encoding/NativeRecorderWriter.cs	688	review	-	<none>			
+d58d316a79	Encoding/NativeRecorderWriter.cs	719	review	-	audio-disabled			
+09242628fc	Encoding/NativeRecorderWriter.cs	721	review	-	insufficient-clock-data(firstVideo={0},firstAudio={1})			
+6933bebd3b	Encoding/NativeRecorderWriter.cs	733	review	-	startAudioMinusVideoMs:{0:0.###},endAudioMinusVideoMs:{1:0.###},			
+a326fa3a52	Encoding/NativeRecorderWriter.cs	734	review	-	videoSourceSpanMs:{0:0.###},audioCaptureSpanMs:{1:0.###},			
+7c664ade9d	Encoding/NativeRecorderWriter.cs	735	review	-	acceptedAudioSamples:{0}			
+cd4c4e94ac	Encoding/NativeRecorderWriter.cs	743	review	-	videoTiming:{0},audioClock:disabled			
+f335cf8f23	Encoding/NativeRecorderWriter.cs	743	review	-	ok			
+d81aaaa4fc	Encoding/NativeRecorderWriter.cs	743	review	-	drops-or-regression			
+74e2a497e0	Encoding/NativeRecorderWriter.cs	760	review	-	videoTiming:{0},			
+8fd5154418	Encoding/NativeRecorderWriter.cs	760	review	-	ok			
+e8bcb52f36	Encoding/NativeRecorderWriter.cs	760	review	-	drops-or-regression			
+f445660cdc	Encoding/NativeRecorderWriter.cs	761	review	-	audioClock:{0}			
+30b8d5acbd	Encoding/NativeRecorderWriter.cs	761	review	-	ok			
+14c30e0e4f	Encoding/NativeRecorderWriter.cs	761	review	-	offset-or-drop			
+c094f115eb	Encoding/NativeRecorderWriter.cs	761	review	-	no-clock-data			
+09dfad8899	Encoding/NativeRecorderWriter.cs	768	review	-	[NativeRecorder] {0}.			
+1bce6bab49	Encoding/NativeRecorderWriter.cs	770	review	-	[NativeRecorder] {0}: {1}			
+82cd70005d	Encoding/NativeRecorderWriter.cs	776	preserve	-	{0}: {1}			
+790b56f748	Encoding/NativeRecorderWriter.cs	777	parser	-	finalized			
+96ed39b849	Encoding/NativeRecorderWriter.cs	778	parser	-	layerDiagnosis=overall:fault			
+3d236a345c	Encoding/NativeRecorderWriter.cs	780	preserve	-	NativeRecorder			
+48d0e05367	Encoding/NativeRecorderWriter.cs	782	preserve	-	NativeRecorder			
+5aa6311b6e	Encoding/NativeRecorderWriter.cs	784	preserve	-	NativeRecorder			
+ea3139e4c0	Encoding/NativeRecorderWriter.cs	793	review	-	[NativeRecorder] Fatal error callback failed: {0}			
+52fd6ff757	Encoding/NativeRecorderWriter.cs	800	parser	-	auto			
+74775df475	Encoding/NativeRecorderWriter.cs	801	parser	-	hevc			
+f25b24f9b9	Encoding/NativeRecorderWriter.cs	802	parser	-	h265			
+d820276f58	Encoding/NativeRecorderWriter.cs	803	parser	-	hevc_amf			
+401aaf1413	Encoding/NativeRecorderWriter.cs	804	parser	-	hevc_nvenc			
+63944b2741	Encoding/NativeRecorderWriter.cs	805	parser	-	hevc_qsv			
+52e5b5b862	Encoding/NativeRecorderWriter.cs	810	parser	-	h264			
+e1425189b1	Encoding/NativeRecorderWriter.cs	811	parser	-	h264_amf			
+fb5f2d7e99	Encoding/NativeRecorderWriter.cs	812	parser	-	h264_nvenc			
+219b0b9bf3	Encoding/NativeRecorderWriter.cs	813	parser	-	h264_qsv			
+8cbdddff29	Encoding/NativeRecorderWriter.cs	818	log	-	NativeRecorder does not support codec '{0}'.			
+aab146c1be	Encoding/RawVideoContentDiagnostics.cs	25	review	-	none			
+c51f8a886d	Encoding/RawVideoContentDiagnostics.cs	32	review	-	no-probe			
+d1cf02e641	Encoding/RawVideoContentDiagnostics.cs	34	review	-	all-black			
+f911ba193a	Encoding/RawVideoContentDiagnostics.cs	35	review	-	intermittent-black			
+5f7cb73506	Encoding/RawVideoContentDiagnostics.cs	35	review	-	content-present			
+ef453f132c	Encoding/RawVideoContentDiagnostics.cs	51	review	-	none			
+a0e509d6ff	Encoding/RawVideoContentDiagnostics.cs	90	review	-	rawInputHealth={0},framesObserved={1},probesAttempted={2},			
+9f0eda108f	Encoding/RawVideoContentDiagnostics.cs	91	review	-	probesCompleted={0},invalidLayouts={1},analysisFailures={2},			
+ef0dc7df23	Encoding/RawVideoContentDiagnostics.cs	92	review	-	blackProbes={0},hashChanges={1},maxSameHashStreak={2},			
+467e1c4e2d	Encoding/RawVideoContentDiagnostics.cs	93	review	-	lastHash=0x{0},lastProbeFrame={1},			
+e20d1c41d0	Encoding/RawVideoContentDiagnostics.cs	93	preserve	-	X16			
+3e3e4dd3a7	Encoding/RawVideoContentDiagnostics.cs	94	review	-	lastSample=[{0}]			
+15c31e5496	Encoding/RawVideoContentDiagnostics.cs	153	review	-	R(avg/min/max)={0}/{1}/{2},G={3}/{4}/{5},B={6}/{7}/{8}			
+0f916e6880	Encoding/RawVideoContentDiagnostics.cs	213	review	-	Y(avg/min/max)={0}/{1}/{2},U={3}/{4}/{5},V={6}/{7}/{8}			
+6227f78218	Plugin.cs	18	preserve	-	/pocketrecorder			
+9ee5f3eccd	Plugin.cs	19	preserve	-	/pktr			
+fba56f10b0	Plugin.cs	65	preserve	-	Pocket Recorder			
+d0a95b0c38	Plugin.cs	78	review	-	startup			
+29d6150812	Plugin.cs	94	translate	P1	Warmup.CheckingFFmpeg			
+4b7ececbff	Plugin.cs	103	translate	P1	Warmup.DownloadingComponents			
+fb01278698	Plugin.cs	111	translate	P1	Warmup.Failed			
+d4cb9bd0e4	Plugin.cs	116	translate	P1	Warmup.Ready			
+0e0f264d2d	Plugin.cs	118	log	-	[FFmpeg] Background warmup finished: {0}			
+1390b655b6	Plugin.cs	122	translate	P1	Warmup.Failed			
+023ab0f746	Plugin.cs	123	log	-	[FFmpeg] Background warmup failed: {0}			
+6c72298904	Plugin.cs	132	review	-	Recorder-FFmpegWarmup			
+60148beb28	Plugin.cs	142	translate	P0	Pocket Recorder: start, end, toggle, status, list, autorecord on/off/toggle, floating on/off/toggle, fps, bitrate, audio, mic, overlay, output, config, help。			
+a52893d03c	Plugin.cs	160	preserve	-	start			
+0f4e3da199	Plugin.cs	161	preserve	-	begin			
+95def1171d	Plugin.cs	165	preserve	-	end			
+3400c213e5	Plugin.cs	166	preserve	-	stop			
+ea3b28d4ef	Plugin.cs	170	preserve	-	toggle			
+3aeae830b1	Plugin.cs	172	translate	P1	Cmd.ToggleStatus			
+6fa60a53b0	Plugin.cs	175	preserve	-	status			
+9188599451	Plugin.cs	176	preserve	-	state			
+a3bf5bff3a	Plugin.cs	180	preserve	-	autorecord			
+e22df8bc52	Plugin.cs	181	preserve	-	auto			
+a6dba4ee2a	Plugin.cs	185	preserve	-	floating			
+9e6fa9d42f	Plugin.cs	186	preserve	-	float			
+51d034f165	Plugin.cs	187	preserve	-	icon			
+3db92da7a9	Plugin.cs	191	preserve	-	fps			
+5508bc6a50	Plugin.cs	195	preserve	-	bitrate			
+1d72229570	Plugin.cs	196	preserve	-	br			
+47f2c7e048	Plugin.cs	200	preserve	-	audio			
+8643325750	Plugin.cs	204	preserve	-	mic			
+f3bb220ed8	Plugin.cs	205	preserve	-	microphone			
+fb8ebde01a	Plugin.cs	209	preserve	-	overlay			
+b8a6b11df4	Plugin.cs	210	preserve	-	ui			
+fa4651ff92	Plugin.cs	211	preserve	-	imgui			
+b8d54fe917	Plugin.cs	215	preserve	-	output			
+885c4b8f6f	Plugin.cs	216	preserve	-	folder			
+2e1268284b	Plugin.cs	217	preserve	-	dir			
+c74c272bf9	Plugin.cs	221	preserve	-	list			
+de7a3069e5	Plugin.cs	222	preserve	-	recordings			
+a3f01f89bd	Plugin.cs	223	preserve	-	videos			
+6e5281055e	Plugin.cs	225	translate	P1	Cmd.OpenedList			
+19f0f722b7	Plugin.cs	228	preserve	-	config			
+80e8b0c210	Plugin.cs	229	preserve	-	settings			
+dd27c43148	Plugin.cs	230	preserve	-	open			
+b5aa64e922	Plugin.cs	232	translate	P1	Cmd.OpenedConfig			
+d1c303ce3e	Plugin.cs	235	preserve	-	help			
+5298302cff	Plugin.cs	236	preserve	-	?			
+db32d04985	Plugin.cs	241	translate	P1	Cmd.UnknownCommand			
+c6385c1a84	Plugin.cs	252	translate	P1	Cmd.CannotStartStatus			
+e18ea3d274	Plugin.cs	257	translate	P1	Cmd.Started			
+7774a7352e	Plugin.cs	258	translate	P1	Cmd.StartFailed			
+0190e03fe9	Plugin.cs	266	translate	P1	Cmd.NoRecording			
+194cf42062	Plugin.cs	272	translate	P1	Cmd.SavingRecording			
+a8d3326116	Plugin.cs	277	translate	P1	Cmd.StoppedSaving			
+4147886c20	Plugin.cs	285	translate	P1	Cmd.AutoRecordStatus			
+7aa143cba1	Plugin.cs	286	translate	P1	Cmd.AutoRecordUsage			
+5c6a70d70c	Plugin.cs	288	translate	P1	Cmd.AutoRecordOn			
+e7a08b1e15	Plugin.cs	288	translate	P1	Cmd.AutoRecordOff			
+961898d850	Plugin.cs	296	translate	P1	Cmd.FloatingStatus			
+4128ec1821	Plugin.cs	297	translate	P1	Cmd.FloatingUsage			
+30334645f3	Plugin.cs	303	translate	P1	Cmd.FloatingShown			
+253a1f095f	Plugin.cs	303	translate	P1	Cmd.FloatingHidden			
+99bbacbe2c	Plugin.cs	308	preserve	-	status			
+dcc049fa81	Plugin.cs	310	translate	P1	Cmd.FpsStatus			
+cdb1a16299	Plugin.cs	316	translate	P1	Cmd.FpsUsage			
+7667af6aad	Plugin.cs	322	translate	P1	Cmd.FpsSet			
+fed5c9d36c	Plugin.cs	327	preserve	-	status			
+1eb3922930	Plugin.cs	329	translate	P1	Cmd.BitrateStatus			
+11ac3303b7	Plugin.cs	335	translate	P1	Cmd.BitrateUsage			
+09a347eb8b	Plugin.cs	341	translate	P1	Cmd.BitrateSet			
+2d9f5c7fa1	Plugin.cs	346	preserve	-	status			
+ea9ef09970	Plugin.cs	348	translate	P1	Cmd.AudioStatus			
+b7596c19e5	Plugin.cs	355	translate	P1	Cmd.AudioUsage			
+5d16018e5f	Plugin.cs	362	translate	P1	Cmd.AudioSet			
+9598a6838a	Plugin.cs	367	preserve	-	status			
+fd379aa32e	Plugin.cs	369	translate	P1	Cmd.MicrophoneStatus			
+1cf8a147d4	Plugin.cs	376	translate	P1	Cmd.MicrophoneUsage			
+6db0e44266	Plugin.cs	383	translate	P1	Cmd.MicrophoneOn			
+137839d689	Plugin.cs	383	translate	P1	Cmd.MicrophoneOff			
+3a634290ae	Plugin.cs	392	translate	P1	Cmd.OutputOpened			
+c317807a3f	Plugin.cs	396	log	-	Failed to open output directory: {0}			
+d80c600b38	Plugin.cs	397	translate	P1	Cmd.OutputFailed			
+6e6b2cb99d	Plugin.cs	404	translate	P1	Cmd.StatusElapsed			
+c7069ec9d7	Plugin.cs	404	review	-	hh\\:mm\\:ss			
+cfa9de1dc6	Plugin.cs	407	translate	P1	Cmd.StatusLine			
+fe7c21bacc	Plugin.cs	408	translate	P1	Cmd.AutoRecordLine			
+114db13670	Plugin.cs	409	translate	P1	Cmd.ParamsLine			
+0fba2cacc6	Plugin.cs	417	translate	P1	Cmd.OverlayStatus			
+48e68779fc	Plugin.cs	418	translate	P1	Cmd.OverlayUsage			
+a893218fb9	Plugin.cs	420	translate	P1	Cmd.OverlayOn			
+e0e3ca7032	Plugin.cs	420	translate	P1	Cmd.OverlayOff			
+a33db1d2d3	Plugin.cs	431	preserve	-	status			
+336a078b3a	Plugin.cs	453	parser	-	on			
+fad083b0a9	Plugin.cs	453	parser	-	enable			
+3f470d0097	Plugin.cs	453	parser	-	enabled			
+2d626e4608	Plugin.cs	453	parser	-	1			
+19139ee87b	Plugin.cs	453	parser	-	true			
+290f1fbc57	Plugin.cs	453	parser	-	yes			
+74ca6514ef	Plugin.cs	454	parser	-	off			
+b20ccce17f	Plugin.cs	454	parser	-	disable			
+3c90bad756	Plugin.cs	454	parser	-	disabled			
+173b6abc39	Plugin.cs	454	parser	-	0			
+7eb3fcdfee	Plugin.cs	454	parser	-	false			
+a702bc12f8	Plugin.cs	454	parser	-	no			
+e89fdd60bd	Plugin.cs	455	parser	-	toggle			
+cdb780b6bf	Plugin.cs	466	parser	-	game			
+64d57a35e4	Plugin.cs	466	parser	-	ffxiv			
+d312d132c1	Plugin.cs	466	parser	-	process			
+bf13c63988	Plugin.cs	466	parser	-	on			
+7872f23c16	Plugin.cs	466	parser	-	enable			
+8c9d673981	Plugin.cs	466	parser	-	enabled			
+10ab5f8e54	Plugin.cs	466	parser	-	1			
+3391ad3c4e	Plugin.cs	466	parser	-	true			
+111f06fbf9	Plugin.cs	466	parser	-	yes			
+962797fa2b	Plugin.cs	467	parser	-	system			
+f29a32dc44	Plugin.cs	467	parser	-	all			
+f7aa98c2a0	Plugin.cs	467	parser	-	desktop			
+20a20c5fcc	Plugin.cs	467	parser	-	loopback			
+e540429964	Plugin.cs	468	parser	-	off			
+2481b39e02	Plugin.cs	468	parser	-	none			
+06add8602a	Plugin.cs	468	parser	-	mute			
+636952d3d9	Plugin.cs	468	parser	-	disable			
+8d9cdb55bd	Plugin.cs	468	parser	-	disabled			
+7affa89395	Plugin.cs	468	parser	-	0			
+6d30b3f131	Plugin.cs	468	parser	-	false			
+f0de414f65	Plugin.cs	468	parser	-	no			
+c1cc1bdc73	Plugin.cs	469	parser	-	toggle			
+e621706ec0	Plugin.cs	478	translate	P1	Config.AudioGame			
+76f9a1c891	Plugin.cs	479	translate	P1	Config.AudioSystem			
+7e4356a854	Plugin.cs	480	translate	P1	Config.AudioOff			
+2fe67e4ee2	Plugin.cs	487	translate	P1	Config.AudioMicrophone			
+6e007e6847	Plugin.cs	488	translate	P1	Config.AudioWithMicrophone			
+b74c302c96	Plugin.cs	493	translate	P0	[Pocket Recorder] {0}			
+6b4f0f6433	Plugin.cs	498	translate	P1	Cmd.HelpLine1			
+37ab3de686	Plugin.cs	499	translate	P1	Cmd.HelpLine2			
+433cd30bcc	Plugin.cs	500	translate	P1	Cmd.HelpLine3			
+48a983856b	Plugin.cs	501	translate	P1	Cmd.HelpLine4			
+e5b6bfd71e	Plugin.cs	502	translate	P1	Cmd.HelpLine5			
+59939074c7	Plugin.cs	503	translate	P1	Cmd.HelpLine6			
+125a8831db	PocketRecorder.json	4	hardcoded	P0	一键录制 FFXIV 音画，支持倒计时自动开录。			
+1b52cd5377	PocketRecorder.json	5	hardcoded	P0	通过 D3D11 捕获游戏画面，可选择显卡原生录制或 FFmpeg 录制。支持悬浮录制按钮、命令控制、可调 FPS/码率。支持倒计时自动录制，灭团、切换区域或登出会自动停录并保存。			
+4e1e1aae74	Recording/AutoDutyRecordingService.cs	16	parser	-	[{0}]+			
+ba799c5911	Recording/AutoDutyRecordingService.cs	53	translate	P1	AutoDuty.Recording			
+aba36e4352	Recording/AutoDutyRecordingService.cs	55	translate	P1	AutoDuty.Waiting			
+83d622ba23	Recording/AutoDutyRecordingService.cs	103	log	-	[AutoDuty] Started from countdown agent: duty={0}, remaining={1:0.0}s, path={2}			
+4dba5822b4	Recording/AutoDutyRecordingService.cs	110	log	-	[AutoDuty] Duty wipe detected.			
+f44c6cc985	Recording/AutoDutyRecordingService.cs	111	review	-	wipe			
+6d44738e37	Recording/AutoDutyRecordingService.cs	117	review	-	territory changed			
+1cc4309dc5	Recording/AutoDutyRecordingService.cs	123	review	-	logout			
+b7c261c51f	Recording/AutoDutyRecordingService.cs	133	log	-	[AutoDuty] Stopping: {0}			
+84a07eef2a	Recording/AutoDutyRecordingService.cs	161	log	-	[AutoDuty] Recording did not produce a file: {0}			
+c49fa60df3	Recording/AutoDutyRecordingService.cs	176	log	-	[AutoDuty] Saved: {0}			
+24bc123c59	Recording/AutoDutyRecordingService.cs	180	log	-	[AutoDuty] Rename failed: {0}			
+622b72d29c	Recording/AutoDutyRecordingService.cs	229	review	-	Duty			
+17ebbf591c	Recording/AutoDutyRecordingService.cs	238	review	-	{0}-{1:yyyyMMdd-HHmmss}-recording.mp4			
+d7be8cba1a	Recording/AutoDutyRecordingService.cs	246	review	-	{0}{1}-{2:yyyyMMdd}-{3:HHmmss}-{4:HHmmss}.mp4			
+6761f70c98	Recording/AutoDutyRecordingService.cs	252	parser	-	_			
+42bd696a56	Recording/AutoDutyRecordingService.cs	253	review	-	Duty			
+b6a86ba329	Recording/FFmpegRecordingBackend.cs	18	review	-	ffmpeg			
+67866795eb	Recording/FFmpegRecordingBackend.cs	19	review	-	FFmpeg			
+0ae1899ff5	Recording/FFmpegRecordingBackend.cs	20	translate	P1	Backend.FFmpegPreparing			
+ac1fbb56c5	Recording/FFmpegRecordingBackend.cs	30	review	-	FFmpeg fallback available			
+6962b522a2	Recording/FFmpegRecordingBackend.cs	61	review	-	FFmpeg			
+c27cb6468a	Recording/FFmpegRecordingBackend.cs	62	review	-	selected encoder codec={0}, preset={1}, isHardware={2}, reason={3}, diagnostics={4}, ffmpegPath={5}, firstFrame={6}			
+5cbbad86bf	Recording/FFmpegRecordingBackend.cs	78	review	-	[Record] FFmpeg did not accept the first video frame within 1000ms; starting capture anyway.			
+f181173430	Recording/FFmpegRecordingBackend.cs	83	review	-	FFmpeg {0}			
+1d26bc59c9	Recording/FFmpegRecordingBackend.cs	103	review	-	{0}x{1}, pixelFormat={2}, stride={3}, dataLength={4}, timestampHns={5}			
+0b944c35b4	Recording/FFmpegRecordingBackend.cs	107	review	-	{0}, dxgiFormat={1}, deviceSet={2}, textureSet={3}, sharedHandleSet={4}			
+c351dafe64	Recording/IOutputSink.cs	76	review	-	{0}x{1}->{2}x{3}			
+0dc23cfd7b	Recording/IOutputSink.cs	77	preserve	-	{0}x{1}			
+bb379a91c0	Recording/MediaFileMetadata.cs	35	parser	-	moov			
+23699d6942	Recording/MediaFileMetadata.cs	52	parser	-	mvhd			
+708404da67	Recording/NativeRecorderRecordingBackend.cs	31	review	-	native-nvenc			
+3c648383df	Recording/NativeRecorderRecordingBackend.cs	31	review	-	Native NVENC			
+88312321bb	Recording/NativeRecorderRecordingBackend.cs	31	preserve	-	Backend.NativeNvencPreparing			
+89eb004296	Recording/NativeRecorderRecordingBackend.cs	31	review	-	nvidia			
+910c79066d	Recording/NativeRecorderRecordingBackend.cs	31	preserve	-	nvencRuntime			
+1db983a652	Recording/NativeRecorderRecordingBackend.cs	31	review	-	NVENC			
+efa1b50679	Recording/NativeRecorderRecordingBackend.cs	32	review	-	native-amf			
+3fee7609a3	Recording/NativeRecorderRecordingBackend.cs	32	review	-	Native AMF			
+eedb968544	Recording/NativeRecorderRecordingBackend.cs	32	preserve	-	Backend.NativeAmfPreparing			
+e0035068bf	Recording/NativeRecorderRecordingBackend.cs	32	review	-	amd			
+84728a95d5	Recording/NativeRecorderRecordingBackend.cs	32	preserve	-	amfRuntime			
+eed61228ef	Recording/NativeRecorderRecordingBackend.cs	32	review	-	AMF			
+24393a14cb	Recording/NativeRecorderRecordingBackend.cs	33	review	-	native-qsv			
+a8bc6b90c0	Recording/NativeRecorderRecordingBackend.cs	33	review	-	Native QSV			
+7818b9c560	Recording/NativeRecorderRecordingBackend.cs	33	preserve	-	Backend.NativeQsvPreparing			
+38806ea80c	Recording/NativeRecorderRecordingBackend.cs	33	review	-	intel			
+1d6af3bab8	Recording/NativeRecorderRecordingBackend.cs	33	preserve	-	oneVplRuntime			
+25e880d97b	Recording/NativeRecorderRecordingBackend.cs	33	preserve	-	oneVPL			
+b35da42700	Recording/NativeRecorderRecordingBackend.cs	55	review	-	probe skipped: FFmpeg recording selected			
+2cdaced11d	Recording/NativeRecorderRecordingBackend.cs	56	review	-	FFmpeg recording selected			
+ae729f9fef	Recording/NativeRecorderRecordingBackend.cs	61	review	-	probe skipped: hardware encoder disabled			
+77593fd135	Recording/NativeRecorderRecordingBackend.cs	62	review	-	hardware encoder disabled			
+d6f2189f15	Recording/NativeRecorderRecordingBackend.cs	67	review	-	probe skipped: codec {0} is not native HEVC/H.264 compatible			
+fed5676d4b	Recording/NativeRecorderRecordingBackend.cs	68	review	-	codec {0} is not native HEVC/H.264 compatible			
+711dc30d3b	Recording/NativeRecorderRecordingBackend.cs	73	review	-	game D3D11 device preflight unavailable: {0}			
+3e1966d83e	Recording/NativeRecorderRecordingBackend.cs	74	review	-	probe skipped: {0}			
+eb4dcf1910	Recording/NativeRecorderRecordingBackend.cs	80	review	-	game D3D11 device vendor is {0}, expected {1}			
+d5b312c091	Recording/NativeRecorderRecordingBackend.cs	81	review	-	probe skipped: {0}; {1}			
+f03076de16	Recording/NativeRecorderRecordingBackend.cs	93	review	-	probe available: reason={0}, diagnostics={1}, gameDevice={2}			
+cdf9f76571	Recording/NativeRecorderRecordingBackend.cs	99	review	-	probe unavailable: reason={0}, diagnostics={1}, gameDevice={2}			
+8832dc514b	Recording/NativeRecorderRecordingBackend.cs	117	review	-	start rejected first frame: {0}			
+5a8673da61	Recording/NativeRecorderRecordingBackend.cs	118	log	-	{0} requires D3D11 texture frames, got {1}.			
+36b9666cec	Recording/NativeRecorderRecordingBackend.cs	123	review	-	start rejected first frame device: {0}, firstFrame={1}			
+9719ba034b	Recording/NativeRecorderRecordingBackend.cs	124	log	-	{0} rejected first frame device: {1}			
+78d57b1c51	Recording/NativeRecorderRecordingBackend.cs	134	review	-	attempting native writer, firstFrame={0}, firstFrameDevice={1}, audio={2}, audioMode={3}			
+4b31a722c5	Recording/NativeRecorderRecordingBackend.cs	137	review	-	attempting native writer, firstFrame={0}, firstFrameDevice={1}, audio={2}, audioMode={3}			
+6c436c0639	Recording/NativeRecorderRecordingBackend.cs	159	review	-	{0} D3D11 {1}			
+5d7f4e2d25	Recording/NativeRecorderRecordingBackend.cs	169	review	-	native path failed before start, exception={0}, lastStatus={1}			
+dbe5a0bf51	Recording/NativeRecorderRecordingBackend.cs	172	review	-	native path failed before start, lastStatus={0}			
+13dc9929e0	Recording/NativeRecorderRecordingBackend.cs	193	review	-	{0} runtime is missing.			
+9075d72ff2	Recording/NativeRecorderRecordingBackend.cs	198	review	-	{0} D3D11 texture recorder available.			
+c66b5bf331	Recording/NativeRecorderRecordingBackend.cs	207	review	-	first frame D3D11 device pointer is null			
+f751dcbe19	Recording/NativeRecorderRecordingBackend.cs	223	parser	-	auto			
+0784f11ac5	Recording/NativeRecorderRecordingBackend.cs	224	parser	-	hevc_nvenc			
+ae79d5ef28	Recording/NativeRecorderRecordingBackend.cs	225	parser	-	hevc_amf			
+68cca8e64f	Recording/NativeRecorderRecordingBackend.cs	226	parser	-	hevc_qsv			
+197b8a4deb	Recording/NativeRecorderRecordingBackend.cs	227	parser	-	hevc			
+6ed1d082f6	Recording/NativeRecorderRecordingBackend.cs	228	parser	-	h265			
+57b2b8bba9	Recording/NativeRecorderRecordingBackend.cs	229	parser	-	h264_nvenc			
+f23cdb4d38	Recording/NativeRecorderRecordingBackend.cs	230	parser	-	h264_amf			
+882d71155b	Recording/NativeRecorderRecordingBackend.cs	231	parser	-	h264_qsv			
+dfa208f493	Recording/NativeRecorderRecordingBackend.cs	232	parser	-	h264			
+50b7de534a	Recording/NativeRecorderRecordingBackend.cs	237	review	-	=present			
+fd0b7181e0	Recording/NativeRecorderRecordingBackend.cs	243	parser	-	h264			
+b1bec96449	Recording/NativeRecorderRecordingBackend.cs	244	parser	-	h264_nvenc			
+8dbf4d9b62	Recording/NativeRecorderRecordingBackend.cs	245	parser	-	h264_amf			
+d9c438f183	Recording/NativeRecorderRecordingBackend.cs	246	parser	-	h264_qsv			
+388923a6bc	Recording/NativeRecorderRecordingBackend.cs	248	preserve	-	H.264			
+26c4ec9e94	Recording/NativeRecorderRecordingBackend.cs	251	review	-	HEVC			
+8c27ea0559	Recording/NativeRecorderRecordingBackend.cs	256	review	-	{0}x{1}, pixelFormat={2}, stride={3}, dataLength={4}, timestampHns={5}			
+d145e26843	Recording/NativeRecorderRecordingBackend.cs	260	review	-	{0}, dxgiFormat={1}, deviceSet={2}, textureSet={3}, sharedHandleSet={4}			
+16b8ef4f14	Recording/NativeRecorderRecordingBackend.cs	270	preserve	-	{0}; {1}			
+ff8a498cf2	Recording/NativeRecorderStartupGate.cs	66	review	-	native startup frame stayed below real-game threshold for {0}ms; 			
+d0ed897330	Recording/NativeRecorderStartupGate.cs	67	review	-	fallback=FFmpeg rawvideo, lastFrame={0}, 			
+e0f7803542	Recording/NativeRecorderStartupGate.cs	68	review	-	minimum={0}x{1}, skippedStartupFrames={2}			
+9d69cb9bc1	Recording/NativeRecorderStartupGate.cs	77	review	-	native startup frame rejected: {0}, 			
+eacf16f840	Recording/NativeRecorderStartupGate.cs	78	review	-	minimum={0}x{1}, skippedStartupFrames={2}			
+d42be05d05	Recording/NativeRecorderStartupGate.cs	93	review	-	native startup frame accepted: {0}, 			
+f20f99c6d9	Recording/NativeRecorderStartupGate.cs	94	review	-	stableFrames=1/1, skippedStartupFrames={0}, reason=single-slot-mailbox			
+9a0d033eb8	Recording/NativeRecorderStartupGate.cs	101	review	-	native startup frame did not stabilize within {0}ms; 			
+d1de8352ae	Recording/NativeRecorderStartupGate.cs	102	review	-	fallback=FFmpeg rawvideo, lastFrame={0}, 			
+b628d38fcd	Recording/NativeRecorderStartupGate.cs	103	review	-	stableFrames=1/{0}, skippedStartupFrames={1}			
+ed19be928d	Recording/NativeRecorderStartupGate.cs	112	review	-	native startup frame candidate: {0}, 			
+47e8676a12	Recording/NativeRecorderStartupGate.cs	113	review	-	stableFrames=1/{0}, skippedStartupFrames={1}			
+d38bf6f5e8	Recording/NativeRecorderStartupGate.cs	124	review	-	native startup frame did not stabilize within {0}ms; 			
+68bf06e0a6	Recording/NativeRecorderStartupGate.cs	125	review	-	fallback=FFmpeg rawvideo, lastFrame={0}, 			
+63c4e72dc0	Recording/NativeRecorderStartupGate.cs	126	review	-	stableFrames={0}/{1}, skippedStartupFrames={2}			
+7556f41d20	Recording/NativeRecorderStartupGate.cs	135	review	-	native startup frame candidate: {0}, 			
+52252238e2	Recording/NativeRecorderStartupGate.cs	136	review	-	stableFrames={0}/{1}, skippedStartupFrames={2}			
+544b437533	Recording/NativeRecorderStartupGate.cs	143	review	-	native startup frame accepted: {0}, 			
+c613fc0997	Recording/NativeRecorderStartupGate.cs	144	review	-	stableFrames={0}, skippedStartupFrames={1}			
+ddf6b8ebb4	Recording/NativeRecorderStartupGate.cs	168	review	-	{0}x{1}, pixelFormat={2}, timestampHns={3}			
+ac9ca3ec07	Recording/NativeRecorderStartupGate.cs	172	review	-	{0}, dxgiFormat={1}, sharedHandleSet={2}			
+639b5b0d62	Recording/RecordingBackendSelector.cs	22	review	-	initial backend selection			
+5822299e5a	Recording/RecordingBackendSelector.cs	34	review	-	{0} failed at start: {1}			
+fc0365a2ab	Recording/RecordingBackendSelector.cs	45	preserve	-	{0}; {1}			
+01959375b8	Recording/RecordingBackendSelector.cs	62	preserve	-	, 			
+4e72cba48c	Recording/RecordingBackendSelector.cs	66	preserve	-	{0}:{1}			
+ccc051e8be	Recording/RecordingBackendSelector.cs	66	review	-	available			
+51806a6175	Recording/RecordingBackendSelector.cs	91	parser	-	initial backend selection			
+6447e832a9	Recording/RecordingBackendSelector.cs	93	preserve	-	{0}; {1}			
+e237fbbb7c	Recording/RecordingBackendSelector.cs	105	preserve	-	{0}: {1}			
+37b843e619	Recording/RecordingBackendSelector.cs	107	review	-	[Record] {0} unavailable: {1}			
+1dcfa75794	Recording/RecordingBackendSelector.cs	111	review	-	{0}; no preferred backend available			
+866d33f180	Recording/RecordingBackendSelector.cs	124	parser	-	nvidia			
+d0f013668f	Recording/RecordingBackendSelector.cs	128	parser	-	amd			
+50a02b1214	Recording/RecordingBackendSelector.cs	132	parser	-	intel			
+a5eb624a08	Recording/RecordingBackendSelector.cs	151	preserve	-	{0} | {1}			
+e330d1920e	Recording/RecordingFileNames.cs	8	preserve	-	★			
+8b78e05acf	Recording/RecordingFileNames.cs	45	preserve	-	{0}-{1}{2}			
+6058a64182	Recording/RecordingFileNames.cs	50	preserve	-	{0}-{1:N}{2}			
+f5881847ae	Recording/RecordingFileNames.cs	60	preserve	-	{0}{1}			
+a655badbb6	Recording/RecordingFinalizer.cs	22	review	-	synchronously			
+1a91c1d20e	Recording/RecordingFinalizer.cs	22	review	-	in background			
+13025c2c1e	Recording/RecordingFinalizer.cs	23	review	-	[Record] Capture stop requested in {0}ms; finalizing {1}.			
+3e848e1ec4	Recording/RecordingFinalizer.cs	34	review	-	Recorder-Finalize			
+0ef751f33a	Recording/RecordingFinalizer.cs	44	review	-	[Record] Capture input paused after {0}ms; finalizing writer.			
+fa378a1ba5	Recording/RecordingFinalizer.cs	47	review	-	audio-disabled-or-unavailable			
+8a807f2813	Recording/RecordingFinalizer.cs	57	review	-	[Record] Writer stop failed: {0}			
+d8c5d43c81	Recording/RecordingFinalizer.cs	66	review	-	[Record] Video capture stop failed: {0}			
+a234f80421	Recording/RecordingFinalizer.cs	74	review	-	[Record] Capture stopped after {0}ms.			
+435e01a68a	Recording/RecordingFinalizer.cs	81	preserve	-	{0}, 			
+e514d10918	Recording/RecordingFinalizer.cs	81	review	-	writer=null			
+4fcb8963f9	Recording/RecordingFinalizer.cs	82	review	-	audioCaptureDiagnostics=[{0}]			
+302700cc77	Recording/RecordingFinalizer.cs	98	review	-	output validation failed: {0}			
+47eb9c5214	Recording/RecordingFinalizer.cs	99	review	-	{0}; output validation failed: {1}			
+038a69ced2	Recording/RecordingFinalizer.cs	104	review	-	writerCreated={0}, writerStopSucceeded={1}, 			
+675b2402e0	Recording/RecordingFinalizer.cs	105	review	-	outputExists={0}, outputBytes={1}, 			
+4eaae617ea	Recording/RecordingFinalizer.cs	106	review	-	writerStopError={0}			
+f4d8bca86e	Recording/RecordingFinalizer.cs	107	review	-	{0}, outputValidation=[{1}]			
+7ee107a883	Recording/RecordingFinalizer.cs	108	review	-	[Record] Output validation: {0}			
+3e29cb673b	Recording/RecordingFinalizer.cs	109	review	-	[Record] Layered quality diagnostics: {0}			
+20e6a35e39	Recording/RecordingFinalizer.cs	111	review	-	Record			
+c676063ccc	Recording/RecordingFinalizer.cs	111	review	-	output validation: {0}			
+1e06434fc1	Recording/RecordingFinalizer.cs	113	review	-	Record			
+d9ec15bdb5	Recording/RecordingFinalizer.cs	113	review	-	output validation failed: {0}			
+d2bdf6058f	Recording/RecordingFinalizer.cs	114	review	-	Record			
+6bdf367b85	Recording/RecordingFinalizer.cs	114	review	-	layered quality diagnostics: {0}			
+75d8442285	Recording/RecordingFinalizer.cs	124	review	-	[Record] Star rename failed: {0}			
+6e02560359	Recording/RecordingFinalizer.cs	129	review	-	[Record] Saved: {0}, starred={1}, bytes={2}, finalize={3}ms			
+71a3623607	Recording/RecordingFinalizer.cs	131	review	-	[Record] Output was not validated as saved: {0}, bytes={1}, finalize={2}ms			
+c207098046	Recording/RecordingFinalizer.cs	132	review	-	saved={0}, duration={1}, finalizeMs={2}, writerCreated={3}			
+44ab9a10ae	Recording/RecordingFinalizer.cs	134	review	-	saved={0}, duration={1}, finalizeMs={2}, writerCreated={3}			
+9a3736963e	Recording/RecordingFinalizer.cs	146	review	-	[Record] Finished callback failed: {0}			
+fe3376603f	Recording/RecordingFinalizer.cs	152	review	-	<none>			
+dec170651b	Recording/RecordingPhaseExtensions.cs	11	translate	P1	Phase.Idle			
+dd1b9baddc	Recording/RecordingPhaseExtensions.cs	12	translate	P1	Phase.Preparing			
+ac3bb34b07	Recording/RecordingPhaseExtensions.cs	13	translate	P1	Phase.Recording			
+937a7244c4	Recording/RecordingPhaseExtensions.cs	14	translate	P1	Phase.Finalizing			
+41c4e87d8b	Recording/RecordingRetentionCleanupService.cs	15	preserve	-	{0}?			
+493d5a0dd3	Recording/RecordingRetentionCleanupService.cs	17	parser	-	^{0}FFXIV_\\d{{8}}_\\d{{6}}(?:-\\d+)?\\.mp4$			
+4da9857c42	Recording/RecordingRetentionCleanupService.cs	21	parser	-	^{0}.+-\\d{{8}}-\\d{{6}}-\\d{{6}}(?:-\\d+)?\\.mp4$			
+df32cc96ec	Recording/RecordingRetentionCleanupService.cs	25	parser	-	^{0}.+-\\d{{8}}-\\d{{6}}-recording(?:-\\d+)?\\.mp4$			
+268699d0e1	Recording/RecordingRetentionCleanupService.cs	42	review	-	scheduled			
+f6569139ce	Recording/RecordingRetentionCleanupService.cs	52	translate	P1	Retention.Cleaning			
+571932108f	Recording/RecordingRetentionCleanupService.cs	84	translate	P1	Retention.Failed			
+cd11000ef4	Recording/RecordingRetentionCleanupService.cs	86	review	-	[Retention] Cleanup failed: {0}			
+8d4478d1ab	Recording/RecordingRetentionCleanupService.cs	101	translate	P1	Retention.SkippedRecording			
+bba32c394c	Recording/RecordingRetentionCleanupService.cs	105	translate	P1	Retention.OutputDirNotExist			
+cab6b045b3	Recording/RecordingRetentionCleanupService.cs	115	review	-	*.mp4			
+e5517f5a1f	Recording/RecordingRetentionCleanupService.cs	135	review	-	[Retention] Failed to delete old recording '{0}': {1}			
+ae08077c97	Recording/RecordingRetentionCleanupService.cs	140	translate	P1	Retention.DeletedWithFailures			
+a4b4ebf62e	Recording/RecordingRetentionCleanupService.cs	142	translate	P1	Retention.Deleted			
+c7f83e232d	Recording/RecordingRetentionCleanupService.cs	143	translate	P1	Retention.NothingToDelete			
+85e9e4c79c	Recording/RecordingRetentionCleanupService.cs	145	review	-	[Retention] Cleanup {0}: retentionDays={1}, deleted={2}, bytes={3}, failed={4}			
+d13323c8fe	Recording/RecordingRetentionCleanupService.cs	166	translate	P1	Retention.RootDirectory			
+ec47780303	Recording/RecordingRetentionCleanupService.cs	176	preserve	-	B			
+fd6d1c2943	Recording/RecordingRetentionCleanupService.cs	176	review	-	KB			
+0f1b85e953	Recording/RecordingRetentionCleanupService.cs	176	review	-	MB			
+3dd869a2b8	Recording/RecordingRetentionCleanupService.cs	176	review	-	GB			
+a632248036	Recording/RecordingRetentionCleanupService.cs	176	review	-	TB			
+fda941b2d6	Recording/RecordingRetentionCleanupService.cs	186	preserve	-	{0} {1}			
+d26b3cb804	Recording/RecordingRetentionCleanupService.cs	187	preserve	-	{0:0.##} {1}			
+0615a9ab32	Recording/RecordingRetentionCleanupService.cs	204	translate	P1	Retention.LastCleanup			
+8262a467e5	Recording/RecordingRetentionCleanupService.cs	204	review	-	MM-dd HH:mm			
+2e93cc79a2	Recording/RecordingService.cs	142	log	-	[Record] FFmpeg is not ready yet: {0}			
+fff427425b	Recording/RecordingService.cs	155	review	-	recording start			
+1bc94b34ae	Recording/RecordingService.cs	159	review	-	FFXIV_{0:yyyyMMdd_HHmmss}.mp4			
+25587d05c8	Recording/RecordingService.cs	212	review	-	ffmpeg			
+6ab0aa7144	Recording/RecordingService.cs	212	review	-	native			
+93a113c478	Recording/RecordingService.cs	261	log	-	[Record] Starting audio capture mode={0}...			
+0901462e07	Recording/RecordingService.cs	316	log	-	[Record] Video capture could not start; recording aborted.			
+4f66088b82	Recording/RecordingService.cs	317	review	-	video capture could not start; recording aborted			
+33ea63b996	Recording/RecordingService.cs	318	review	-	video capture could not start; recording aborted			
+786d0c7928	Recording/RecordingService.cs	320	review	-	video capture could not start			
+bd6ad36e2e	Recording/RecordingService.cs	325	log	-	[Record] Preparation started -> {0}, startSync={1}ms			
+15ab8afd1a	Recording/RecordingService.cs	326	log	-	[Record] Config: fps={0}, captureFps={1}, bitrate={2}, codec={3}, preset={4}, audio={5}, hw={6}, overlay={7}, outputScale={8}, forceFFmpeg={9}, backend={10} ({11})			
+3fb3ec82e2	Recording/RecordingService.cs	327	review	-	Record			
+5e3485ab7a	Recording/RecordingService.cs	327	review	-	preparation started, startSyncMs={0}			
+78cf2e4744	Recording/RecordingService.cs	424	log	-	Frame size changed {0}x{1} != {2}x{3}, skipping.			
+a9574dfece	Recording/RecordingService.cs	431	log	-	Frame pixel format changed {0} != {1}, skipping.			
+36e3af66cc	Recording/RecordingService.cs	442	log	-	[Record] {0}			
+e578ff3202	Recording/RecordingService.cs	443	review	-	Record			
+7da1c04423	Recording/RecordingService.cs	444	review	-	Record			
+303fbbb19d	Recording/RecordingService.cs	449	log	-	[Record] {0}			
+a87c641e00	Recording/RecordingService.cs	450	review	-	Record			
+dceac3ee53	Recording/RecordingService.cs	451	review	-	Record			
+99fe735cc1	Recording/RecordingService.cs	459	review	-	Recorder-StartWriter			
+1b8aef0ba0	Recording/RecordingService.cs	541	review	-	audio packets observed before writer publication={0}; these startup packets were not submitted			
+fad3b94a72	Recording/RecordingService.cs	542	log	-	[Record] {0}			
+60f909d6cd	Recording/RecordingService.cs	543	review	-	Record			
+b9e4171f14	Recording/RecordingService.cs	546	log	-	[Record] Recording started: {0}@{1}fps, audio={2}, backend={3}, asyncStart={4}ms			
+ba895ebba8	Recording/RecordingService.cs	548	review	-	Record			
+c0198b2bad	Recording/RecordingService.cs	549	review	-	recording started, asyncStartMs={0}, backend={1}			
+e7a2fe9ac7	Recording/RecordingService.cs	556	log	-	[Record] Failed to start writer: {0}			
+d91bb771a9	Recording/RecordingService.cs	557	review	-	Record			
+14c3a95b2d	Recording/RecordingService.cs	557	review	-	failed to start writer, exception={0}			
+8ecd78b038	Recording/RecordingService.cs	587	parser	-	ffmpeg			
+dd29765505	Recording/RecordingService.cs	596	review	-	FFmpeg stdin rawvideo			
+13f52065a5	Recording/RecordingService.cs	597	log	-	[{0}] Backend failed before start; falling back to {1}. {2}			
+e0b75a606a	Recording/RecordingService.cs	600	review	-	backend failed before start, fallback={0}, exception={1}			
+be7058420f	Recording/RecordingService.cs	603	review	-	backend failed before start, fallback={0}, exception={1}			
+1e9253ecc2	Recording/RecordingService.cs	657	log	-	[Record] Writer failed; stopping recording automatically. {0}			
+cea7211c3d	Recording/RecordingService.cs	658	review	-	Record			
+2a163c0d9d	Recording/RecordingService.cs	658	review	-	writer fatal error, message={0}			
+fd1ad7963e	Recording/RecordingService.cs	659	review	-	Record			
+2cb573861c	Recording/RecordingService.cs	659	review	-	writer fatal error, message={0}			
+db8d7c8598	Recording/RecordingService.cs	667	log	-	[Record] No audio (disabled), video-only recording.			
+19f5cbc033	Recording/RecordingService.cs	688	log	-	[Record] Audio initialized ({0}): {1}Hz, {2}ch, {3}bit			
+dadfb07474	Recording/RecordingService.cs	694	log	-	[Record] Audio format: {0}Hz, {1}ch, {2}bit, float={3}			
+6ea62577f6	Recording/RecordingService.cs	716	log	-	[Record] Audio init failed or timed out (LastError={0}), continuing video-only.			
+fe9b7e555a	Recording/RecordingService.cs	800	review	-	ffmpeg			
+fbd1a48147	Recording/RecordingService.cs	810	review	-	FFmpeg fallback			
+5575d195dd	Recording/RecordingService.cs	818	translate	P1	Warmup.PreparingText			
+a899a799e2	Recording/RecordingService.cs	826	review	-	Record			
+349feb622d	Recording/RecordingService.cs	826	review	-	switched capture to FFmpeg fallback; D3D11 texture preference disabled			
+942237f5f4	Recording/RecordingService.cs	827	review	-	Record			
+90f4581b91	Recording/RecordingService.cs	827	review	-	switched capture to FFmpeg fallback; D3D11 texture preference disabled			
+38bdf5aed3	Recording/RecordingService.cs	839	review	-	microphone			
+99ab71cf00	Recording/RecordingService.cs	839	review	-	{0}+microphone			
+482001aabb	Recording/RecordingService.cs	880	translate	P1	NvencDriver.ChatMessage			
+260a7f6dd0	Recording/RecordingService.cs	881	translate	P1	NvencDriver.ToastMessage			
+27687a16cb	Recording/RecordingService.cs	887	preserve	-	/e {0}<se.1>			
+8408033f34	Recording/RecordingService.cs	893	log	-	[Record] Failed to show NVENC driver toast: {0}			
+78f666e840	Recording/RecordingService.cs	900	parser	-	Current Driver Version does not support this NvEncodeAPI version			
+f985ce622d	Recording/RecordingService.cs	901	parser	-	NV_ENC_ERR_INVALID_VERSION			
+91b7f36bb3	Recording/RecordingService.cs	950	log	-	[Record] Stopping... frames={0}, duration={1}			
+826f475dd7	Recording/RecordingService.cs	1007	review	-	start aborted			
+2d2fdcc739	Recording/RecordingService.cs	1008	review	-	start aborted			
+0f416dcb15	Recording/RecordingService.cs	1010	review	-	start aborted			
+ee68fa0860	Recording/RecordingService.cs	1022	log	-	[Record] Abort callback failed: {0}			
+cb6270118c	Recording/SoftFpsGovernor.cs	29	review	-	[Record] Encoder write pressure detected; temporarily reducing capture rate to {0}fps.			
+4a83a42585	Recording/SoftFpsGovernor.cs	43	review	-	[Record] Encoder write pressure cleared; restored target capture rate.			
+50607d0424	ShellHelpers.cs	17	preserve	-	open			
+9fe720539b	ShellHelpers.cs	24	log	-	File does not exist.			
+8d1b012fb1	ShellHelpers.cs	30	preserve	-	open			
+515394e81b	ShellHelpers.cs	46	preserve	-	explorer.exe			
+1d1c2740c7	ShellHelpers.cs	47	preserve	-	"/select,""{0}"""			
+7b25bdd832	Telemetry/PocketBackendClient.cs	12	preserve	-	http://129.226.146.196:9898			
+5c12ddebc8	Telemetry/PocketBackendClient.cs	37	preserve	-	/api/heartbeat			
+07b81b9b1c	Telemetry/PocketBackendClient.cs	39	review	-	recorder			
+da09bba945	Telemetry/PocketBackendClient.cs	63	preserve	-	/api/diagnostics			
+895089510f	Telemetry/PocketBackendClient.cs	65	review	-	recorder			
+4fcbb897e8	Telemetry/PocketBackendClient.cs	96	preserve	-	/api/recordings			
+bf31ffff14	Telemetry/PocketBackendClient.cs	98	review	-	recorder			
+64d3e2115a	Telemetry/PocketBackendClient.cs	149	review	-	application/json			
+52567a1155	Telemetry/PocketBackendClient.cs	156	parser	-	/			
+4606c7d3d7	Telemetry/PocketBackendClient.cs	156	preserve	-	/			
+f219a38273	Telemetry/PocketBackendClient.cs	161	review	-	unknown			
+09b3d191f4	Telemetry/RecordingTelemetry.cs	22	preserve	-				
+1bf1276b5f	Telemetry/RecordingTelemetry.cs	23	preserve	-				
+d61821962a	Telemetry/RecordingTelemetry.cs	26	review	-	native			
+14ae56af44	Telemetry/RecordingTelemetry.cs	33	review	-	original			
+b7768e1281	Telemetry/RecordingTelemetry.cs	36	review	-	auto			
+d1970c668e	Telemetry/RecordingTelemetry.cs	37	review	-	off			
+1a84e391a7	Telemetry/RecordingTelemetry.cs	43	parser	-	(?:^|;\\s*)adapter=([^;]+)			
+68ac2ccf48	Telemetry/RecordingTelemetry.cs	44	parser	-	source\\s+(?:NVIDIA|AMD|Intel)\\s+adapter=([^,;]+)			
+2bd742be2d	Telemetry/RecordingTelemetry.cs	45	parser	-	"#\\d+:\\s*name=""([^""]+)"",\\s*vendor=0x([0-9a-fA-F]+)"			
+3baeb6fbfe	Telemetry/RecordingTelemetry.cs	52	review	-	Manifest			
+5bdc7e98fa	Telemetry/RecordingTelemetry.cs	53	preserve	-	DalamudApiLevel			
+4eaaf2650c	Telemetry/RecordingTelemetry.cs	65	preserve	-	PocketRecorder.json			
+4c2ce8a86d	Telemetry/RecordingTelemetry.cs	70	preserve	-	DalamudApiLevel			
+aeca70d5e7	Telemetry/RecordingTelemetry.cs	107	review	-	unknown			
+2981c5157d	Telemetry/RecordingTelemetry.cs	116	review	-	HARDWARE\\DESCRIPTION\\System\\CentralProcessor\\0			
+6849ac483a	Telemetry/RecordingTelemetry.cs	117	preserve	-	ProcessorNameString			
+8685082155	Telemetry/RecordingTelemetry.cs	131	review	-	{0} cores			
+9a577a3339	Telemetry/RecordingTelemetry.cs	135	review	-	unknown			
+119dcb2bcb	Telemetry/RecordingTelemetry.cs	156	parser	-	native-			
+74373ddfe8	Telemetry/RecordingTelemetry.cs	157	preserve	-	NativeRecorder			
+21c847e08a	Telemetry/RecordingTelemetry.cs	157	review	-	NVENC			
+490c6f6ff4	Telemetry/RecordingTelemetry.cs	157	review	-	AMF			
+7170facc96	Telemetry/RecordingTelemetry.cs	157	review	-	QSV			
+5117de74a3	Telemetry/RecordingTelemetry.cs	157	preserve	-	oneVPL			
+aa4bb56935	Telemetry/RecordingTelemetry.cs	159	review	-	native			
+b76f1e369e	Telemetry/RecordingTelemetry.cs	162	review	-	ffmpeg			
+9099c02c14	Telemetry/RecordingTelemetry.cs	188	parser	-	NativeRecorder			
+a875d30f9d	Telemetry/RecordingTelemetry.cs	189	parser	-	FFmpeg			
+3a56594c00	Telemetry/RecordingTelemetry.cs	200	review	-	unknown			
+3d67b26bf1	Telemetry/RecordingTelemetry.cs	202	review	-	vendor=0x10DE			
+40aafcf166	Telemetry/RecordingTelemetry.cs	202	review	-	nvidia			
+ec2dd4f643	Telemetry/RecordingTelemetry.cs	202	review	-	nvenc			
+4684b5cf12	Telemetry/RecordingTelemetry.cs	202	review	-	geforce			
+4dd3725828	Telemetry/RecordingTelemetry.cs	203	review	-	nvidia			
+40fd0d54bb	Telemetry/RecordingTelemetry.cs	204	review	-	vendor=0x1002			
+9fa27a00fd	Telemetry/RecordingTelemetry.cs	204	review	-	amd			
+4008552535	Telemetry/RecordingTelemetry.cs	204	review	-	amf			
+eedc80f90e	Telemetry/RecordingTelemetry.cs	204	review	-	radeon			
+246f4b04b3	Telemetry/RecordingTelemetry.cs	204	review	-	advanced micro devices			
+4a1c7b4a74	Telemetry/RecordingTelemetry.cs	205	review	-	amd			
+ee5c704b7c	Telemetry/RecordingTelemetry.cs	206	review	-	vendor=0x8086			
+87fc020586	Telemetry/RecordingTelemetry.cs	206	review	-	intel			
+ae6a4d7a50	Telemetry/RecordingTelemetry.cs	206	review	-	qsv			
+1ef4faf4a7	Telemetry/RecordingTelemetry.cs	206	review	-	onevpl			
+810bdfaeec	Telemetry/RecordingTelemetry.cs	206	review	-	iris			
+ca516010a5	Telemetry/RecordingTelemetry.cs	206	review	-	uhd graphics			
+3cf31d748c	Telemetry/RecordingTelemetry.cs	206	review	-	arc graphics			
+392346c21a	Telemetry/RecordingTelemetry.cs	207	review	-	intel			
+181dbbb514	Telemetry/RecordingTelemetry.cs	209	review	-	unknown			
+b19c7dc574	Telemetry/RecordingTelemetry.cs	215	parser	-	10DE			
+328496f085	Telemetry/RecordingTelemetry.cs	215	review	-	nvidia			
+cda73f38d2	Telemetry/RecordingTelemetry.cs	216	parser	-	1002			
+8abbe00e31	Telemetry/RecordingTelemetry.cs	216	review	-	amd			
+b476c38a3a	Telemetry/RecordingTelemetry.cs	217	parser	-	8086			
+2026bc6236	Telemetry/RecordingTelemetry.cs	217	review	-	intel			
+ae9cc4e9d6	Telemetry/RecordingTelemetry.cs	218	review	-	unknown			
+36857aba3d	Telemetry/RecordingTelemetry.cs	237	parser	-	unknown			
+a70227ccea	Telemetry/RecordingTelemetry.cs	241	parser	-	<none>			
+89b55f2f4c	Telemetry/RecordingTelemetry.cs	249	preserve	-	kernel32.dll			
+e37724ad1b	Telemetry/RecordingTelemetry.cs	253	preserve	-	advapi32.dll			
+dcc15215c3	Telemetry/RecordingTelemetry.cs	256	preserve	-	advapi32.dll			
+137191ea71	Telemetry/RecordingTelemetry.cs	259	preserve	-	advapi32.dll			
+089eccb777	VideoOutputScaleMode.cs	36	translate	P1	VideoScale.Quarter			
+2211d46a10	VideoOutputScaleMode.cs	37	translate	P1	VideoScale.Original			
+a6c2da5829	Windows/ConfigWindow.cs	14	preserve	-	https://discord.gg/CQd4w7Bzv2			
+99910531a7	Windows/ConfigWindow.cs	20	internal-id	-				
+bb7656fa08	Windows/ConfigWindow.cs	30	translate	P1	Config.WindowTitle			
+1072a25230	Windows/ConfigWindow.cs	30	internal-id	-	###PocketRecorderConfig			
+557d5a6e1b	Windows/ConfigWindow.cs	73	translate	P1	Config.SettingsAutoSave			
+7c7711b0db	Windows/ConfigWindow.cs	85	preserve	-	{0} {1}  {2:hh\\:mm\\:ss}			
+2e27879d8b	Windows/ConfigWindow.cs	87	translate	P1	Config.FrameCount			
+3bcb6fb9ba	Windows/ConfigWindow.cs	89	translate	P1	Config.Backend			
+70b2713de0	Windows/ConfigWindow.cs	92	translate	P1	Config.File			
+ac4e8a2208	Windows/ConfigWindow.cs	97	translate	P1	Config.Idle			
+fd7bcb5fbf	Windows/ConfigWindow.cs	108	translate	P1	Config.DownloadingComponents			
+c49878b451	Windows/ConfigWindow.cs	113	translate	P1	Config.StopRecording			
+e7a06639b4	Windows/ConfigWindow.cs	121	translate	P1	Config.Saving			
+11e77c503e	Windows/ConfigWindow.cs	126	translate	P1	Config.StartRecording			
+c6cba93d93	Windows/ConfigWindow.cs	131	translate	P1	Config.QuickCommands			
+5387d25d54	Windows/ConfigWindow.cs	137	translate	P1	Config.JoinDiscord			
+6f602bcef5	Windows/ConfigWindow.cs	142	translate	P1	Config.CopyLink			
+440cd50de9	Windows/ConfigWindow.cs	142	internal-id	-				
+78d5980747	Windows/ConfigWindow.cs	148	translate	P1	Config.GeneralSettings			
+5564f3acbb	Windows/ConfigWindow.cs	153	translate	P1	Config.LanguageAuto			
+6c5abbe003	Windows/ConfigWindow.cs	154	translate	P1	Config.LanguageEnglish			
+31549e0ae8	Windows/ConfigWindow.cs	155	translate	P1	Config.LanguageJapanese			
+f5e887534b	Windows/ConfigWindow.cs	156	translate	P1	Config.LanguageChineseSimplified			
+cadac08344	Windows/ConfigWindow.cs	157	translate	P1	Config.LanguageChineseTraditional			
+ba845c7379	Windows/ConfigWindow.cs	171	translate	P1	Config.Language			
+8cbfd18e76	Windows/ConfigWindow.cs	180	translate	P1	Config.ShortcutsAndAuto			
+3f57c13645	Windows/ConfigWindow.cs	183	translate	P1	Config.ShowFloatingButton			
+fe72e8ee79	Windows/ConfigWindow.cs	194	translate	P1	Config.FloatingButtonScale			
+473e680371	Windows/ConfigWindow.cs	194	preserve	-	%.1fx			
+c5af7a74f4	Windows/ConfigWindow.cs	200	translate	P1	Config.ResetFloatingPosition			
+2a97a4419c	Windows/ConfigWindow.cs	212	translate	P1	Config.CountdownAutoRecord			
+32ffc8dda0	Windows/ConfigWindow.cs	218	translate	P1	Config.AutoRecordStatus			
+fa8ac168e2	Windows/ConfigWindow.cs	225	preserve	-	◆			
+6f639a99ff	Windows/ConfigWindow.cs	226	preserve	-	○			
+423d4a9697	Windows/ConfigWindow.cs	227	preserve	-	●			
+bcef3ccfd8	Windows/ConfigWindow.cs	233	translate	P1	Config.VideoSettings			
+aa31c75a57	Windows/ConfigWindow.cs	235	translate	P1	Config.NativeRecording			
+4d71d691f9	Windows/ConfigWindow.cs	235	translate	P1	Config.FFmpegRecording			
+8b1124cc92	Windows/ConfigWindow.cs	245	translate	P1	Config.RecordingMethod			
+250979e5a8	Windows/ConfigWindow.cs	253	translate	P1	Config.NativeRecordingDesc			
+a10862c855	Windows/ConfigWindow.cs	254	translate	P1	Config.FFmpegRecordingDesc			
+ac7798e946	Windows/ConfigWindow.cs	257	translate	P1	Config.Bitrate			
+a9a4ee5936	Windows/ConfigWindow.cs	264	translate	P1	Config.TargetFps			
+b7b241586f	Windows/ConfigWindow.cs	270	translate	P1	Config.OriginalSize			
+cdfd723df7	Windows/ConfigWindow.cs	270	translate	P1	Config.QuarterOutput			
+7c0767b97d	Windows/ConfigWindow.cs	280	translate	P1	Config.OutputResolution			
+dfdb3531e6	Windows/ConfigWindow.cs	285	translate	P1	Config.QuarterOutputDesc			
+6ef991db4d	Windows/ConfigWindow.cs	288	translate	P1	Config.RecordOverlay			
+24d3ac31fe	Windows/ConfigWindow.cs	293	translate	P1	Config.OverlayDesc			
+8bd302217c	Windows/ConfigWindow.cs	295	translate	P1	Config.EncodingAuto			
+d2262d62d1	Windows/ConfigWindow.cs	295	translate	P1	Config.EncodingCompatible			
+48041650a6	Windows/ConfigWindow.cs	295	translate	P1	Config.EncodingAdvanced			
+d7becb1014	Windows/ConfigWindow.cs	296	parser	-	auto			
+c72d3e5e17	Windows/ConfigWindow.cs	299	translate	P1	Config.EncodingMode			
+d016379ad2	Windows/ConfigWindow.cs	303	review	-	auto			
+583b7c1f41	Windows/ConfigWindow.cs	305	review	-	auto			
+b1bb0b58b5	Windows/ConfigWindow.cs	310	review	-	auto			
+5c13520bfd	Windows/ConfigWindow.cs	312	review	-	auto			
+c1ebe3feeb	Windows/ConfigWindow.cs	315	parser	-	auto			
+4fb2f11d8a	Windows/ConfigWindow.cs	322	review	-	auto			
+a4724016bb	Windows/ConfigWindow.cs	330	translate	P1	Config.EncodingSoftwareDesc			
+b50212de48	Windows/ConfigWindow.cs	337	translate	P1	Config.AudioSettings			
+c5ed6386d1	Windows/ConfigWindow.cs	338	translate	P1	Config.AudioOff			
+1d7e66fc17	Windows/ConfigWindow.cs	338	translate	P1	Config.AudioGame			
+b8616b45e5	Windows/ConfigWindow.cs	338	translate	P1	Config.AudioSystem			
+6bcf63dd4b	Windows/ConfigWindow.cs	343	translate	P1	Config.AudioSource			
+cb7c4e878d	Windows/ConfigWindow.cs	351	translate	P1	Config.CaptureMicrophone			
+281fb1f60a	Windows/ConfigWindow.cs	359	translate	P1	Config.MicrophoneDesc			
+770dde274b	Windows/ConfigWindow.cs	364	translate	P1	Config.FFmpegSettings			
+604cec3008	Windows/ConfigWindow.cs	368	translate	P1	Config.FFmpegPath			
+0262a531fd	Windows/ConfigWindow.cs	373	translate	P1	Config.CurrentPath			
+b38830858e	Windows/ConfigWindow.cs	378	translate	P1	Config.DebugForceFFmpeg			
+64f661afda	Windows/ConfigWindow.cs	384	translate	P1	Config.DebugNvidiaToast			
+bbf3b90ff3	Windows/ConfigWindow.cs	388	translate	P1	Config.EncodingModeLabel			
+2311d8faae	Windows/ConfigWindow.cs	390	parser	-	auto			
+55546686d8	Windows/ConfigWindow.cs	392	preserve	-	hevc_nvenc			
+dabe430713	Windows/ConfigWindow.cs	392	preserve	-	hevc_qsv			
+a5760422a7	Windows/ConfigWindow.cs	392	preserve	-	hevc_amf			
+8ad28da581	Windows/ConfigWindow.cs	392	preserve	-	h264_nvenc			
+c32d4d46ad	Windows/ConfigWindow.cs	392	preserve	-	h264_qsv			
+00f67956db	Windows/ConfigWindow.cs	392	preserve	-	h264_amf			
+7af2617193	Windows/ConfigWindow.cs	392	review	-	libx264			
+d008f5fa6f	Windows/ConfigWindow.cs	392	review	-	libx265			
+f369256fb6	Windows/ConfigWindow.cs	395	translate	P1	Config.VideoEncoder			
+8d399c62ef	Windows/ConfigWindow.cs	402	translate	P1	Config.Preset			
+0a251ca448	Windows/ConfigWindow.cs	407	translate	P1	Config.ActualPreset			
+dcf30c8cdf	Windows/ConfigWindow.cs	413	translate	P1	Config.DiagnosticsSettings			
+fa010496b8	Windows/ConfigWindow.cs	416	translate	P1	Config.EnableTelemetry			
+72d14c2a4f	Windows/ConfigWindow.cs	421	translate	P1	Config.TelemetryDesc			
+755bec0c59	Windows/ConfigWindow.cs	432	translate	P1	Config.Downloading			
+e87af249b6	Windows/ConfigWindow.cs	435	translate	P1	Config.DownloadUpdateFFmpeg			
+a5148ed459	Windows/ConfigWindow.cs	451	translate	P1	Warmup.DownloadingFFmpeg			
+2265439e9e	Windows/ConfigWindow.cs	461	translate	P1	Warmup.FFmpegInstalled			
+94fc473f8a	Windows/ConfigWindow.cs	465	review	-	[FFmpeg] Manual install/update failed: {0}			
+5258913c68	Windows/ConfigWindow.cs	466	translate	P1	Warmup.FFmpegDownloadFailed			
+6963ba32d1	Windows/ConfigWindow.cs	475	review	-	Recorder-FFmpegInstall			
+51773b9dcf	Windows/ConfigWindow.cs	483	translate	P1	Config.EncodingModeFFmpegTest			
+17259be791	Windows/ConfigWindow.cs	483	translate	P1	Config.EncodingModeFFmpeg			
+91fe382af6	Windows/ConfigWindow.cs	485	parser	-	auto			
+82bd6982c8	Windows/ConfigWindow.cs	486	translate	P1	Config.EncodingModeAdvanced			
+2b6c78a965	Windows/ConfigWindow.cs	489	translate	P1	Config.EncodingModeAutoHw			
+050fd8f467	Windows/ConfigWindow.cs	490	translate	P1	Config.EncodingModeCompatible			
+7db03684eb	Windows/ConfigWindow.cs	496	translate	P1	Config.AudioMicrophoneOnlyDesc			
+7649ce080b	Windows/ConfigWindow.cs	500	translate	P1	Config.AudioGameDesc			
+bddd2a65ae	Windows/ConfigWindow.cs	501	translate	P1	Config.AudioSystemDesc			
+32e663c6b9	Windows/ConfigWindow.cs	502	translate	P1	Config.AudioOffDesc			
+f25acc7aa6	Windows/ConfigWindow.cs	508	translate	P1	Config.OutputSettings			
+6510fe7403	Windows/ConfigWindow.cs	511	translate	P1	Config.OutputDirectory			
+7875ed739f	Windows/ConfigWindow.cs	518	translate	P1	Config.CurrentPath			
+bea8827ea4	Windows/ConfigWindow.cs	520	translate	P1	Config.OpenOutputDir			
+35f8cc01e5	Windows/ConfigWindow.cs	528	review	-	Failed to open directory: {0}			
+3db1bda4c4	Windows/ConfigWindow.cs	533	translate	P1	Config.RecordingList			
+e43b18606d	Windows/ConfigWindow.cs	537	translate	P1	Config.RetentionDays			
+5b0b8b9723	Windows/ConfigWindow.cs	546	translate	P1	Config.CleanupOff			
+26e852b494	Windows/ConfigWindow.cs	550	translate	P1	Config.CleanupDesc			
+b282331aa3	Windows/ConfigWindow.cs	581	review	-	Failed to open Discord invite: {0}			
+6403634a1b	Windows/FloatingRecordWindow.cs	41	translate	P0	Pocket Recorder			
+770b932a99	Windows/FloatingRecordWindow.cs	89	translate	P1	Floating.TooltipDownloading			
+68a37f127d	Windows/FloatingRecordWindow.cs	91	translate	P1	Floating.TooltipStop			
+7983d4c966	Windows/FloatingRecordWindow.cs	93	translate	P1	Floating.TooltipSaving			
+a2e6936060	Windows/FloatingRecordWindow.cs	94	translate	P1	Floating.TooltipStart			
+8787f3a809	Windows/FloatingRecordWindow.cs	105	internal-id	-	PocketRecorderFloatingMenu			
+92c023b043	Windows/FloatingRecordWindow.cs	110	internal-id	-	PocketRecorderFloatingMenu			
+7bbb11f904	Windows/FloatingRecordWindow.cs	112	translate	P1	Floating.OpenSettings			
+2298e458ca	Windows/FloatingRecordWindow.cs	115	translate	P1	Floating.RecordingList			
+c45d90a117	Windows/FloatingRecordWindow.cs	118	translate	P1	Floating.OpenOutputDir			
+4ae9638e4a	Windows/FloatingRecordWindow.cs	121	translate	P1	Floating.ResetPosition			
+d28e7d17a7	Windows/FloatingRecordWindow.cs	131	translate	P1	Floating.ShowFloatingButton			
+5a54e9e401	Windows/FloatingRecordWindow.cs	147	internal-id	-				
+38f4ecd359	Windows/FloatingRecordWindow.cs	175	translate	P1	Floating.StarActive			
+446cfac174	Windows/FloatingRecordWindow.cs	175	translate	P1	Floating.StarMark			
+0ab7c80780	Windows/FloatingRecordWindow.cs	236	review	-	images			
+17b4ad1c3b	Windows/FloatingRecordWindow.cs	237	preserve	-	star-normal.png			
+f3813a64f5	Windows/FloatingRecordWindow.cs	238	preserve	-	star-hover.png			
+980f593f2e	Windows/FloatingRecordWindow.cs	239	preserve	-	star-active.png			
+6152866290	Windows/FloatingRecordWindow.cs	243	log	-	[Floating] Failed to load star textures: {0}			
+376d3a23d9	Windows/FloatingRecordWindow.cs	253	internal-id	-				
+a561a1c66a	Windows/FloatingRecordWindow.cs	381	log	-	Failed to open output directory: {0}			
+61b66c357b	Windows/RecordingListWindow.cs	14	preserve	-	★			
+f95de858db	Windows/RecordingListWindow.cs	15	preserve	-	☆			
+4d4385bedc	Windows/RecordingListWindow.cs	32	internal-id	-				
+0a28ca7f69	Windows/RecordingListWindow.cs	47	translate	P1	List.WindowTitle			
+d705721474	Windows/RecordingListWindow.cs	47	internal-id	-	###PocketRecorderRecordingList			
+7249bffc67	Windows/RecordingListWindow.cs	62	translate	P1	List.NoFiles			
+d4fe9a0402	Windows/RecordingListWindow.cs	74	translate	P1	List.Refresh			
+fd2bceb10e	Windows/RecordingListWindow.cs	78	translate	P1	List.OpenOutputDir			
+473440e18d	Windows/RecordingListWindow.cs	82	translate	P1	List.FileCount			
+0b99f8ea47	Windows/RecordingListWindow.cs	94	internal-id	-				
+2aba1c84ba	Windows/RecordingListWindow.cs	97	preserve	-	★			
+53f0234441	Windows/RecordingListWindow.cs	98	translate	P1	List.ColFile			
+bf40bc2b1f	Windows/RecordingListWindow.cs	99	translate	P1	List.ColTime			
+20b87f1261	Windows/RecordingListWindow.cs	100	translate	P1	List.ColDuration			
+ed90555a33	Windows/RecordingListWindow.cs	101	translate	P1	List.ColSize			
+71af39fec1	Windows/RecordingListWindow.cs	102	translate	P1	List.ColActions			
+3b05521e6e	Windows/RecordingListWindow.cs	122	preserve	-	★			
+a3fdc24416	Windows/RecordingListWindow.cs	123	translate	P1	List.ColFile			
+da99f19676	Windows/RecordingListWindow.cs	124	translate	P1	List.ColTime			
+c12f21f1f5	Windows/RecordingListWindow.cs	125	translate	P1	List.ColDuration			
+b34ab05866	Windows/RecordingListWindow.cs	126	translate	P1	List.ColSize			
+e27e6bb7cb	Windows/RecordingListWindow.cs	127	translate	P1	List.ColActions			
+e86f800c60	Windows/RecordingListWindow.cs	134	preserve	-	 ↑			
+2728b988cd	Windows/RecordingListWindow.cs	134	preserve	-	 ↓			
+4cad2f7eef	Windows/RecordingListWindow.cs	138	preserve	-	{0}{1}			
+1c983f3fa9	Windows/RecordingListWindow.cs	178	review	-	MM-dd HH:mm:ss			
+4e1245f6fb	Windows/RecordingListWindow.cs	253	translate	P1	List.CannotRenameRecording			
+af1d94cfc5	Windows/RecordingListWindow.cs	253	translate	P1	List.StarRemove			
+9e0b997fe4	Windows/RecordingListWindow.cs	253	translate	P1	List.StarMark			
+b37668908e	Windows/RecordingListWindow.cs	261	translate	P1	List.Play			
+16f9f40eec	Windows/RecordingListWindow.cs	265	translate	P1	List.Locate			
+e4387f3b9e	Windows/RecordingListWindow.cs	272	translate	P1	List.Confirm			
+44b052e3f1	Windows/RecordingListWindow.cs	276	translate	P1	List.Cancel			
+7bf8f3b23a	Windows/RecordingListWindow.cs	279	translate	P1	List.Delete			
+28291ea829	Windows/RecordingListWindow.cs	288	translate	P1	List.CannotOperateRecording			
+5c2c7fcb72	Windows/RecordingListWindow.cs	326	translate	P1	List.OutputDirNotExist			
+d6fa322444	Windows/RecordingListWindow.cs	332	review	-	*.mp4			
+33a9600aef	Windows/RecordingListWindow.cs	355	translate	P1	List.ReadListFailed			
+159ec83004	Windows/RecordingListWindow.cs	356	log	-	[RecordingList] Refresh failed: {0}			
+ccec577b8c	Windows/RecordingListWindow.cs	392	log	-	[RecordingList] Action failed: {0}			
+80597ea129	Windows/RecordingListWindow.cs	434	preserve	-	B			
+34a8b539b4	Windows/RecordingListWindow.cs	434	review	-	KB			
+640adc9739	Windows/RecordingListWindow.cs	434	review	-	MB			
+f988152bc1	Windows/RecordingListWindow.cs	434	review	-	GB			
+b8b994be91	Windows/RecordingListWindow.cs	434	review	-	TB			
+eddc215ab6	Windows/RecordingListWindow.cs	444	preserve	-	{0} {1}			
+eb12e99715	Windows/RecordingListWindow.cs	445	preserve	-	{0:0.##} {1}			
+8cbd886d56	Windows/RecordingListWindow.cs	465	preserve	-	--			
+fe9e758ea0	Windows/RecordingListWindow.cs	469	preserve	-	{0:0}:{1:00}:{2:00}			
+edc64791dd	Windows/RecordingListWindow.cs	470	preserve	-	{0:00}:{1:00}			
