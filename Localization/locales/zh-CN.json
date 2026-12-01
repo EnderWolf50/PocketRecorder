@@ -169,6 +169,7 @@
   "Cmd.OverlayUsage": "用法: overlay on | off | toggle | status",
   "Cmd.OverlayOn": "录制卫月界面已开启，下次录制生效。",
   "Cmd.OverlayOff": "录制卫月界面已关闭，下次录制生效。",
+  "Cmd.CommandHelp": "Pocket Recorder 命令：start、end、toggle、status、list、autorecord on/off/toggle、floating on/off/toggle、fps、bitrate、audio、mic、overlay、output、config、help。",
   "Cmd.HelpLine1": "命令: start, end, toggle, status, config, output",
   "Cmd.HelpLine2": "录像列表: list",
   "Cmd.HelpLine3": "自动录制: autorecord on/off/toggle/status",

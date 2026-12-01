@@ -11,7 +11,7 @@ fdbfa8e4b3	Capture/AudioCaptureService.cs	211	log	-	[Audio] Starting system loop
 36439c4269	Capture/AudioCaptureService.cs	213	log	-	[Audio] System loopback recording started successfully.			
 9c98abf444	Capture/AudioCaptureService.cs	244	review	-	[Audio] Game process loopback ready for microphone mix: pid={0}, {1}Hz, {2}ch float.			
 4b2fe6d678	Capture/AudioCaptureService.cs	249	review	-	[Audio] Game audio could not start: {0}			
-d5a69aade8	Capture/AudioCaptureService.cs	265	review	-	[Audio] Mixed capture initialized: playback={0}, microphone={1}, 			
+d5a69aade8	Capture/AudioCaptureService.cs	265	review	-	[Audio] Mixed capture initialized: playback={0}, microphone={1}, 	Mixed=混合#Addon:7795:0		
 a5742a4b12	Capture/AudioCaptureService.cs	266	review	-	format={0}Hz {1}ch {2}bit float.			
 620799b364	Capture/AudioCaptureService.cs	304	review	-	[Audio] Mixer clock fell behind; resynchronizing packet cadence.			
 962dfda79e	Capture/AudioCaptureService.cs	324	review	-	[Audio] Default microphone started: format={0}Hz {1}ch float.			
@@ -85,14 +85,14 @@ abced80f46	Capture/D3D11InteropHelpers.cs	571	review	-	intel
 a866751cdb	Capture/D3D11InteropHelpers.cs	576	review	-	vendor={0}, vendorId=0x{1:X4}, deviceId=0x{2:X4}, adapter={3}, luid={4}:{5}			
 c3a222a440	Capture/D3D11InteropHelpers.cs	579	review	-	<none>			
 eacf2ba276	Capture/D3D11ReadbackTextureRing.cs	54	review	-	[Video] CreateTexture2D(staging #{0}) failed: 0x{1:X8}			
-fa3d54c89e	Capture/DalamudPostImGuiScheduler.cs	25	review	-	Dalamud post-ImGui render queue is unavailable.			
+fa3d54c89e	Capture/DalamudPostImGuiScheduler.cs	25	review	-	Dalamud post-ImGui render queue is unavailable.	Dalamud=Dalamud#glossary		
 97948341a3	Capture/DalamudPostImGuiScheduler.cs	40	preserve	-	{0}: {1}			
 ee3db45fe5	Capture/DalamudPostImGuiScheduler.cs	50	preserve	-	InterfaceManagerWithScene			
 1b6a687f7a	Capture/DalamudPostImGuiScheduler.cs	51	preserve	-	interfaceManager			
-64073eb112	Capture/DalamudPostImGuiScheduler.cs	55	review	-	Dalamud UiBuilder does not expose an interface manager accessor.			
-854197a648	Capture/DalamudPostImGuiScheduler.cs	62	review	-	Dalamud interface scene is not ready.			
+64073eb112	Capture/DalamudPostImGuiScheduler.cs	55	review	-	Dalamud UiBuilder does not expose an interface manager accessor.	Dalamud=Dalamud#glossary		
+854197a648	Capture/DalamudPostImGuiScheduler.cs	62	review	-	Dalamud interface scene is not ready.	Dalamud=Dalamud#glossary		
 3c57c8ba96	Capture/DalamudPostImGuiScheduler.cs	67	preserve	-	RunAfterImGuiRender			
-7a3e220347	Capture/DalamudPostImGuiScheduler.cs	75	review	-	Dalamud RunAfterImGuiRender(Action) was not found.			
+7a3e220347	Capture/DalamudPostImGuiScheduler.cs	75	review	-	Dalamud RunAfterImGuiRender(Action) was not found.	Dalamud=Dalamud#glossary		
 2b82f69910	Capture/GameGraphicsDeviceProbe.cs	16	review	-	Device.Instance() returned null			
 03db21ac5c	Capture/GameGraphicsDeviceProbe.cs	20	review	-	Device->SwapChain is null			
 72468ecb1f	Capture/GameGraphicsDeviceProbe.cs	24	review	-	SwapChain->DXGISwapChain is null			
@@ -110,50 +110,50 @@ b9c7113108	Capture/GameGraphicsDeviceProbeCache.cs	36	review	-	Recorder-D3DDevic
 9917256ca6	Capture/GameGraphicsDeviceProbeCache.cs	50	review	-	startup game D3D11 device probe is not ready; using FFmpeg fallback to avoid recording-start stall			
 a9a1b999a1	Capture/GameGraphicsDeviceProbeCache.cs	64	review	-	[D3DProbe] Startup warmup ready after {0} attempt(s), elapsed={1}ms: {2}			
 7a2566812c	Capture/GameGraphicsDeviceProbeCache.cs	69	review	-	[D3DProbe] Startup warmup attempt {0}/{1} unavailable: {2}			
-adbecc9329	Capture/GameGraphicsDeviceProbeCache.cs	81	review	-	plugin startup warmup attempt {0}			
+adbecc9329	Capture/GameGraphicsDeviceProbeCache.cs	81	review	-	plugin startup warmup attempt {0}	plugin=插件#glossary		
 01a725f519	Capture/GameGraphicsDeviceProbeCache.cs	88	review	-	startup game D3D11 device probe exception: {0}			
-0331931d63	Capture/GameGraphicsDeviceProbeCache.cs	89	review	-	plugin startup warmup attempt {0}			
-f2f38d04ad	Capture/Nv12ComputeShader.cs	5	review	-	\nTexture2D<float4> SourceTexture : register(t0);\nRWByteAddressBuffer Nv12Output : register(u0);\n\ncbuffer Nv12Constants : register(b0)\n{\n    uint SourceWidth;\n    uint SourceHeight;\n    uint OutputWidth;\n    uint OutputHeight;\n};\n\nfloat3 LoadRgb(uint2 p)\n{\n    if (p.x >= SourceWidth || p.y >= SourceHeight)\n        return float3(0.0, 0.0, 0.0);\n\n    float4 c = SourceTexture.Load(int3(p, 0));\n    return c.rgb;\n}\n\nuint PackByte(uint value, uint byteIndex)\n{\n    return (value & 0xffu) << (byteIndex * 8u);\n}\n\nuint Pack4(uint b0, uint b1, uint b2, uint b3)\n{\n    return PackByte(b0, 0u) | PackByte(b1, 1u) | PackByte(b2, 2u) | PackByte(b3, 3u);\n}\n\nuint ToY(float3 rgb)\n{\n    float y = 16.0 + 219.0 * dot(rgb, float3(0.2126, 0.7152, 0.0722));\n    return (uint)clamp(round(y), 16.0, 235.0);\n}\n\nuint ToU(float3 rgb)\n{\n    float u = 128.0 + 224.0 * dot(rgb, float3(-0.114572, -0.385428, 0.500000));\n    return (uint)clamp(round(u), 16.0, 240.0);\n}\n\nuint ToV(float3 rgb)\n{\n    float v = 128.0 + 224.0 * dot(rgb, float3(0.500000, -0.454153, -0.045847));\n    return (uint)clamp(round(v), 16.0, 240.0);\n}\n\n[numthreads(16, 16, 1)]\nvoid CSMain(uint3 dispatchThreadId : SV_DispatchThreadID)\n{\n    uint blockX = dispatchThreadId.x * 4u;\n    uint blockY = dispatchThreadId.y * 2u;\n    if (blockX >= OutputWidth || blockY >= OutputHeight)\n        return;\n\n    float3 c00 = LoadRgb(uint2(blockX + 0u, blockY + 0u));\n    float3 c10 = LoadRgb(uint2(blockX + 1u, blockY + 0u));\n    float3 c20 = LoadRgb(uint2(blockX + 2u, blockY + 0u));\n    float3 c30 = LoadRgb(uint2(blockX + 3u, blockY + 0u));\n    float3 c01 = LoadRgb(uint2(blockX + 0u, blockY + 1u));\n    float3 c11 = LoadRgb(uint2(blockX + 1u, blockY + 1u));\n    float3 c21 = LoadRgb(uint2(blockX + 2u, blockY + 1u));\n    float3 c31 = LoadRgb(uint2(blockX + 3u, blockY + 1u));\n\n    uint yBase0 = blockY * OutputWidth + blockX;\n    uint yBase1 = (blockY + 1u) * OutputWidth + blockX;\n    Nv12Output.Store(yBase0, Pack4(ToY(c00), ToY(c10), ToY(c20), ToY(c30)));\n    Nv12Output.Store(yBase1, Pack4(ToY(c01), ToY(c11), ToY(c21), ToY(c31)));\n\n    uint uvBase = OutputWidth * OutputHeight + (blockY / 2u) * OutputWidth + blockX;\n    float3 avg0 = (c00 + c10 + c01 + c11) * 0.25;\n    float3 avg1 = (c20 + c30 + c21 + c31) * 0.25;\n    Nv12Output.Store(uvBase, Pack4(ToU(avg0), ToV(avg0), ToU(avg1), ToV(avg1)));\n}\n			
+0331931d63	Capture/GameGraphicsDeviceProbeCache.cs	89	review	-	plugin startup warmup attempt {0}	plugin=插件#glossary		
+f2f38d04ad	Capture/Nv12ComputeShader.cs	5	review	-	\nTexture2D<float4> SourceTexture : register(t0);\nRWByteAddressBuffer Nv12Output : register(u0);\n\ncbuffer Nv12Constants : register(b0)\n{\n    uint SourceWidth;\n    uint SourceHeight;\n    uint OutputWidth;\n    uint OutputHeight;\n};\n\nfloat3 LoadRgb(uint2 p)\n{\n    if (p.x >= SourceWidth || p.y >= SourceHeight)\n        return float3(0.0, 0.0, 0.0);\n\n    float4 c = SourceTexture.Load(int3(p, 0));\n    return c.rgb;\n}\n\nuint PackByte(uint value, uint byteIndex)\n{\n    return (value & 0xffu) << (byteIndex * 8u);\n}\n\nuint Pack4(uint b0, uint b1, uint b2, uint b3)\n{\n    return PackByte(b0, 0u) | PackByte(b1, 1u) | PackByte(b2, 2u) | PackByte(b3, 3u);\n}\n\nuint ToY(float3 rgb)\n{\n    float y = 16.0 + 219.0 * dot(rgb, float3(0.2126, 0.7152, 0.0722));\n    return (uint)clamp(round(y), 16.0, 235.0);\n}\n\nuint ToU(float3 rgb)\n{\n    float u = 128.0 + 224.0 * dot(rgb, float3(-0.114572, -0.385428, 0.500000));\n    return (uint)clamp(round(u), 16.0, 240.0);\n}\n\nuint ToV(float3 rgb)\n{\n    float v = 128.0 + 224.0 * dot(rgb, float3(0.500000, -0.454153, -0.045847));\n    return (uint)clamp(round(v), 16.0, 240.0);\n}\n\n[numthreads(16, 16, 1)]\nvoid CSMain(uint3 dispatchThreadId : SV_DispatchThreadID)\n{\n    uint blockX = dispatchThreadId.x * 4u;\n    uint blockY = dispatchThreadId.y * 2u;\n    if (blockX >= OutputWidth || blockY >= OutputHeight)\n        return;\n\n    float3 c00 = LoadRgb(uint2(blockX + 0u, blockY + 0u));\n    float3 c10 = LoadRgb(uint2(blockX + 1u, blockY + 0u));\n    float3 c20 = LoadRgb(uint2(blockX + 2u, blockY + 0u));\n    float3 c30 = LoadRgb(uint2(blockX + 3u, blockY + 0u));\n    float3 c01 = LoadRgb(uint2(blockX + 0u, blockY + 1u));\n    float3 c11 = LoadRgb(uint2(blockX + 1u, blockY + 1u));\n    float3 c21 = LoadRgb(uint2(blockX + 2u, blockY + 1u));\n    float3 c31 = LoadRgb(uint2(blockX + 3u, blockY + 1u));\n\n    uint yBase0 = blockY * OutputWidth + blockX;\n    uint yBase1 = (blockY + 1u) * OutputWidth + blockX;\n    Nv12Output.Store(yBase0, Pack4(ToY(c00), ToY(c10), ToY(c20), ToY(c30)));\n    Nv12Output.Store(yBase1, Pack4(ToY(c01), ToY(c11), ToY(c21), ToY(c31)));\n\n    uint uvBase = OutputWidth * OutputHeight + (blockY / 2u) * OutputWidth + blockX;\n    float3 avg0 = (c00 + c10 + c01 + c11) * 0.25;\n    float3 avg1 = (c20 + c30 + c21 + c31) * 0.25;\n    Nv12Output.Store(uvBase, Pack4(ToU(avg0), ToV(avg0), ToU(avg1), ToV(avg1)));\n}\n	Store=收入倉庫#Addon:6840:0		
 9adfa13588	Capture/VideoCaptureFramePacer.cs	54	review	-	pacerLateResyncs=			
 0d9b81ff61	Capture/VideoCaptureFramePacer.cs	55	review	-	, pacerLateResyncThresholdMs=			
 418f8c11a2	Capture/VideoCaptureFramePacer.cs	56	review	-	, pacerMaxLateMs=			
 ce2cea9f95	Capture/VideoCaptureFramePacer.cs	59	preserve	-	0.###			
-1629153a2f	Capture/VideoCaptureService.NativeShared.cs	32	review	-	Native D3D11 texture path does not support MSAA sampleCount={0}; falling back to readback.			
+1629153a2f	Capture/VideoCaptureService.NativeShared.cs	32	review	-	Native D3D11 texture path does not support MSAA sampleCount={0}; falling back to readback.	texture=貼圖#glossary		
 ec42d19c7e	Capture/VideoCaptureService.NativeShared.cs	34	review	-	[Video] {0}			
 ab7b44fd16	Capture/VideoCaptureService.NativeShared.cs	35	review	-	Video			
-fd9001047f	Capture/VideoCaptureService.NativeShared.cs	42	review	-	Native D3D11 texture path does not support source format={0}; falling back to readback.			
+fd9001047f	Capture/VideoCaptureService.NativeShared.cs	42	review	-	Native D3D11 texture path does not support source format={0}; falling back to readback.	texture=貼圖#glossary		
 473b49426c	Capture/VideoCaptureService.NativeShared.cs	43	review	-	[Video] {0}			
 04dd443aed	Capture/VideoCaptureService.NativeShared.cs	44	review	-	Video			
-8c992a03b6	Capture/VideoCaptureService.NativeShared.cs	60	review	-	Native shared texture has no IDXGIKeyedMutex interface.			
+8c992a03b6	Capture/VideoCaptureService.NativeShared.cs	60	review	-	Native shared texture has no IDXGIKeyedMutex interface.	texture=貼圖#glossary		
 db624af64f	Capture/VideoCaptureService.NativeShared.cs	78	review	-	IDXGIKeyedMutex::AcquireSync(game-write) failed: 0x{0:X8}.			
-9e6f95c6d0	Capture/VideoCaptureService.NativeShared.cs	91	review	-	Native keyed texture GPU bridge resources were incomplete.			
+9e6f95c6d0	Capture/VideoCaptureService.NativeShared.cs	91	review	-	Native keyed texture GPU bridge resources were incomplete.	texture=貼圖#glossary		
 f4a92c51b1	Capture/VideoCaptureService.NativeShared.cs	116	review	-	IDXGIKeyedMutex::ReleaseSync(encoder-read) failed: 0x{0:X8}.			
-d87c7e73bc	Capture/VideoCaptureService.NativeShared.cs	134	review	-	[Video] {0}x{1} D3D11 shared texture update #{2}, method={3}			
+d87c7e73bc	Capture/VideoCaptureService.NativeShared.cs	134	review	-	[Video] {0}x{1} D3D11 shared texture update #{2}, method={3}	texture=貼圖#glossary		
 77791fd3fa	Capture/VideoCaptureService.NativeShared.cs	261	review	-	game-plain-shared-gpu-bridge->helper-keyed-mutex			
 dbf5c670a9	Capture/VideoCaptureService.NativeShared.cs	262	review	-	direct-keyed-mutex			
-49ee0e812d	Capture/VideoCaptureService.NativeShared.cs	263	review	-	[Video] native shared texture ready: {0}x{1}, format={2}, slots=1, sync=keyed-mutex, transfer={3}			
-383d671a31	Capture/VideoCaptureService.NativeShared.cs	304	review	-	[Video] native keyed texture accepted: owner=game-device, handle=legacy, mode={0}, 			
+49ee0e812d	Capture/VideoCaptureService.NativeShared.cs	263	review	-	[Video] native shared texture ready: {0}x{1}, format={2}, slots=1, sync=keyed-mutex, transfer={3}	texture=貼圖#glossary		
+383d671a31	Capture/VideoCaptureService.NativeShared.cs	304	review	-	[Video] native keyed texture accepted: owner=game-device, handle=legacy, mode={0}, 	texture=貼圖#glossary		
 1e4097d587	Capture/VideoCaptureService.NativeShared.cs	305	review	-	bind=0x{0:X}, misc=0x{1:X}			
-1a7a4e3cbb	Capture/VideoCaptureService.NativeShared.cs	328	review	-	[Video] native keyed texture accepted: owner=game-device, handle=nt, mode={0}, 			
+1a7a4e3cbb	Capture/VideoCaptureService.NativeShared.cs	328	review	-	[Video] native keyed texture accepted: owner=game-device, handle=nt, mode={0}, 	texture=貼圖#glossary		
 e792288399	Capture/VideoCaptureService.NativeShared.cs	329	review	-	bind=0x{0:X}, misc=0x{1:X}			
 124b409cac	Capture/VideoCaptureService.NativeShared.cs	344	review	-	Game device rejected all keyed textures and a same-adapter owner device could not be created; 			
 1fc632c5b2	Capture/VideoCaptureService.NativeShared.cs	345	review	-	gameLegacyAttempts:{0} gameNtAttempts:{1} helper={2}.			
-dcc58c35ee	Capture/VideoCaptureService.NativeShared.cs	391	review	-	CreateTexture2D(keyed shared native texture) failed on both devices; 			
+dcc58c35ee	Capture/VideoCaptureService.NativeShared.cs	391	review	-	CreateTexture2D(keyed shared native texture) failed on both devices; 	texture=貼圖#glossary		
 c15a43c240	Capture/VideoCaptureService.NativeShared.cs	392	review	-	desc={0}x{1}, format={2}; 			
 fc75804aa2	Capture/VideoCaptureService.NativeShared.cs	393	review	-	gameLegacyAttempts:{0} gameNtAttempts:{1} 			
 50838a28c1	Capture/VideoCaptureService.NativeShared.cs	394	review	-	helperLegacyAttempts:{0} helperNtAttempts:{1}			
-24161a7b5a	Capture/VideoCaptureService.NativeShared.cs	402	review	-	Same-adapter owner created a keyed texture but returned no immediate context; 			
+24161a7b5a	Capture/VideoCaptureService.NativeShared.cs	402	review	-	Same-adapter owner created a keyed texture but returned no immediate context; 	texture=貼圖#glossary		
 41ead35852	Capture/VideoCaptureService.NativeShared.cs	403	review	-	handle={0}, mode={1}, 			
 f0f5dea416	Capture/VideoCaptureService.NativeShared.cs	403	review	-	nt			
 218f3ec06f	Capture/VideoCaptureService.NativeShared.cs	403	review	-	legacy			
 65a79d3317	Capture/VideoCaptureService.NativeShared.cs	404	review	-	bind=0x{0:X}.			
-a7636c73f8	Capture/VideoCaptureService.NativeShared.cs	418	review	-	Same-adapter owner created a keyed texture, but the game-to-helper GPU bridge failed; 			
+a7636c73f8	Capture/VideoCaptureService.NativeShared.cs	418	review	-	Same-adapter owner created a keyed texture, but the game-to-helper GPU bridge failed; 	texture=貼圖#glossary		
 336dbb4c07	Capture/VideoCaptureService.NativeShared.cs	419	review	-	handle={0}, mode={1}, 			
 10b0b74088	Capture/VideoCaptureService.NativeShared.cs	419	review	-	nt			
 d79f7ee555	Capture/VideoCaptureService.NativeShared.cs	419	review	-	legacy			
 a90a3cdd0a	Capture/VideoCaptureService.NativeShared.cs	420	review	-	bind=0x{0:X}, bridgeError={1}; 			
 e3feb9bb92	Capture/VideoCaptureService.NativeShared.cs	421	review	-	gameLegacyAttempts:{0} gameNtAttempts:{1}			
-a064beccfe	Capture/VideoCaptureService.NativeShared.cs	428	review	-	[Video] native keyed texture accepted: owner=same-adapter-system-device, 			
+a064beccfe	Capture/VideoCaptureService.NativeShared.cs	428	review	-	[Video] native keyed texture accepted: owner=same-adapter-system-device, 	texture=貼圖#glossary		
 f9d3c71716	Capture/VideoCaptureService.NativeShared.cs	429	review	-	handle={0}, mode={1}, 			
 1b800ff3d1	Capture/VideoCaptureService.NativeShared.cs	429	review	-	nt			
 dcebe1563e	Capture/VideoCaptureService.NativeShared.cs	429	review	-	legacy			
@@ -169,8 +169,8 @@ aa643d6df8	Capture/VideoCaptureService.NativeShared.cs	570	review	-	native-forma
 8345264223	Capture/VideoCaptureService.NativeShared.cs	571	review	-	typeless			
 f8011bc4fb	Capture/VideoCaptureService.NativeShared.cs	574	review	-	keyed-copy-only			
 3f5b006a42	Capture/VideoCaptureService.NativeShared.cs	575	review	-	keyed-render-target			
-77b2d22acc	Capture/VideoCaptureService.NativeShared.cs	576	review	-	keyed-render-target-shader-resource			
-b72747e861	Capture/VideoCaptureService.NativeShared.cs	577	review	-	keyed-shader-resource			
+77b2d22acc	Capture/VideoCaptureService.NativeShared.cs	576	review	-	keyed-render-target-shader-resource	shader=著色器#glossary		
+b72747e861	Capture/VideoCaptureService.NativeShared.cs	577	review	-	keyed-shader-resource	shader=著色器#glossary		
 3f75288a39	Capture/VideoCaptureService.NativeShared.cs	585	preserve	-	{0}-{1}			
 2c29ab9022	Capture/VideoCaptureService.NativeShared.cs	603	review	-	 {0}(format={1},bind=0x{2:X})->0x{3:X8};			
 4e34536a94	Capture/VideoCaptureService.NativeShared.cs	615	preserve	-	({0})			
@@ -179,10 +179,10 @@ b72747e861	Capture/VideoCaptureService.NativeShared.cs	577	review	-	keyed-shader
 67edb5ec4c	Capture/VideoCaptureService.NativeShared.cs	616	review	-	legacy			
 c605043616	Capture/VideoCaptureService.NativeShared.cs	626	review	-	 {0}->no-keyed-mutex;			
 5c2edf1256	Capture/VideoCaptureService.NativeShared.cs	662	review	-	, suppressed={0}			
-004f24a266	Capture/VideoCaptureService.NativeShared.cs	663	review	-	[Video] Native shared texture update skipped. busySkips={0}{1}			
-528331b8ae	Capture/VideoCaptureService.NativeShared.cs	676	review	-	[Video] Native D3D11 shared texture path disabled; falling back to readback. {0}			
+004f24a266	Capture/VideoCaptureService.NativeShared.cs	663	review	-	[Video] Native shared texture update skipped. busySkips={0}{1}	texture=貼圖#glossary		
+528331b8ae	Capture/VideoCaptureService.NativeShared.cs	676	review	-	[Video] Native D3D11 shared texture path disabled; falling back to readback. {0}	texture=貼圖#glossary		
 2c3f4891b1	Capture/VideoCaptureService.NativeShared.cs	678	review	-	Video			
-58cf7fac8b	Capture/VideoCaptureService.NativeShared.cs	679	review	-	Native D3D11 shared texture path disabled; fallback=readback. {0}			
+58cf7fac8b	Capture/VideoCaptureService.NativeShared.cs	679	review	-	Native D3D11 shared texture path disabled; fallback=readback. {0}	texture=貼圖#glossary		
 e122dcead8	Capture/VideoCaptureService.Nv12.cs	24	review	-	NV12 path is disabled			
 539c4330d2	Capture/VideoCaptureService.Nv12.cs	31	review	-	unsupported source for NV12 path: {0}x{1}, format={2}			
 23f87f2632	Capture/VideoCaptureService.Nv12.cs	33	review	-	source format or dimensions no longer support NV12 conversion			
@@ -239,8 +239,8 @@ ac2cf555f3	Capture/VideoCaptureService.cs	239	review	-	Video
 0847641a48	Capture/VideoCaptureService.cs	315	review	-	[Video] ✓ Present hook disabled.			
 83194ddbae	Capture/VideoCaptureService.cs	344	review	-	before (post-ImGui fallback)			
 0fd66d3e7a	Capture/VideoCaptureService.cs	344	review	-	before			
-10b2abd190	Capture/VideoCaptureService.cs	372	review	-	[Video] ✓ Overlay capture scheduled after ImGui render and before Present.			
-3c81880906	Capture/VideoCaptureService.cs	380	review	-	[Video] Post-ImGui overlay capture is unavailable; falling back to safe pre-Present capture. {0}			
+10b2abd190	Capture/VideoCaptureService.cs	372	review	-	[Video] ✓ Overlay capture scheduled after ImGui render and before Present.	overlay=覆蓋層#glossary		
+3c81880906	Capture/VideoCaptureService.cs	380	review	-	[Video] Post-ImGui overlay capture is unavailable; falling back to safe pre-Present capture. {0}	overlay=覆蓋層#glossary		
 36c69fd0ae	Capture/VideoCaptureService.cs	396	review	-	after ImGui render, before			
 4c0251d0fd	Capture/VideoCaptureService.cs	415	review	-	[Video] Capture {0} Present failed (#{1}): {2}			
 c087e8f687	Capture/VideoCaptureService.cs	438	review	-	[Video] Present: SwapChain->GetDevice failed: 0x{0:X8}			
@@ -264,7 +264,7 @@ a98d0e399f	Capture/VideoCaptureService.cs	738	review	-	[Video] {0}x{1} frame #{2
 fdd33837d7	Capture/VideoCaptureService.cs	804	review	-	[Video] Capture backpressure check failed: {0}			
 3cd27d3c2a	Capture/VideoCaptureService.cs	814	review	-	[Video] Encoder queue backed up; skipped capture readback. backpressureSkips={0}			
 70ab856c13	Capture/VideoCaptureService.cs	841	review	-	[Video] {0} readback not ready; skipped without blocking. skipped={1}			
-0e294cd2fa	Capture/VideoCaptureService.cs	845	review	-	[Video] {0} Map failed: 0x{1:X8}			
+0e294cd2fa	Capture/VideoCaptureService.cs	845	review	-	[Video] {0} Map failed: 0x{1:X8}	Map=地圖#Addon:467:0;Map=伽馬修正#Addon:4039:0;Map=航海圖#Addon:7018:0;Map=打開地圖#Addon:16932:0		
 0dcdfcfac9	Capture/VideoCaptureService.cs	869	review	-	[Video] Pixel diagnostics:			
 811ea04164	Capture/VideoCaptureService.cs	877	preserve	-	 ({0},{1})=[{2},{3},{4},{5}]			
 b581afeae5	Capture/VideoCaptureService.cs	880	review	-	 → rgb={0}/9, rgba={1}/9 non-zero			
@@ -317,7 +317,7 @@ cba1cfa189	ConfigurationMigrator.cs	208	preserve	-	N
 6ec08f371f	Diagnostics/AmdRecordingDiagnosticLog.cs	40	preserve	-	AMD.Record			
 1c06a85405	Diagnostics/AmdRecordingDiagnosticLog.cs	41	review	-	diagnostics enabled, sessionId={0}, fps={1}, bitrate={2}, 			
 05f7fe8bb1	Diagnostics/AmdRecordingDiagnosticLog.cs	42	review	-	codec={0}, preset={1}, hardware={2}, 			
-ef01764f2a	Diagnostics/AmdRecordingDiagnosticLog.cs	43	review	-	audio={0}, overlay={1}, scale={2}, 			
+ef01764f2a	Diagnostics/AmdRecordingDiagnosticLog.cs	43	review	-	audio={0}, overlay={1}, scale={2}, 	overlay=覆蓋層#glossary		
 2493cc7114	Diagnostics/AmdRecordingDiagnosticLog.cs	44	review	-	forceFFmpeg={0}, preferNative={1}			
 c421ce697a	Diagnostics/AmdRecordingDiagnosticLog.cs	51	preserve	-	AMD.Record			
 7a5d919792	Diagnostics/AmdRecordingDiagnosticLog.cs	51	review	-	implicit diagnostics enabled: {0}			
@@ -379,7 +379,7 @@ a24c550417	Diagnostics/RecordingDiagnosticLog.cs	374	log	-	[Diagnostics] Failed 
 aa91a3bd29	Encoding/FFmpegBootstrapper.cs	12	preserve	-	https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip			
 3cd7d970a2	Encoding/FFmpegBootstrapper.cs	13	review	-	FFmpeg			
 811426d154	Encoding/FFmpegBootstrapper.cs	29	review	-	FFmpeg not found			
-fc38e7eddf	Encoding/FFmpegBootstrapper.cs	52	review	-	Tools			
+fc38e7eddf	Encoding/FFmpegBootstrapper.cs	52	review	-	Tools	Tools=其他#Addon:14286:0		
 3e971e27ad	Encoding/FFmpegBootstrapper.cs	52	review	-	bin			
 2656312e94	Encoding/FFmpegBootstrapper.cs	52	preserve	-	ffmpeg.exe			
 51b1a701f0	Encoding/FFmpegBootstrapper.cs	60	review	-	Manual install/update requested			
@@ -389,11 +389,11 @@ b53875eb9a	Encoding/FFmpegBootstrapper.cs	79	parser	-	.exe
 62d07caa9e	Encoding/FFmpegBootstrapper.cs	85	parser	-	ffmpeg			
 9ce0c2204b	Encoding/FFmpegBootstrapper.cs	86	review	-	[FFmpeg] Configured FFmpeg command was not found on PATH: {0}; trying bundled fallback.			
 f28abb7d87	Encoding/FFmpegBootstrapper.cs	93	review	-	PATH			
-173204cfcf	Encoding/FFmpegBootstrapper.cs	119	review	-	Tools			
+173204cfcf	Encoding/FFmpegBootstrapper.cs	119	review	-	Tools	Tools=其他#Addon:14286:0		
 602d7a8fde	Encoding/FFmpegBootstrapper.cs	121	review	-	Downloads			
 afcd26c8d6	Encoding/FFmpegBootstrapper.cs	122	review	-	ffmpeg-{0:N}			
 1b8bb16537	Encoding/FFmpegBootstrapper.cs	123	preserve	-	ffmpeg-latest-win64-gpl.zip			
-91b499d8c5	Encoding/FFmpegBootstrapper.cs	128	review	-	[FFmpeg] {0}. Downloading bundled FFmpeg to plugin config directory: {1}			
+91b499d8c5	Encoding/FFmpegBootstrapper.cs	128	review	-	[FFmpeg] {0}. Downloading bundled FFmpeg to plugin config directory: {1}	plugin=插件#glossary		
 104ba3a918	Encoding/FFmpegBootstrapper.cs	136	preserve	-	ffmpeg.exe			
 bc2c8c0522	Encoding/FFmpegBootstrapper.cs	139	log	-	Downloaded FFmpeg archive did not contain ffmpeg.exe.			
 538323349e	Encoding/FFmpegBootstrapper.cs	149	preserve	-	source.txt			
@@ -674,9 +674,9 @@ e3ac3a40e4	Encoding/FFmpegWriter.cs	781	review	-	missing-or-dropped
 dff093bd4f	Encoding/FFmpegWriter.cs	793	review	-	FFmpeg			
 b8d3e5e42c	Encoding/FFmpegWriter.cs	793	review	-	raw encoder-input diagnostics: {0}			
 7d01de25a8	Encoding/FFmpegWriter.cs	821	review	-	[FFmpeg] Fatal error callback failed: {0}			
-b797efd6f6	Encoding/NativeRecorderDllResolver.cs	25	review	-	plugin interface			
+b797efd6f6	Encoding/NativeRecorderDllResolver.cs	25	review	-	plugin interface	plugin=插件#glossary		
 1b6c182fc9	Encoding/NativeRecorderDllResolver.cs	27	preserve	-	InstalledPlugins			
-13c2c8b370	Encoding/NativeRecorderDllResolver.cs	36	review	-	installed plugin			
+13c2c8b370	Encoding/NativeRecorderDllResolver.cs	36	review	-	installed plugin	plugin=插件#glossary		
 731c174c14	Encoding/NativeRecorderDllResolver.cs	58	parser	-	PocketRecorder			
 8e250453ba	Encoding/NativeRecorderDllResolver.cs	95	log	-	[NativeRecorder] Native search directories from {0}: {1}			
 fb3b236a9e	Encoding/NativeRecorderDllResolver.cs	95	preserve	-	; 			
@@ -698,7 +698,7 @@ a77f9d0b06	Encoding/NativeRecorderRuntime.cs	19	review	-	single ABI13 native DLL
 5184136bed	Encoding/NativeRecorderRuntime.cs	97	review	-	NativeRecorder ABI mismatch: expected {0}, got {1}.			
 e511ca0d30	Encoding/NativeRecorderRuntime.cs	105	review	-	NativeRecorder probe failed: 0x{0:X8}.			
 ba0863a974	Encoding/NativeRecorderRuntime.cs	115	review	-	NativeRecorder probe reported unavailable.			
-37ceef30e4	Encoding/NativeRecorderRuntime.cs	123	review	-	{0} D3D11 texture recorder available.			
+37ceef30e4	Encoding/NativeRecorderRuntime.cs	123	review	-	{0} D3D11 texture recorder available.	texture=貼圖#glossary		
 d53513525b	Encoding/NativeRecorderRuntime.cs	131	review	-	NativeRecorder probe exception: {0}			
 bfeb99993c	Encoding/NativeRecorderRuntime.cs	143	review	-	{0} native DLL was not found.			
 3c32bfbf4f	Encoding/NativeRecorderRuntime.cs	152	review	-	NativeRecorder ABI mismatch: expected {0}, got {1}.			
@@ -720,7 +720,7 @@ c8cd485728	Encoding/NativeRecorderRuntime.cs	245	review	-	NativeRecorder ABI mis
 6c9541c14c	Encoding/NativeRecorderRuntime.cs	270	review	-	api={0}			
 7c092d70a9	Encoding/NativeRecorderRuntime.cs	272	review	-	driverApi={0}			
 5c5b7a7e00	Encoding/NativeRecorderRuntime.cs	274	preserve	-	, 			
-d2e9166fd9	Encoding/NativeRecorderRuntime.cs	288	review	-	NativeRecorder texture submit failed			
+d2e9166fd9	Encoding/NativeRecorderRuntime.cs	288	review	-	NativeRecorder texture submit failed	texture=貼圖#glossary		
 75d4f32203	Encoding/NativeRecorderRuntime.cs	297	review	-	NativeRecorder audio submit failed			
 864aa7f4e9	Encoding/NativeRecorderRuntime.cs	307	review	-	NativeRecorder stop failed			
 37a54032ad	Encoding/NativeRecorderRuntime.cs	337	review	-	{0} [native status reached the {1}-byte managed buffer and may be truncated]			
@@ -805,8 +805,8 @@ de5488f857	Encoding/NativeRecorderWriter.cs	114	review	-	starting native writer,
 4b58c4cfcc	Encoding/NativeRecorderWriter.cs	128	review	-	NativeRecorder create status			
 704e298faa	Encoding/NativeRecorderWriter.cs	134	review	-	NativeRecorder-VideoWriter			
 a1deb1fdea	Encoding/NativeRecorderWriter.cs	144	review	-	NativeRecorder-AudioWriter			
-6d79f6649d	Encoding/NativeRecorderWriter.cs	149	review	-	[NativeRecorder] Started native D3D11 texture writer: {0}@{1}fps, codec={2}, requested={3}, audio={4}, bitrate={5}			
-680262f2bf	Encoding/NativeRecorderWriter.cs	150	review	-	video timing: CFR output clock sampling the current shared texture, frameDurationHns={0}; capture notifications are not queued as historical frames.			
+6d79f6649d	Encoding/NativeRecorderWriter.cs	149	review	-	[NativeRecorder] Started native D3D11 texture writer: {0}@{1}fps, codec={2}, requested={3}, audio={4}, bitrate={5}	texture=貼圖#glossary		
+680262f2bf	Encoding/NativeRecorderWriter.cs	150	review	-	video timing: CFR output clock sampling the current shared texture, frameDurationHns={0}; capture notifications are not queued as historical frames.	texture=貼圖#glossary		
 46e75e8743	Encoding/NativeRecorderWriter.cs	151	review	-	[NativeRecorder] {0}			
 ab36c7f908	Encoding/NativeRecorderWriter.cs	152	preserve	-	NativeRecorder			
 919a38aa4d	Encoding/NativeRecorderWriter.cs	153	preserve	-	NativeRecorder			
@@ -835,21 +835,21 @@ d11028f452	Encoding/NativeRecorderWriter.cs	313	preserve	-	NativeRecorder
 2a18ace20d	Encoding/NativeRecorderWriter.cs	416	review	-	 lastStatus={0}			
 a3cbc40b4a	Encoding/NativeRecorderWriter.cs	417	review	-	duplicate			
 e3d0cb651b	Encoding/NativeRecorderWriter.cs	417	review	-	real			
-3f1f209826	Encoding/NativeRecorderWriter.cs	418	review	-	[NativeRecorder] Native texture was not ready, dropped one {0} output tick. dropped={1}, realTickDrops={2}, duplicateTickDrops={3}.{4}			
+3f1f209826	Encoding/NativeRecorderWriter.cs	418	review	-	[NativeRecorder] Native texture was not ready, dropped one {0} output tick. dropped={1}, realTickDrops={2}, duplicateTickDrops={3}.{4}	texture=貼圖#glossary		
 5349fbd970	Encoding/NativeRecorderWriter.cs	426	log	-	NativeRecorder did not accept the startup texture.			
 3488cb0db0	Encoding/NativeRecorderWriter.cs	427	log	-	NativeRecorder did not accept the startup texture. {0}			
 1e6fae4dc1	Encoding/NativeRecorderWriter.cs	446	review	-	, nativeStatus=[{0}]			
-367d46f13b	Encoding/NativeRecorderWriter.cs	447	review	-	Submitted {0} texture frames (input={1}, duplicates={2}, {3}), audioPackets={4}, audioInput={5}, audioQueueDrops={6}{7}			
+367d46f13b	Encoding/NativeRecorderWriter.cs	447	review	-	Submitted {0} texture frames (input={1}, duplicates={2}, {3}), audioPackets={4}, audioInput={5}, audioQueueDrops={6}{7}	texture=貼圖#glossary		
 207e6b3909	Encoding/NativeRecorderWriter.cs	448	review	-	[NativeRecorder] {0}			
 f41e0ab585	Encoding/NativeRecorderWriter.cs	449	preserve	-	NativeRecorder			
 41ff20ba91	Encoding/NativeRecorderWriter.cs	478	review	-	[NativeRecorder] Source frame id regressed. outputTimestampHns={0}, sourceFrameId={1}, previousSourceFrameId={2}, maxSourceFrameId={3}, regressionDistance={4}, distanceFromMax={5}, duplicate={6}, regressions={7}			
 e557e60f08	Encoding/NativeRecorderWriter.cs	511	review	-	Native backend status			
-5906a05c94	Encoding/NativeRecorderWriter.cs	512	review	-	First texture submit status			
-f462f723ec	Encoding/NativeRecorderWriter.cs	532	review	-	[NativeRecorder] First texture accepted after retry. attempts={0}, retryMs={1}			
+5906a05c94	Encoding/NativeRecorderWriter.cs	512	review	-	First texture submit status	texture=貼圖#glossary		
+f462f723ec	Encoding/NativeRecorderWriter.cs	532	review	-	[NativeRecorder] First texture accepted after retry. attempts={0}, retryMs={1}	texture=貼圖#glossary		
 87af275433	Encoding/NativeRecorderWriter.cs	539	review	-	 lastStatus={0}			
-30497b64ff	Encoding/NativeRecorderWriter.cs	540	review	-	[NativeRecorder] First texture was not ready after retry. attempts={0}, retryMs={1}.{2}			
+30497b64ff	Encoding/NativeRecorderWriter.cs	540	review	-	[NativeRecorder] First texture was not ready after retry. attempts={0}, retryMs={1}.{2}	texture=貼圖#glossary		
 96f98be029	Encoding/NativeRecorderWriter.cs	542	preserve	-	NativeRecorder			
-3c560f4c97	Encoding/NativeRecorderWriter.cs	543	review	-	first texture was not ready after retry, attempts={0}, retryMs={1}, lastStatus={2}			
+3c560f4c97	Encoding/NativeRecorderWriter.cs	543	review	-	first texture was not ready after retry, attempts={0}, retryMs={1}, lastStatus={2}	texture=貼圖#glossary		
 a4d690ee7e	Encoding/NativeRecorderWriter.cs	555	review	-	[NativeRecorder] Audio writer thread started.			
 d2457a46c9	Encoding/NativeRecorderWriter.cs	567	review	-	[NativeRecorder] Audio writer stopped while submitting: {0}			
 af5b53443c	Encoding/NativeRecorderWriter.cs	570	review	-	[NativeRecorder] Audio submit failed: {0}			
@@ -956,149 +956,150 @@ e20d1c41d0	Encoding/RawVideoContentDiagnostics.cs	93	preserve	-	X16
 0f916e6880	Encoding/RawVideoContentDiagnostics.cs	213	review	-	Y(avg/min/max)={0}/{1}/{2},U={3}/{4}/{5},V={6}/{7}/{8}			
 6227f78218	Plugin.cs	18	preserve	-	/pocketrecorder			
 9ee5f3eccd	Plugin.cs	19	preserve	-	/pktr			
-fba56f10b0	Plugin.cs	65	preserve	-	Pocket Recorder			
-d0a95b0c38	Plugin.cs	78	review	-	startup			
-29d6150812	Plugin.cs	94	translate	P1	Warmup.CheckingFFmpeg			
-4b7ececbff	Plugin.cs	103	translate	P1	Warmup.DownloadingComponents			
-fb01278698	Plugin.cs	111	translate	P1	Warmup.Failed			
-d4cb9bd0e4	Plugin.cs	116	translate	P1	Warmup.Ready			
-0e0f264d2d	Plugin.cs	118	log	-	[FFmpeg] Background warmup finished: {0}			
-1390b655b6	Plugin.cs	122	translate	P1	Warmup.Failed			
-023ab0f746	Plugin.cs	123	log	-	[FFmpeg] Background warmup failed: {0}			
-6c72298904	Plugin.cs	132	review	-	Recorder-FFmpegWarmup			
-60148beb28	Plugin.cs	142	translate	P0	Pocket Recorder: start, end, toggle, status, list, autorecord on/off/toggle, floating on/off/toggle, fps, bitrate, audio, mic, overlay, output, config, help。			
-a52893d03c	Plugin.cs	160	preserve	-	start			
-0f4e3da199	Plugin.cs	161	preserve	-	begin			
-95def1171d	Plugin.cs	165	preserve	-	end			
-3400c213e5	Plugin.cs	166	preserve	-	stop			
-ea3b28d4ef	Plugin.cs	170	preserve	-	toggle			
-3aeae830b1	Plugin.cs	172	translate	P1	Cmd.ToggleStatus			
-6fa60a53b0	Plugin.cs	175	preserve	-	status			
-9188599451	Plugin.cs	176	preserve	-	state			
-a3bf5bff3a	Plugin.cs	180	preserve	-	autorecord			
-e22df8bc52	Plugin.cs	181	preserve	-	auto			
-a6dba4ee2a	Plugin.cs	185	preserve	-	floating			
-9e6fa9d42f	Plugin.cs	186	preserve	-	float			
-51d034f165	Plugin.cs	187	preserve	-	icon			
-3db92da7a9	Plugin.cs	191	preserve	-	fps			
-5508bc6a50	Plugin.cs	195	preserve	-	bitrate			
-1d72229570	Plugin.cs	196	preserve	-	br			
-47f2c7e048	Plugin.cs	200	preserve	-	audio			
-8643325750	Plugin.cs	204	preserve	-	mic			
-f3bb220ed8	Plugin.cs	205	preserve	-	microphone			
-fb8ebde01a	Plugin.cs	209	preserve	-	overlay			
-b8a6b11df4	Plugin.cs	210	preserve	-	ui			
-fa4651ff92	Plugin.cs	211	preserve	-	imgui			
-b8d54fe917	Plugin.cs	215	preserve	-	output			
-885c4b8f6f	Plugin.cs	216	preserve	-	folder			
-2e1268284b	Plugin.cs	217	preserve	-	dir			
-c74c272bf9	Plugin.cs	221	preserve	-	list			
-de7a3069e5	Plugin.cs	222	preserve	-	recordings			
-a3f01f89bd	Plugin.cs	223	preserve	-	videos			
-6e5281055e	Plugin.cs	225	translate	P1	Cmd.OpenedList			
-19f0f722b7	Plugin.cs	228	preserve	-	config			
-80e8b0c210	Plugin.cs	229	preserve	-	settings			
-dd27c43148	Plugin.cs	230	preserve	-	open			
-b5aa64e922	Plugin.cs	232	translate	P1	Cmd.OpenedConfig			
-d1c303ce3e	Plugin.cs	235	preserve	-	help			
-5298302cff	Plugin.cs	236	preserve	-	?			
-db32d04985	Plugin.cs	241	translate	P1	Cmd.UnknownCommand			
-c6385c1a84	Plugin.cs	252	translate	P1	Cmd.CannotStartStatus			
-e18ea3d274	Plugin.cs	257	translate	P1	Cmd.Started			
-7774a7352e	Plugin.cs	258	translate	P1	Cmd.StartFailed			
-0190e03fe9	Plugin.cs	266	translate	P1	Cmd.NoRecording			
-194cf42062	Plugin.cs	272	translate	P1	Cmd.SavingRecording			
-a8d3326116	Plugin.cs	277	translate	P1	Cmd.StoppedSaving			
-4147886c20	Plugin.cs	285	translate	P1	Cmd.AutoRecordStatus			
-7aa143cba1	Plugin.cs	286	translate	P1	Cmd.AutoRecordUsage			
-5c6a70d70c	Plugin.cs	288	translate	P1	Cmd.AutoRecordOn			
-e7a08b1e15	Plugin.cs	288	translate	P1	Cmd.AutoRecordOff			
-961898d850	Plugin.cs	296	translate	P1	Cmd.FloatingStatus			
-4128ec1821	Plugin.cs	297	translate	P1	Cmd.FloatingUsage			
-30334645f3	Plugin.cs	303	translate	P1	Cmd.FloatingShown			
-253a1f095f	Plugin.cs	303	translate	P1	Cmd.FloatingHidden			
-99bbacbe2c	Plugin.cs	308	preserve	-	status			
-dcc049fa81	Plugin.cs	310	translate	P1	Cmd.FpsStatus			
-cdb1a16299	Plugin.cs	316	translate	P1	Cmd.FpsUsage			
-7667af6aad	Plugin.cs	322	translate	P1	Cmd.FpsSet			
-fed5c9d36c	Plugin.cs	327	preserve	-	status			
-1eb3922930	Plugin.cs	329	translate	P1	Cmd.BitrateStatus			
-11ac3303b7	Plugin.cs	335	translate	P1	Cmd.BitrateUsage			
-09a347eb8b	Plugin.cs	341	translate	P1	Cmd.BitrateSet			
-2d9f5c7fa1	Plugin.cs	346	preserve	-	status			
-ea9ef09970	Plugin.cs	348	translate	P1	Cmd.AudioStatus			
-b7596c19e5	Plugin.cs	355	translate	P1	Cmd.AudioUsage			
-5d16018e5f	Plugin.cs	362	translate	P1	Cmd.AudioSet			
-9598a6838a	Plugin.cs	367	preserve	-	status			
-fd379aa32e	Plugin.cs	369	translate	P1	Cmd.MicrophoneStatus			
-1cf8a147d4	Plugin.cs	376	translate	P1	Cmd.MicrophoneUsage			
-6db0e44266	Plugin.cs	383	translate	P1	Cmd.MicrophoneOn			
-137839d689	Plugin.cs	383	translate	P1	Cmd.MicrophoneOff			
-3a634290ae	Plugin.cs	392	translate	P1	Cmd.OutputOpened			
-c317807a3f	Plugin.cs	396	log	-	Failed to open output directory: {0}			
-d80c600b38	Plugin.cs	397	translate	P1	Cmd.OutputFailed			
-6e6b2cb99d	Plugin.cs	404	translate	P1	Cmd.StatusElapsed			
-c7069ec9d7	Plugin.cs	404	review	-	hh\\:mm\\:ss			
-cfa9de1dc6	Plugin.cs	407	translate	P1	Cmd.StatusLine			
-fe7c21bacc	Plugin.cs	408	translate	P1	Cmd.AutoRecordLine			
-114db13670	Plugin.cs	409	translate	P1	Cmd.ParamsLine			
-0fba2cacc6	Plugin.cs	417	translate	P1	Cmd.OverlayStatus			
-48e68779fc	Plugin.cs	418	translate	P1	Cmd.OverlayUsage			
-a893218fb9	Plugin.cs	420	translate	P1	Cmd.OverlayOn			
-e0e3ca7032	Plugin.cs	420	translate	P1	Cmd.OverlayOff			
-a33db1d2d3	Plugin.cs	431	preserve	-	status			
-336a078b3a	Plugin.cs	453	parser	-	on			
-fad083b0a9	Plugin.cs	453	parser	-	enable			
-3f470d0097	Plugin.cs	453	parser	-	enabled			
-2d626e4608	Plugin.cs	453	parser	-	1			
-19139ee87b	Plugin.cs	453	parser	-	true			
-290f1fbc57	Plugin.cs	453	parser	-	yes			
-74ca6514ef	Plugin.cs	454	parser	-	off			
-b20ccce17f	Plugin.cs	454	parser	-	disable			
-3c90bad756	Plugin.cs	454	parser	-	disabled			
-173b6abc39	Plugin.cs	454	parser	-	0			
-7eb3fcdfee	Plugin.cs	454	parser	-	false			
-a702bc12f8	Plugin.cs	454	parser	-	no			
-e89fdd60bd	Plugin.cs	455	parser	-	toggle			
-cdb780b6bf	Plugin.cs	466	parser	-	game			
-64d57a35e4	Plugin.cs	466	parser	-	ffxiv			
-d312d132c1	Plugin.cs	466	parser	-	process			
-bf13c63988	Plugin.cs	466	parser	-	on			
-7872f23c16	Plugin.cs	466	parser	-	enable			
-8c9d673981	Plugin.cs	466	parser	-	enabled			
-10ab5f8e54	Plugin.cs	466	parser	-	1			
-3391ad3c4e	Plugin.cs	466	parser	-	true			
-111f06fbf9	Plugin.cs	466	parser	-	yes			
-962797fa2b	Plugin.cs	467	parser	-	system			
-f29a32dc44	Plugin.cs	467	parser	-	all			
-f7aa98c2a0	Plugin.cs	467	parser	-	desktop			
-20a20c5fcc	Plugin.cs	467	parser	-	loopback			
-e540429964	Plugin.cs	468	parser	-	off			
-2481b39e02	Plugin.cs	468	parser	-	none			
-06add8602a	Plugin.cs	468	parser	-	mute			
-636952d3d9	Plugin.cs	468	parser	-	disable			
-8d9cdb55bd	Plugin.cs	468	parser	-	disabled			
-7affa89395	Plugin.cs	468	parser	-	0			
-6d30b3f131	Plugin.cs	468	parser	-	false			
-f0de414f65	Plugin.cs	468	parser	-	no			
-c1cc1bdc73	Plugin.cs	469	parser	-	toggle			
-e621706ec0	Plugin.cs	478	translate	P1	Config.AudioGame			
-76f9a1c891	Plugin.cs	479	translate	P1	Config.AudioSystem			
-7e4356a854	Plugin.cs	480	translate	P1	Config.AudioOff			
-2fe67e4ee2	Plugin.cs	487	translate	P1	Config.AudioMicrophone			
-6e007e6847	Plugin.cs	488	translate	P1	Config.AudioWithMicrophone			
-b74c302c96	Plugin.cs	493	translate	P0	[Pocket Recorder] {0}			
-6b4f0f6433	Plugin.cs	498	translate	P1	Cmd.HelpLine1			
-37ab3de686	Plugin.cs	499	translate	P1	Cmd.HelpLine2			
-433cd30bcc	Plugin.cs	500	translate	P1	Cmd.HelpLine3			
-48a983856b	Plugin.cs	501	translate	P1	Cmd.HelpLine4			
-e5b6bfd71e	Plugin.cs	502	translate	P1	Cmd.HelpLine5			
-59939074c7	Plugin.cs	503	translate	P1	Cmd.HelpLine6			
-125a8831db	PocketRecorder.json	4	preserve	-	一键录制 FFXIV 音画，支持倒计时自动开录。			upstream wrote the manifest in Simplified Chinese only; a7a3126 rewrote it in Taiwan Traditional Chinese in place
-1b52cd5377	PocketRecorder.json	5	preserve	-	通过 D3D11 捕获游戏画面，可选择显卡原生录制或 FFmpeg 录制。支持悬浮录制按钮、命令控制、可调 FPS/码率。支持倒计时自动录制，灭团、切换区域或登出会自动停录并保存。			upstream wrote the manifest in Simplified Chinese only; a7a3126 rewrote it in Taiwan Traditional Chinese in place
+fba56f10b0	Plugin.cs	67	preserve	-	Pocket Recorder			
+9dff545436	Plugin.cs	75	internal-id	-	Cmd.CommandHelp			Native locale key, rendered through Localization/locales/zh-TW.json.
+d0a95b0c38	Plugin.cs	82	review	-	startup			
+29d6150812	Plugin.cs	98	internal-id	-	Warmup.CheckingFFmpeg			Native locale key, rendered through Localization/locales/zh-TW.json.
+4b7ececbff	Plugin.cs	107	internal-id	-	Warmup.DownloadingComponents			Native locale key, rendered through Localization/locales/zh-TW.json.
+fb01278698	Plugin.cs	115	internal-id	-	Warmup.Failed			Native locale key, rendered through Localization/locales/zh-TW.json.
+d4cb9bd0e4	Plugin.cs	120	internal-id	-	Warmup.Ready			Native locale key, rendered through Localization/locales/zh-TW.json.
+0e0f264d2d	Plugin.cs	122	log	-	[FFmpeg] Background warmup finished: {0}			
+1390b655b6	Plugin.cs	126	internal-id	-	Warmup.Failed			Native locale key, rendered through Localization/locales/zh-TW.json.
+023ab0f746	Plugin.cs	127	log	-	[FFmpeg] Background warmup failed: {0}			
+6c72298904	Plugin.cs	136	review	-	Recorder-FFmpegWarmup			
+3b19b0df4a	Plugin.cs	145	internal-id	-	Cmd.CommandHelp			Native locale key, rendered through Localization/locales/zh-TW.json.
+a52893d03c	Plugin.cs	168	preserve	-	start			
+0f4e3da199	Plugin.cs	169	preserve	-	begin			
+95def1171d	Plugin.cs	173	preserve	-	end			
+3400c213e5	Plugin.cs	174	preserve	-	stop			
+ea3b28d4ef	Plugin.cs	178	preserve	-	toggle			
+3aeae830b1	Plugin.cs	180	internal-id	-	Cmd.ToggleStatus			Native locale key, rendered through Localization/locales/zh-TW.json.
+6fa60a53b0	Plugin.cs	183	preserve	-	status			
+9188599451	Plugin.cs	184	preserve	-	state			
+a3bf5bff3a	Plugin.cs	188	preserve	-	autorecord			
+e22df8bc52	Plugin.cs	189	preserve	-	auto			
+a6dba4ee2a	Plugin.cs	193	preserve	-	floating			
+9e6fa9d42f	Plugin.cs	194	preserve	-	float			
+51d034f165	Plugin.cs	195	preserve	-	icon			
+3db92da7a9	Plugin.cs	199	preserve	-	fps			
+5508bc6a50	Plugin.cs	203	preserve	-	bitrate			
+1d72229570	Plugin.cs	204	preserve	-	br			
+47f2c7e048	Plugin.cs	208	preserve	-	audio			
+8643325750	Plugin.cs	212	preserve	-	mic			
+f3bb220ed8	Plugin.cs	213	preserve	-	microphone			
+fb8ebde01a	Plugin.cs	217	preserve	-	overlay			
+b8a6b11df4	Plugin.cs	218	preserve	-	ui			
+fa4651ff92	Plugin.cs	219	preserve	-	imgui			
+b8d54fe917	Plugin.cs	223	preserve	-	output			
+885c4b8f6f	Plugin.cs	224	preserve	-	folder			
+2e1268284b	Plugin.cs	225	preserve	-	dir			
+c74c272bf9	Plugin.cs	229	preserve	-	list			
+de7a3069e5	Plugin.cs	230	preserve	-	recordings			
+a3f01f89bd	Plugin.cs	231	preserve	-	videos			
+6e5281055e	Plugin.cs	233	internal-id	-	Cmd.OpenedList			Native locale key, rendered through Localization/locales/zh-TW.json.
+19f0f722b7	Plugin.cs	236	preserve	-	config			
+80e8b0c210	Plugin.cs	237	preserve	-	settings			
+dd27c43148	Plugin.cs	238	preserve	-	open			
+b5aa64e922	Plugin.cs	240	internal-id	-	Cmd.OpenedConfig			Native locale key, rendered through Localization/locales/zh-TW.json.
+d1c303ce3e	Plugin.cs	243	preserve	-	help			
+5298302cff	Plugin.cs	244	preserve	-	?			
+db32d04985	Plugin.cs	249	internal-id	-	Cmd.UnknownCommand			Native locale key, rendered through Localization/locales/zh-TW.json.
+c6385c1a84	Plugin.cs	260	internal-id	-	Cmd.CannotStartStatus			Native locale key, rendered through Localization/locales/zh-TW.json.
+e18ea3d274	Plugin.cs	265	internal-id	-	Cmd.Started			Native locale key, rendered through Localization/locales/zh-TW.json.
+7774a7352e	Plugin.cs	266	internal-id	-	Cmd.StartFailed			Native locale key, rendered through Localization/locales/zh-TW.json.
+0190e03fe9	Plugin.cs	274	internal-id	-	Cmd.NoRecording			Native locale key, rendered through Localization/locales/zh-TW.json.
+194cf42062	Plugin.cs	280	internal-id	-	Cmd.SavingRecording			Native locale key, rendered through Localization/locales/zh-TW.json.
+a8d3326116	Plugin.cs	285	internal-id	-	Cmd.StoppedSaving			Native locale key, rendered through Localization/locales/zh-TW.json.
+4147886c20	Plugin.cs	293	internal-id	-	Cmd.AutoRecordStatus			Native locale key, rendered through Localization/locales/zh-TW.json.
+7aa143cba1	Plugin.cs	294	internal-id	-	Cmd.AutoRecordUsage			Native locale key, rendered through Localization/locales/zh-TW.json.
+5c6a70d70c	Plugin.cs	296	internal-id	-	Cmd.AutoRecordOn			Native locale key, rendered through Localization/locales/zh-TW.json.
+e7a08b1e15	Plugin.cs	296	internal-id	-	Cmd.AutoRecordOff			Native locale key, rendered through Localization/locales/zh-TW.json.
+961898d850	Plugin.cs	304	internal-id	-	Cmd.FloatingStatus			Native locale key, rendered through Localization/locales/zh-TW.json.
+4128ec1821	Plugin.cs	305	internal-id	-	Cmd.FloatingUsage			Native locale key, rendered through Localization/locales/zh-TW.json.
+30334645f3	Plugin.cs	311	internal-id	-	Cmd.FloatingShown			Native locale key, rendered through Localization/locales/zh-TW.json.
+253a1f095f	Plugin.cs	311	internal-id	-	Cmd.FloatingHidden			Native locale key, rendered through Localization/locales/zh-TW.json.
+99bbacbe2c	Plugin.cs	316	preserve	-	status			
+dcc049fa81	Plugin.cs	318	internal-id	-	Cmd.FpsStatus			Native locale key, rendered through Localization/locales/zh-TW.json.
+cdb1a16299	Plugin.cs	324	internal-id	-	Cmd.FpsUsage			Native locale key, rendered through Localization/locales/zh-TW.json.
+7667af6aad	Plugin.cs	330	internal-id	-	Cmd.FpsSet			Native locale key, rendered through Localization/locales/zh-TW.json.
+fed5c9d36c	Plugin.cs	335	preserve	-	status			
+1eb3922930	Plugin.cs	337	internal-id	-	Cmd.BitrateStatus			Native locale key, rendered through Localization/locales/zh-TW.json.
+11ac3303b7	Plugin.cs	343	internal-id	-	Cmd.BitrateUsage			Native locale key, rendered through Localization/locales/zh-TW.json.
+09a347eb8b	Plugin.cs	349	internal-id	-	Cmd.BitrateSet			Native locale key, rendered through Localization/locales/zh-TW.json.
+2d9f5c7fa1	Plugin.cs	354	preserve	-	status			
+ea9ef09970	Plugin.cs	356	internal-id	-	Cmd.AudioStatus			Native locale key, rendered through Localization/locales/zh-TW.json.
+b7596c19e5	Plugin.cs	363	internal-id	-	Cmd.AudioUsage			Native locale key, rendered through Localization/locales/zh-TW.json.
+5d16018e5f	Plugin.cs	370	internal-id	-	Cmd.AudioSet			Native locale key, rendered through Localization/locales/zh-TW.json.
+9598a6838a	Plugin.cs	375	preserve	-	status			
+fd379aa32e	Plugin.cs	377	internal-id	-	Cmd.MicrophoneStatus			Native locale key, rendered through Localization/locales/zh-TW.json.
+1cf8a147d4	Plugin.cs	384	internal-id	-	Cmd.MicrophoneUsage			Native locale key, rendered through Localization/locales/zh-TW.json.
+6db0e44266	Plugin.cs	391	internal-id	-	Cmd.MicrophoneOn			Native locale key, rendered through Localization/locales/zh-TW.json.
+137839d689	Plugin.cs	391	internal-id	-	Cmd.MicrophoneOff			Native locale key, rendered through Localization/locales/zh-TW.json.
+3a634290ae	Plugin.cs	400	internal-id	-	Cmd.OutputOpened			Native locale key, rendered through Localization/locales/zh-TW.json.
+c317807a3f	Plugin.cs	404	log	-	Failed to open output directory: {0}			
+d80c600b38	Plugin.cs	405	internal-id	-	Cmd.OutputFailed			Native locale key, rendered through Localization/locales/zh-TW.json.
+6e6b2cb99d	Plugin.cs	412	internal-id	-	Cmd.StatusElapsed			Native locale key, rendered through Localization/locales/zh-TW.json.
+c7069ec9d7	Plugin.cs	412	review	-	hh\\:mm\\:ss			
+cfa9de1dc6	Plugin.cs	415	internal-id	-	Cmd.StatusLine			Native locale key, rendered through Localization/locales/zh-TW.json.
+fe7c21bacc	Plugin.cs	416	internal-id	-	Cmd.AutoRecordLine			Native locale key, rendered through Localization/locales/zh-TW.json.
+114db13670	Plugin.cs	417	internal-id	-	Cmd.ParamsLine			Native locale key, rendered through Localization/locales/zh-TW.json.
+0fba2cacc6	Plugin.cs	425	internal-id	-	Cmd.OverlayStatus			Native locale key, rendered through Localization/locales/zh-TW.json.
+48e68779fc	Plugin.cs	426	internal-id	-	Cmd.OverlayUsage			Native locale key, rendered through Localization/locales/zh-TW.json.
+a893218fb9	Plugin.cs	428	internal-id	-	Cmd.OverlayOn			Native locale key, rendered through Localization/locales/zh-TW.json.
+e0e3ca7032	Plugin.cs	428	internal-id	-	Cmd.OverlayOff			Native locale key, rendered through Localization/locales/zh-TW.json.
+a33db1d2d3	Plugin.cs	439	preserve	-	status			
+336a078b3a	Plugin.cs	461	parser	-	on			
+fad083b0a9	Plugin.cs	461	parser	-	enable			
+3f470d0097	Plugin.cs	461	parser	-	enabled			
+2d626e4608	Plugin.cs	461	parser	-	1			
+19139ee87b	Plugin.cs	461	parser	-	true			
+290f1fbc57	Plugin.cs	461	parser	-	yes			
+74ca6514ef	Plugin.cs	462	parser	-	off			
+b20ccce17f	Plugin.cs	462	parser	-	disable			
+3c90bad756	Plugin.cs	462	parser	-	disabled			
+173b6abc39	Plugin.cs	462	parser	-	0			
+7eb3fcdfee	Plugin.cs	462	parser	-	false			
+a702bc12f8	Plugin.cs	462	parser	-	no			
+e89fdd60bd	Plugin.cs	463	parser	-	toggle			
+cdb780b6bf	Plugin.cs	474	parser	-	game			
+64d57a35e4	Plugin.cs	474	parser	-	ffxiv			
+d312d132c1	Plugin.cs	474	parser	-	process			
+bf13c63988	Plugin.cs	474	parser	-	on			
+7872f23c16	Plugin.cs	474	parser	-	enable			
+8c9d673981	Plugin.cs	474	parser	-	enabled			
+10ab5f8e54	Plugin.cs	474	parser	-	1			
+3391ad3c4e	Plugin.cs	474	parser	-	true			
+111f06fbf9	Plugin.cs	474	parser	-	yes			
+962797fa2b	Plugin.cs	475	parser	-	system			
+f29a32dc44	Plugin.cs	475	parser	-	all			
+f7aa98c2a0	Plugin.cs	475	parser	-	desktop			
+20a20c5fcc	Plugin.cs	475	parser	-	loopback			
+e540429964	Plugin.cs	476	parser	-	off			
+2481b39e02	Plugin.cs	476	parser	-	none			
+06add8602a	Plugin.cs	476	parser	-	mute			
+636952d3d9	Plugin.cs	476	parser	-	disable			
+8d9cdb55bd	Plugin.cs	476	parser	-	disabled			
+7affa89395	Plugin.cs	476	parser	-	0			
+6d30b3f131	Plugin.cs	476	parser	-	false			
+f0de414f65	Plugin.cs	476	parser	-	no			
+c1cc1bdc73	Plugin.cs	477	parser	-	toggle			
+e621706ec0	Plugin.cs	486	internal-id	-	Config.AudioGame			Native locale key, rendered through Localization/locales/zh-TW.json.
+76f9a1c891	Plugin.cs	487	internal-id	-	Config.AudioSystem			Native locale key, rendered through Localization/locales/zh-TW.json.
+7e4356a854	Plugin.cs	488	internal-id	-	Config.AudioOff			Native locale key, rendered through Localization/locales/zh-TW.json.
+2fe67e4ee2	Plugin.cs	495	internal-id	-	Config.AudioMicrophone			Native locale key, rendered through Localization/locales/zh-TW.json.
+6e007e6847	Plugin.cs	496	internal-id	-	Config.AudioWithMicrophone			Native locale key, rendered through Localization/locales/zh-TW.json.
+b74c302c96	Plugin.cs	501	preserve	-	[Pocket Recorder] {0}			Plugin name and message wrapper.
+6b4f0f6433	Plugin.cs	506	internal-id	-	Cmd.HelpLine1			Native locale key, rendered through Localization/locales/zh-TW.json.
+37ab3de686	Plugin.cs	507	internal-id	-	Cmd.HelpLine2			Native locale key, rendered through Localization/locales/zh-TW.json.
+433cd30bcc	Plugin.cs	508	internal-id	-	Cmd.HelpLine3			Native locale key, rendered through Localization/locales/zh-TW.json.
+48a983856b	Plugin.cs	509	internal-id	-	Cmd.HelpLine4			Native locale key, rendered through Localization/locales/zh-TW.json.
+e5b6bfd71e	Plugin.cs	510	internal-id	-	Cmd.HelpLine5			Native locale key, rendered through Localization/locales/zh-TW.json.
+59939074c7	Plugin.cs	511	internal-id	-	Cmd.HelpLine6			Native locale key, rendered through Localization/locales/zh-TW.json.
+dcd81ce062	PocketRecorder.json	4	preserve	-	一鍵錄製 FFXIV 影音，支援倒數計時自動開始錄製。			Manifest text is already in Taiwan Traditional Chinese.
+0cd5bccee6	PocketRecorder.json	5	preserve	-	透過 D3D11 擷取遊戲畫面，可選擇顯示卡原生錄製或 FFmpeg 錄製。支援懸浮錄製按鈕、指令控制、可調整 FPS／位元率。支援倒數計時自動錄製，團滅、切換區域或登出時會自動停止錄製並儲存。			Manifest text is already in Taiwan Traditional Chinese.
 4e1e1aae74	Recording/AutoDutyRecordingService.cs	16	parser	-	[{0}]+			
-ba799c5911	Recording/AutoDutyRecordingService.cs	53	translate	P1	AutoDuty.Recording			
-aba36e4352	Recording/AutoDutyRecordingService.cs	55	translate	P1	AutoDuty.Waiting			
+ba799c5911	Recording/AutoDutyRecordingService.cs	53	internal-id	-	AutoDuty.Recording			Native locale key, rendered through Localization/locales/zh-TW.json.
+aba36e4352	Recording/AutoDutyRecordingService.cs	55	internal-id	-	AutoDuty.Waiting			Native locale key, rendered through Localization/locales/zh-TW.json.
 83d622ba23	Recording/AutoDutyRecordingService.cs	103	log	-	[AutoDuty] Started from countdown agent: duty={0}, remaining={1:0.0}s, path={2}			
 4dba5822b4	Recording/AutoDutyRecordingService.cs	110	log	-	[AutoDuty] Duty wipe detected.			
 f44c6cc985	Recording/AutoDutyRecordingService.cs	111	review	-	wipe			
@@ -1108,14 +1109,14 @@ b7c261c51f	Recording/AutoDutyRecordingService.cs	133	log	-	[AutoDuty] Stopping: 
 84a07eef2a	Recording/AutoDutyRecordingService.cs	161	log	-	[AutoDuty] Recording did not produce a file: {0}			
 c49fa60df3	Recording/AutoDutyRecordingService.cs	176	log	-	[AutoDuty] Saved: {0}			
 24bc123c59	Recording/AutoDutyRecordingService.cs	180	log	-	[AutoDuty] Rename failed: {0}			
-622b72d29c	Recording/AutoDutyRecordingService.cs	229	review	-	Duty			
+622b72d29c	Recording/AutoDutyRecordingService.cs	229	review	-	Duty	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1		
 17ebbf591c	Recording/AutoDutyRecordingService.cs	238	review	-	{0}-{1:yyyyMMdd-HHmmss}-recording.mp4			
 d7be8cba1a	Recording/AutoDutyRecordingService.cs	246	review	-	{0}{1}-{2:yyyyMMdd}-{3:HHmmss}-{4:HHmmss}.mp4			
 6761f70c98	Recording/AutoDutyRecordingService.cs	252	parser	-	_			
-42bd696a56	Recording/AutoDutyRecordingService.cs	253	review	-	Duty			
+42bd696a56	Recording/AutoDutyRecordingService.cs	253	review	-	Duty	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1		
 b6a86ba329	Recording/FFmpegRecordingBackend.cs	18	review	-	ffmpeg			
 67866795eb	Recording/FFmpegRecordingBackend.cs	19	review	-	FFmpeg			
-0ae1899ff5	Recording/FFmpegRecordingBackend.cs	20	translate	P1	Backend.FFmpegPreparing			
+0ae1899ff5	Recording/FFmpegRecordingBackend.cs	20	internal-id	-	Backend.FFmpegPreparing			Native locale key, rendered through Localization/locales/zh-TW.json.
 ac1fbb56c5	Recording/FFmpegRecordingBackend.cs	30	review	-	FFmpeg fallback available			
 6962b522a2	Recording/FFmpegRecordingBackend.cs	61	review	-	FFmpeg			
 c27cb6468a	Recording/FFmpegRecordingBackend.cs	62	review	-	selected encoder codec={0}, preset={1}, isHardware={2}, reason={3}, diagnostics={4}, ffmpegPath={5}, firstFrame={6}			
@@ -1167,7 +1168,7 @@ cdf9f76571	Recording/NativeRecorderRecordingBackend.cs	99	review	-	probe unavail
 5d7f4e2d25	Recording/NativeRecorderRecordingBackend.cs	169	review	-	native path failed before start, exception={0}, lastStatus={1}			
 dbe5a0bf51	Recording/NativeRecorderRecordingBackend.cs	172	review	-	native path failed before start, lastStatus={0}			
 13dc9929e0	Recording/NativeRecorderRecordingBackend.cs	193	review	-	{0} runtime is missing.			
-9075d72ff2	Recording/NativeRecorderRecordingBackend.cs	198	review	-	{0} D3D11 texture recorder available.			
+9075d72ff2	Recording/NativeRecorderRecordingBackend.cs	198	review	-	{0} D3D11 texture recorder available.	texture=貼圖#glossary		
 c66b5bf331	Recording/NativeRecorderRecordingBackend.cs	207	review	-	first frame D3D11 device pointer is null			
 f751dcbe19	Recording/NativeRecorderRecordingBackend.cs	223	parser	-	auto			
 0784f11ac5	Recording/NativeRecorderRecordingBackend.cs	224	parser	-	hevc_nvenc			
@@ -1255,34 +1256,34 @@ c676063ccc	Recording/RecordingFinalizer.cs	111	review	-	output validation: {0}
 d9ec15bdb5	Recording/RecordingFinalizer.cs	113	review	-	output validation failed: {0}			
 d2bdf6058f	Recording/RecordingFinalizer.cs	114	review	-	Record			
 6bdf367b85	Recording/RecordingFinalizer.cs	114	review	-	layered quality diagnostics: {0}			
-75d8442285	Recording/RecordingFinalizer.cs	124	review	-	[Record] Star rename failed: {0}			
+75d8442285	Recording/RecordingFinalizer.cs	124	review	-	[Record] Star rename failed: {0}	star=星號#glossary		
 6e02560359	Recording/RecordingFinalizer.cs	129	review	-	[Record] Saved: {0}, starred={1}, bytes={2}, finalize={3}ms			
 71a3623607	Recording/RecordingFinalizer.cs	131	review	-	[Record] Output was not validated as saved: {0}, bytes={1}, finalize={2}ms			
 c207098046	Recording/RecordingFinalizer.cs	132	review	-	saved={0}, duration={1}, finalizeMs={2}, writerCreated={3}			
 44ab9a10ae	Recording/RecordingFinalizer.cs	134	review	-	saved={0}, duration={1}, finalizeMs={2}, writerCreated={3}			
 9a3736963e	Recording/RecordingFinalizer.cs	146	review	-	[Record] Finished callback failed: {0}			
 fe3376603f	Recording/RecordingFinalizer.cs	152	review	-	<none>			
-dec170651b	Recording/RecordingPhaseExtensions.cs	11	translate	P1	Phase.Idle			
-dd1b9baddc	Recording/RecordingPhaseExtensions.cs	12	translate	P1	Phase.Preparing			
-ac3bb34b07	Recording/RecordingPhaseExtensions.cs	13	translate	P1	Phase.Recording			
-937a7244c4	Recording/RecordingPhaseExtensions.cs	14	translate	P1	Phase.Finalizing			
+dec170651b	Recording/RecordingPhaseExtensions.cs	11	internal-id	-	Phase.Idle			Native locale key, rendered through Localization/locales/zh-TW.json.
+dd1b9baddc	Recording/RecordingPhaseExtensions.cs	12	internal-id	-	Phase.Preparing			Native locale key, rendered through Localization/locales/zh-TW.json.
+ac3bb34b07	Recording/RecordingPhaseExtensions.cs	13	internal-id	-	Phase.Recording			Native locale key, rendered through Localization/locales/zh-TW.json.
+937a7244c4	Recording/RecordingPhaseExtensions.cs	14	internal-id	-	Phase.Finalizing			Native locale key, rendered through Localization/locales/zh-TW.json.
 41c4e87d8b	Recording/RecordingRetentionCleanupService.cs	15	preserve	-	{0}?			
 493d5a0dd3	Recording/RecordingRetentionCleanupService.cs	17	parser	-	^{0}FFXIV_\\d{{8}}_\\d{{6}}(?:-\\d+)?\\.mp4$			
 4da9857c42	Recording/RecordingRetentionCleanupService.cs	21	parser	-	^{0}.+-\\d{{8}}-\\d{{6}}-\\d{{6}}(?:-\\d+)?\\.mp4$			
 df32cc96ec	Recording/RecordingRetentionCleanupService.cs	25	parser	-	^{0}.+-\\d{{8}}-\\d{{6}}-recording(?:-\\d+)?\\.mp4$			
 268699d0e1	Recording/RecordingRetentionCleanupService.cs	42	review	-	scheduled			
-f6569139ce	Recording/RecordingRetentionCleanupService.cs	52	translate	P1	Retention.Cleaning			
-571932108f	Recording/RecordingRetentionCleanupService.cs	84	translate	P1	Retention.Failed			
+f6569139ce	Recording/RecordingRetentionCleanupService.cs	52	internal-id	-	Retention.Cleaning			Native locale key, rendered through Localization/locales/zh-TW.json.
+571932108f	Recording/RecordingRetentionCleanupService.cs	84	internal-id	-	Retention.Failed			Native locale key, rendered through Localization/locales/zh-TW.json.
 cd11000ef4	Recording/RecordingRetentionCleanupService.cs	86	review	-	[Retention] Cleanup failed: {0}			
-8d4478d1ab	Recording/RecordingRetentionCleanupService.cs	101	translate	P1	Retention.SkippedRecording			
-bba32c394c	Recording/RecordingRetentionCleanupService.cs	105	translate	P1	Retention.OutputDirNotExist			
+8d4478d1ab	Recording/RecordingRetentionCleanupService.cs	101	internal-id	-	Retention.SkippedRecording			Native locale key, rendered through Localization/locales/zh-TW.json.
+bba32c394c	Recording/RecordingRetentionCleanupService.cs	105	internal-id	-	Retention.OutputDirNotExist			Native locale key, rendered through Localization/locales/zh-TW.json.
 cab6b045b3	Recording/RecordingRetentionCleanupService.cs	115	review	-	*.mp4			
 e5517f5a1f	Recording/RecordingRetentionCleanupService.cs	135	review	-	[Retention] Failed to delete old recording '{0}': {1}			
-ae08077c97	Recording/RecordingRetentionCleanupService.cs	140	translate	P1	Retention.DeletedWithFailures			
-a4b4ebf62e	Recording/RecordingRetentionCleanupService.cs	142	translate	P1	Retention.Deleted			
-c7f83e232d	Recording/RecordingRetentionCleanupService.cs	143	translate	P1	Retention.NothingToDelete			
+ae08077c97	Recording/RecordingRetentionCleanupService.cs	140	internal-id	-	Retention.DeletedWithFailures			Native locale key, rendered through Localization/locales/zh-TW.json.
+a4b4ebf62e	Recording/RecordingRetentionCleanupService.cs	142	internal-id	-	Retention.Deleted			Native locale key, rendered through Localization/locales/zh-TW.json.
+c7f83e232d	Recording/RecordingRetentionCleanupService.cs	143	internal-id	-	Retention.NothingToDelete			Native locale key, rendered through Localization/locales/zh-TW.json.
 85e9e4c79c	Recording/RecordingRetentionCleanupService.cs	145	review	-	[Retention] Cleanup {0}: retentionDays={1}, deleted={2}, bytes={3}, failed={4}			
-d13323c8fe	Recording/RecordingRetentionCleanupService.cs	166	translate	P1	Retention.RootDirectory			
+d13323c8fe	Recording/RecordingRetentionCleanupService.cs	166	internal-id	-	Retention.RootDirectory			Native locale key, rendered through Localization/locales/zh-TW.json.
 ec47780303	Recording/RecordingRetentionCleanupService.cs	176	preserve	-	B			
 fd6d1c2943	Recording/RecordingRetentionCleanupService.cs	176	review	-	KB			
 0f1b85e953	Recording/RecordingRetentionCleanupService.cs	176	review	-	MB			
@@ -1290,7 +1291,7 @@ fd6d1c2943	Recording/RecordingRetentionCleanupService.cs	176	review	-	KB
 a632248036	Recording/RecordingRetentionCleanupService.cs	176	review	-	TB			
 fda941b2d6	Recording/RecordingRetentionCleanupService.cs	186	preserve	-	{0} {1}			
 d26b3cb804	Recording/RecordingRetentionCleanupService.cs	187	preserve	-	{0:0.##} {1}			
-0615a9ab32	Recording/RecordingRetentionCleanupService.cs	204	translate	P1	Retention.LastCleanup			
+0615a9ab32	Recording/RecordingRetentionCleanupService.cs	204	internal-id	-	Retention.LastCleanup			Native locale key, rendered through Localization/locales/zh-TW.json.
 8262a467e5	Recording/RecordingRetentionCleanupService.cs	204	review	-	MM-dd HH:mm			
 2e93cc79a2	Recording/RecordingService.cs	142	log	-	[Record] FFmpeg is not ready yet: {0}			
 fff427425b	Recording/RecordingService.cs	155	review	-	recording start			
@@ -1340,15 +1341,15 @@ dadfb07474	Recording/RecordingService.cs	694	log	-	[Record] Audio format: {0}Hz,
 6ea62577f6	Recording/RecordingService.cs	716	log	-	[Record] Audio init failed or timed out (LastError={0}), continuing video-only.			
 fe9b7e555a	Recording/RecordingService.cs	800	review	-	ffmpeg			
 fbd1a48147	Recording/RecordingService.cs	810	review	-	FFmpeg fallback			
-5575d195dd	Recording/RecordingService.cs	818	translate	P1	Warmup.PreparingText			
+5575d195dd	Recording/RecordingService.cs	818	internal-id	-	Warmup.PreparingText			Native locale key, rendered through Localization/locales/zh-TW.json.
 a899a799e2	Recording/RecordingService.cs	826	review	-	Record			
-349feb622d	Recording/RecordingService.cs	826	review	-	switched capture to FFmpeg fallback; D3D11 texture preference disabled			
+349feb622d	Recording/RecordingService.cs	826	review	-	switched capture to FFmpeg fallback; D3D11 texture preference disabled	texture=貼圖#glossary		
 942237f5f4	Recording/RecordingService.cs	827	review	-	Record			
-90f4581b91	Recording/RecordingService.cs	827	review	-	switched capture to FFmpeg fallback; D3D11 texture preference disabled			
+90f4581b91	Recording/RecordingService.cs	827	review	-	switched capture to FFmpeg fallback; D3D11 texture preference disabled	texture=貼圖#glossary		
 38bdf5aed3	Recording/RecordingService.cs	839	review	-	microphone			
 99ab71cf00	Recording/RecordingService.cs	839	review	-	{0}+microphone			
-482001aabb	Recording/RecordingService.cs	880	translate	P1	NvencDriver.ChatMessage			
-260a7f6dd0	Recording/RecordingService.cs	881	translate	P1	NvencDriver.ToastMessage			
+482001aabb	Recording/RecordingService.cs	880	internal-id	-	NvencDriver.ChatMessage			Native locale key, rendered through Localization/locales/zh-TW.json.
+260a7f6dd0	Recording/RecordingService.cs	881	internal-id	-	NvencDriver.ToastMessage			Native locale key, rendered through Localization/locales/zh-TW.json.
 27687a16cb	Recording/RecordingService.cs	887	preserve	-	/e {0}<se.1>			
 8408033f34	Recording/RecordingService.cs	893	log	-	[Record] Failed to show NVENC driver toast: {0}			
 78f666e840	Recording/RecordingService.cs	900	parser	-	Current Driver Version does not support this NvEncodeAPI version			
@@ -1438,82 +1439,82 @@ a70227ccea	Telemetry/RecordingTelemetry.cs	241	parser	-	<none>
 e37724ad1b	Telemetry/RecordingTelemetry.cs	253	preserve	-	advapi32.dll			
 dcc15215c3	Telemetry/RecordingTelemetry.cs	256	preserve	-	advapi32.dll			
 137191ea71	Telemetry/RecordingTelemetry.cs	259	preserve	-	advapi32.dll			
-089eccb777	VideoOutputScaleMode.cs	36	translate	P1	VideoScale.Quarter			
-2211d46a10	VideoOutputScaleMode.cs	37	translate	P1	VideoScale.Original			
+089eccb777	VideoOutputScaleMode.cs	36	internal-id	-	VideoScale.Quarter			Native locale key, rendered through Localization/locales/zh-TW.json.
+2211d46a10	VideoOutputScaleMode.cs	37	internal-id	-	VideoScale.Original			Native locale key, rendered through Localization/locales/zh-TW.json.
 a6c2da5829	Windows/ConfigWindow.cs	14	preserve	-	https://discord.gg/CQd4w7Bzv2			
 99910531a7	Windows/ConfigWindow.cs	20	internal-id	-				
-bb7656fa08	Windows/ConfigWindow.cs	30	translate	P1	Config.WindowTitle			
+bb7656fa08	Windows/ConfigWindow.cs	30	internal-id	-	Config.WindowTitle			Native locale key, rendered through Localization/locales/zh-TW.json.
 1072a25230	Windows/ConfigWindow.cs	30	internal-id	-	###PocketRecorderConfig			
-557d5a6e1b	Windows/ConfigWindow.cs	73	translate	P1	Config.SettingsAutoSave			
+557d5a6e1b	Windows/ConfigWindow.cs	73	internal-id	-	Config.SettingsAutoSave			Native locale key, rendered through Localization/locales/zh-TW.json.
 7c7711b0db	Windows/ConfigWindow.cs	85	preserve	-	{0} {1}  {2:hh\\:mm\\:ss}			
-2e27879d8b	Windows/ConfigWindow.cs	87	translate	P1	Config.FrameCount			
-3bcb6fb9ba	Windows/ConfigWindow.cs	89	translate	P1	Config.Backend			
-70b2713de0	Windows/ConfigWindow.cs	92	translate	P1	Config.File			
-ac4e8a2208	Windows/ConfigWindow.cs	97	translate	P1	Config.Idle			
-fd7bcb5fbf	Windows/ConfigWindow.cs	108	translate	P1	Config.DownloadingComponents			
-c49878b451	Windows/ConfigWindow.cs	113	translate	P1	Config.StopRecording			
-e7a06639b4	Windows/ConfigWindow.cs	121	translate	P1	Config.Saving			
-11e77c503e	Windows/ConfigWindow.cs	126	translate	P1	Config.StartRecording			
-c6cba93d93	Windows/ConfigWindow.cs	131	translate	P1	Config.QuickCommands			
-5387d25d54	Windows/ConfigWindow.cs	137	translate	P1	Config.JoinDiscord			
-6f602bcef5	Windows/ConfigWindow.cs	142	translate	P1	Config.CopyLink			
+2e27879d8b	Windows/ConfigWindow.cs	87	internal-id	-	Config.FrameCount			Native locale key, rendered through Localization/locales/zh-TW.json.
+3bcb6fb9ba	Windows/ConfigWindow.cs	89	internal-id	-	Config.Backend			Native locale key, rendered through Localization/locales/zh-TW.json.
+70b2713de0	Windows/ConfigWindow.cs	92	internal-id	-	Config.File			Native locale key, rendered through Localization/locales/zh-TW.json.
+ac4e8a2208	Windows/ConfigWindow.cs	97	internal-id	-	Config.Idle			Native locale key, rendered through Localization/locales/zh-TW.json.
+fd7bcb5fbf	Windows/ConfigWindow.cs	108	internal-id	-	Config.DownloadingComponents			Native locale key, rendered through Localization/locales/zh-TW.json.
+c49878b451	Windows/ConfigWindow.cs	113	internal-id	-	Config.StopRecording			Native locale key, rendered through Localization/locales/zh-TW.json.
+e7a06639b4	Windows/ConfigWindow.cs	121	internal-id	-	Config.Saving			Native locale key, rendered through Localization/locales/zh-TW.json.
+11e77c503e	Windows/ConfigWindow.cs	126	internal-id	-	Config.StartRecording			Native locale key, rendered through Localization/locales/zh-TW.json.
+c6cba93d93	Windows/ConfigWindow.cs	131	internal-id	-	Config.QuickCommands			Native locale key, rendered through Localization/locales/zh-TW.json.
+5387d25d54	Windows/ConfigWindow.cs	137	internal-id	-	Config.JoinDiscord			Native locale key, rendered through Localization/locales/zh-TW.json.
+6f602bcef5	Windows/ConfigWindow.cs	142	internal-id	-	Config.CopyLink			Native locale key, rendered through Localization/locales/zh-TW.json.
 440cd50de9	Windows/ConfigWindow.cs	142	internal-id	-				
-78d5980747	Windows/ConfigWindow.cs	148	translate	P1	Config.GeneralSettings			
-5564f3acbb	Windows/ConfigWindow.cs	153	translate	P1	Config.LanguageAuto			
-6c5abbe003	Windows/ConfigWindow.cs	154	translate	P1	Config.LanguageEnglish			
-31549e0ae8	Windows/ConfigWindow.cs	155	translate	P1	Config.LanguageJapanese			
-f5e887534b	Windows/ConfigWindow.cs	156	translate	P1	Config.LanguageChineseSimplified			
-cadac08344	Windows/ConfigWindow.cs	157	translate	P1	Config.LanguageChineseTraditional			
-ba845c7379	Windows/ConfigWindow.cs	171	translate	P1	Config.Language			
-8cbfd18e76	Windows/ConfigWindow.cs	180	translate	P1	Config.ShortcutsAndAuto			
-3f57c13645	Windows/ConfigWindow.cs	183	translate	P1	Config.ShowFloatingButton			
-fe72e8ee79	Windows/ConfigWindow.cs	194	translate	P1	Config.FloatingButtonScale			
+78d5980747	Windows/ConfigWindow.cs	148	internal-id	-	Config.GeneralSettings			Native locale key, rendered through Localization/locales/zh-TW.json.
+5564f3acbb	Windows/ConfigWindow.cs	153	internal-id	-	Config.LanguageAuto			Native locale key, rendered through Localization/locales/zh-TW.json.
+6c5abbe003	Windows/ConfigWindow.cs	154	internal-id	-	Config.LanguageEnglish			Native locale key, rendered through Localization/locales/zh-TW.json.
+31549e0ae8	Windows/ConfigWindow.cs	155	internal-id	-	Config.LanguageJapanese			Native locale key, rendered through Localization/locales/zh-TW.json.
+f5e887534b	Windows/ConfigWindow.cs	156	internal-id	-	Config.LanguageChineseSimplified			Native locale key, rendered through Localization/locales/zh-TW.json.
+cadac08344	Windows/ConfigWindow.cs	157	internal-id	-	Config.LanguageChineseTraditional			Native locale key, rendered through Localization/locales/zh-TW.json.
+ba845c7379	Windows/ConfigWindow.cs	171	internal-id	-	Config.Language			Native locale key, rendered through Localization/locales/zh-TW.json.
+8cbfd18e76	Windows/ConfigWindow.cs	180	internal-id	-	Config.ShortcutsAndAuto			Native locale key, rendered through Localization/locales/zh-TW.json.
+3f57c13645	Windows/ConfigWindow.cs	183	internal-id	-	Config.ShowFloatingButton			Native locale key, rendered through Localization/locales/zh-TW.json.
+fe72e8ee79	Windows/ConfigWindow.cs	194	internal-id	-	Config.FloatingButtonScale			Native locale key, rendered through Localization/locales/zh-TW.json.
 473e680371	Windows/ConfigWindow.cs	194	preserve	-	%.1fx			
-c5af7a74f4	Windows/ConfigWindow.cs	200	translate	P1	Config.ResetFloatingPosition			
-2a97a4419c	Windows/ConfigWindow.cs	212	translate	P1	Config.CountdownAutoRecord			
-32ffc8dda0	Windows/ConfigWindow.cs	218	translate	P1	Config.AutoRecordStatus			
+c5af7a74f4	Windows/ConfigWindow.cs	200	internal-id	-	Config.ResetFloatingPosition			Native locale key, rendered through Localization/locales/zh-TW.json.
+2a97a4419c	Windows/ConfigWindow.cs	212	internal-id	-	Config.CountdownAutoRecord			Native locale key, rendered through Localization/locales/zh-TW.json.
+32ffc8dda0	Windows/ConfigWindow.cs	218	internal-id	-	Config.AutoRecordStatus			Native locale key, rendered through Localization/locales/zh-TW.json.
 fa8ac168e2	Windows/ConfigWindow.cs	225	preserve	-	◆			
 6f639a99ff	Windows/ConfigWindow.cs	226	preserve	-	○			
 423d4a9697	Windows/ConfigWindow.cs	227	preserve	-	●			
-bcef3ccfd8	Windows/ConfigWindow.cs	233	translate	P1	Config.VideoSettings			
-aa31c75a57	Windows/ConfigWindow.cs	235	translate	P1	Config.NativeRecording			
-4d71d691f9	Windows/ConfigWindow.cs	235	translate	P1	Config.FFmpegRecording			
-8b1124cc92	Windows/ConfigWindow.cs	245	translate	P1	Config.RecordingMethod			
-250979e5a8	Windows/ConfigWindow.cs	253	translate	P1	Config.NativeRecordingDesc			
-a10862c855	Windows/ConfigWindow.cs	254	translate	P1	Config.FFmpegRecordingDesc			
-ac7798e946	Windows/ConfigWindow.cs	257	translate	P1	Config.Bitrate			
-a9a4ee5936	Windows/ConfigWindow.cs	264	translate	P1	Config.TargetFps			
-b7b241586f	Windows/ConfigWindow.cs	270	translate	P1	Config.OriginalSize			
-cdfd723df7	Windows/ConfigWindow.cs	270	translate	P1	Config.QuarterOutput			
-7c0767b97d	Windows/ConfigWindow.cs	280	translate	P1	Config.OutputResolution			
-dfdb3531e6	Windows/ConfigWindow.cs	285	translate	P1	Config.QuarterOutputDesc			
-6ef991db4d	Windows/ConfigWindow.cs	288	translate	P1	Config.RecordOverlay			
-24d3ac31fe	Windows/ConfigWindow.cs	293	translate	P1	Config.OverlayDesc			
-8bd302217c	Windows/ConfigWindow.cs	295	translate	P1	Config.EncodingAuto			
-d2262d62d1	Windows/ConfigWindow.cs	295	translate	P1	Config.EncodingCompatible			
-48041650a6	Windows/ConfigWindow.cs	295	translate	P1	Config.EncodingAdvanced			
+bcef3ccfd8	Windows/ConfigWindow.cs	233	internal-id	-	Config.VideoSettings			Native locale key, rendered through Localization/locales/zh-TW.json.
+aa31c75a57	Windows/ConfigWindow.cs	235	internal-id	-	Config.NativeRecording			Native locale key, rendered through Localization/locales/zh-TW.json.
+4d71d691f9	Windows/ConfigWindow.cs	235	internal-id	-	Config.FFmpegRecording			Native locale key, rendered through Localization/locales/zh-TW.json.
+8b1124cc92	Windows/ConfigWindow.cs	245	internal-id	-	Config.RecordingMethod			Native locale key, rendered through Localization/locales/zh-TW.json.
+250979e5a8	Windows/ConfigWindow.cs	253	internal-id	-	Config.NativeRecordingDesc			Native locale key, rendered through Localization/locales/zh-TW.json.
+a10862c855	Windows/ConfigWindow.cs	254	internal-id	-	Config.FFmpegRecordingDesc			Native locale key, rendered through Localization/locales/zh-TW.json.
+ac7798e946	Windows/ConfigWindow.cs	257	internal-id	-	Config.Bitrate			Native locale key, rendered through Localization/locales/zh-TW.json.
+a9a4ee5936	Windows/ConfigWindow.cs	264	internal-id	-	Config.TargetFps			Native locale key, rendered through Localization/locales/zh-TW.json.
+b7b241586f	Windows/ConfigWindow.cs	270	internal-id	-	Config.OriginalSize			Native locale key, rendered through Localization/locales/zh-TW.json.
+cdfd723df7	Windows/ConfigWindow.cs	270	internal-id	-	Config.QuarterOutput			Native locale key, rendered through Localization/locales/zh-TW.json.
+7c0767b97d	Windows/ConfigWindow.cs	280	internal-id	-	Config.OutputResolution			Native locale key, rendered through Localization/locales/zh-TW.json.
+dfdb3531e6	Windows/ConfigWindow.cs	285	internal-id	-	Config.QuarterOutputDesc			Native locale key, rendered through Localization/locales/zh-TW.json.
+6ef991db4d	Windows/ConfigWindow.cs	288	internal-id	-	Config.RecordOverlay			Native locale key, rendered through Localization/locales/zh-TW.json.
+24d3ac31fe	Windows/ConfigWindow.cs	293	internal-id	-	Config.OverlayDesc			Native locale key, rendered through Localization/locales/zh-TW.json.
+8bd302217c	Windows/ConfigWindow.cs	295	internal-id	-	Config.EncodingAuto			Native locale key, rendered through Localization/locales/zh-TW.json.
+d2262d62d1	Windows/ConfigWindow.cs	295	internal-id	-	Config.EncodingCompatible			Native locale key, rendered through Localization/locales/zh-TW.json.
+48041650a6	Windows/ConfigWindow.cs	295	internal-id	-	Config.EncodingAdvanced			Native locale key, rendered through Localization/locales/zh-TW.json.
 d7becb1014	Windows/ConfigWindow.cs	296	parser	-	auto			
-c72d3e5e17	Windows/ConfigWindow.cs	299	translate	P1	Config.EncodingMode			
+c72d3e5e17	Windows/ConfigWindow.cs	299	internal-id	-	Config.EncodingMode			Native locale key, rendered through Localization/locales/zh-TW.json.
 d016379ad2	Windows/ConfigWindow.cs	303	review	-	auto			
 583b7c1f41	Windows/ConfigWindow.cs	305	review	-	auto			
 b1bb0b58b5	Windows/ConfigWindow.cs	310	review	-	auto			
 5c13520bfd	Windows/ConfigWindow.cs	312	review	-	auto			
 c1ebe3feeb	Windows/ConfigWindow.cs	315	parser	-	auto			
 4fb2f11d8a	Windows/ConfigWindow.cs	322	review	-	auto			
-a4724016bb	Windows/ConfigWindow.cs	330	translate	P1	Config.EncodingSoftwareDesc			
-b50212de48	Windows/ConfigWindow.cs	337	translate	P1	Config.AudioSettings			
-c5ed6386d1	Windows/ConfigWindow.cs	338	translate	P1	Config.AudioOff			
-1d7e66fc17	Windows/ConfigWindow.cs	338	translate	P1	Config.AudioGame			
-b8616b45e5	Windows/ConfigWindow.cs	338	translate	P1	Config.AudioSystem			
-6bcf63dd4b	Windows/ConfigWindow.cs	343	translate	P1	Config.AudioSource			
-cb7c4e878d	Windows/ConfigWindow.cs	351	translate	P1	Config.CaptureMicrophone			
-281fb1f60a	Windows/ConfigWindow.cs	359	translate	P1	Config.MicrophoneDesc			
-770dde274b	Windows/ConfigWindow.cs	364	translate	P1	Config.FFmpegSettings			
-604cec3008	Windows/ConfigWindow.cs	368	translate	P1	Config.FFmpegPath			
-0262a531fd	Windows/ConfigWindow.cs	373	translate	P1	Config.CurrentPath			
-b38830858e	Windows/ConfigWindow.cs	378	translate	P1	Config.DebugForceFFmpeg			
-64f661afda	Windows/ConfigWindow.cs	384	translate	P1	Config.DebugNvidiaToast			
-bbf3b90ff3	Windows/ConfigWindow.cs	388	translate	P1	Config.EncodingModeLabel			
+a4724016bb	Windows/ConfigWindow.cs	330	internal-id	-	Config.EncodingSoftwareDesc			Native locale key, rendered through Localization/locales/zh-TW.json.
+b50212de48	Windows/ConfigWindow.cs	337	internal-id	-	Config.AudioSettings			Native locale key, rendered through Localization/locales/zh-TW.json.
+c5ed6386d1	Windows/ConfigWindow.cs	338	internal-id	-	Config.AudioOff			Native locale key, rendered through Localization/locales/zh-TW.json.
+1d7e66fc17	Windows/ConfigWindow.cs	338	internal-id	-	Config.AudioGame			Native locale key, rendered through Localization/locales/zh-TW.json.
+b8616b45e5	Windows/ConfigWindow.cs	338	internal-id	-	Config.AudioSystem			Native locale key, rendered through Localization/locales/zh-TW.json.
+6bcf63dd4b	Windows/ConfigWindow.cs	343	internal-id	-	Config.AudioSource			Native locale key, rendered through Localization/locales/zh-TW.json.
+cb7c4e878d	Windows/ConfigWindow.cs	351	internal-id	-	Config.CaptureMicrophone			Native locale key, rendered through Localization/locales/zh-TW.json.
+281fb1f60a	Windows/ConfigWindow.cs	359	internal-id	-	Config.MicrophoneDesc			Native locale key, rendered through Localization/locales/zh-TW.json.
+770dde274b	Windows/ConfigWindow.cs	364	internal-id	-	Config.FFmpegSettings			Native locale key, rendered through Localization/locales/zh-TW.json.
+604cec3008	Windows/ConfigWindow.cs	368	internal-id	-	Config.FFmpegPath			Native locale key, rendered through Localization/locales/zh-TW.json.
+0262a531fd	Windows/ConfigWindow.cs	373	internal-id	-	Config.CurrentPath			Native locale key, rendered through Localization/locales/zh-TW.json.
+b38830858e	Windows/ConfigWindow.cs	378	internal-id	-	Config.DebugForceFFmpeg			Native locale key, rendered through Localization/locales/zh-TW.json.
+64f661afda	Windows/ConfigWindow.cs	384	internal-id	-	Config.DebugNvidiaToast			Native locale key, rendered through Localization/locales/zh-TW.json.
+bbf3b90ff3	Windows/ConfigWindow.cs	388	internal-id	-	Config.EncodingModeLabel			Native locale key, rendered through Localization/locales/zh-TW.json.
 2311d8faae	Windows/ConfigWindow.cs	390	parser	-	auto			
 55546686d8	Windows/ConfigWindow.cs	392	preserve	-	hevc_nvenc			
 dabe430713	Windows/ConfigWindow.cs	392	preserve	-	hevc_qsv			
@@ -1523,54 +1524,54 @@ c32d4d46ad	Windows/ConfigWindow.cs	392	preserve	-	h264_qsv
 00f67956db	Windows/ConfigWindow.cs	392	preserve	-	h264_amf			
 7af2617193	Windows/ConfigWindow.cs	392	review	-	libx264			
 d008f5fa6f	Windows/ConfigWindow.cs	392	review	-	libx265			
-f369256fb6	Windows/ConfigWindow.cs	395	translate	P1	Config.VideoEncoder			
-8d399c62ef	Windows/ConfigWindow.cs	402	translate	P1	Config.Preset			
-0a251ca448	Windows/ConfigWindow.cs	407	translate	P1	Config.ActualPreset			
-dcf30c8cdf	Windows/ConfigWindow.cs	413	translate	P1	Config.DiagnosticsSettings			
-fa010496b8	Windows/ConfigWindow.cs	416	translate	P1	Config.EnableTelemetry			
-72d14c2a4f	Windows/ConfigWindow.cs	421	translate	P1	Config.TelemetryDesc			
-755bec0c59	Windows/ConfigWindow.cs	432	translate	P1	Config.Downloading			
-e87af249b6	Windows/ConfigWindow.cs	435	translate	P1	Config.DownloadUpdateFFmpeg			
-a5148ed459	Windows/ConfigWindow.cs	451	translate	P1	Warmup.DownloadingFFmpeg			
-2265439e9e	Windows/ConfigWindow.cs	461	translate	P1	Warmup.FFmpegInstalled			
+f369256fb6	Windows/ConfigWindow.cs	395	internal-id	-	Config.VideoEncoder			Native locale key, rendered through Localization/locales/zh-TW.json.
+8d399c62ef	Windows/ConfigWindow.cs	402	internal-id	-	Config.Preset			Native locale key, rendered through Localization/locales/zh-TW.json.
+0a251ca448	Windows/ConfigWindow.cs	407	internal-id	-	Config.ActualPreset			Native locale key, rendered through Localization/locales/zh-TW.json.
+dcf30c8cdf	Windows/ConfigWindow.cs	413	internal-id	-	Config.DiagnosticsSettings			Native locale key, rendered through Localization/locales/zh-TW.json.
+fa010496b8	Windows/ConfigWindow.cs	416	internal-id	-	Config.EnableTelemetry			Native locale key, rendered through Localization/locales/zh-TW.json.
+72d14c2a4f	Windows/ConfigWindow.cs	421	internal-id	-	Config.TelemetryDesc			Native locale key, rendered through Localization/locales/zh-TW.json.
+755bec0c59	Windows/ConfigWindow.cs	432	internal-id	-	Config.Downloading			Native locale key, rendered through Localization/locales/zh-TW.json.
+e87af249b6	Windows/ConfigWindow.cs	435	internal-id	-	Config.DownloadUpdateFFmpeg			Native locale key, rendered through Localization/locales/zh-TW.json.
+a5148ed459	Windows/ConfigWindow.cs	451	internal-id	-	Warmup.DownloadingFFmpeg			Native locale key, rendered through Localization/locales/zh-TW.json.
+2265439e9e	Windows/ConfigWindow.cs	461	internal-id	-	Warmup.FFmpegInstalled			Native locale key, rendered through Localization/locales/zh-TW.json.
 94fc473f8a	Windows/ConfigWindow.cs	465	review	-	[FFmpeg] Manual install/update failed: {0}			
-5258913c68	Windows/ConfigWindow.cs	466	translate	P1	Warmup.FFmpegDownloadFailed			
+5258913c68	Windows/ConfigWindow.cs	466	internal-id	-	Warmup.FFmpegDownloadFailed			Native locale key, rendered through Localization/locales/zh-TW.json.
 6963ba32d1	Windows/ConfigWindow.cs	475	review	-	Recorder-FFmpegInstall			
-51773b9dcf	Windows/ConfigWindow.cs	483	translate	P1	Config.EncodingModeFFmpegTest			
-17259be791	Windows/ConfigWindow.cs	483	translate	P1	Config.EncodingModeFFmpeg			
+51773b9dcf	Windows/ConfigWindow.cs	483	internal-id	-	Config.EncodingModeFFmpegTest			Native locale key, rendered through Localization/locales/zh-TW.json.
+17259be791	Windows/ConfigWindow.cs	483	internal-id	-	Config.EncodingModeFFmpeg			Native locale key, rendered through Localization/locales/zh-TW.json.
 91fe382af6	Windows/ConfigWindow.cs	485	parser	-	auto			
-82bd6982c8	Windows/ConfigWindow.cs	486	translate	P1	Config.EncodingModeAdvanced			
-2b6c78a965	Windows/ConfigWindow.cs	489	translate	P1	Config.EncodingModeAutoHw			
-050fd8f467	Windows/ConfigWindow.cs	490	translate	P1	Config.EncodingModeCompatible			
-7db03684eb	Windows/ConfigWindow.cs	496	translate	P1	Config.AudioMicrophoneOnlyDesc			
-7649ce080b	Windows/ConfigWindow.cs	500	translate	P1	Config.AudioGameDesc			
-bddd2a65ae	Windows/ConfigWindow.cs	501	translate	P1	Config.AudioSystemDesc			
-32e663c6b9	Windows/ConfigWindow.cs	502	translate	P1	Config.AudioOffDesc			
-f25acc7aa6	Windows/ConfigWindow.cs	508	translate	P1	Config.OutputSettings			
-6510fe7403	Windows/ConfigWindow.cs	511	translate	P1	Config.OutputDirectory			
-7875ed739f	Windows/ConfigWindow.cs	518	translate	P1	Config.CurrentPath			
-bea8827ea4	Windows/ConfigWindow.cs	520	translate	P1	Config.OpenOutputDir			
+82bd6982c8	Windows/ConfigWindow.cs	486	internal-id	-	Config.EncodingModeAdvanced			Native locale key, rendered through Localization/locales/zh-TW.json.
+2b6c78a965	Windows/ConfigWindow.cs	489	internal-id	-	Config.EncodingModeAutoHw			Native locale key, rendered through Localization/locales/zh-TW.json.
+050fd8f467	Windows/ConfigWindow.cs	490	internal-id	-	Config.EncodingModeCompatible			Native locale key, rendered through Localization/locales/zh-TW.json.
+7db03684eb	Windows/ConfigWindow.cs	496	internal-id	-	Config.AudioMicrophoneOnlyDesc			Native locale key, rendered through Localization/locales/zh-TW.json.
+7649ce080b	Windows/ConfigWindow.cs	500	internal-id	-	Config.AudioGameDesc			Native locale key, rendered through Localization/locales/zh-TW.json.
+bddd2a65ae	Windows/ConfigWindow.cs	501	internal-id	-	Config.AudioSystemDesc			Native locale key, rendered through Localization/locales/zh-TW.json.
+32e663c6b9	Windows/ConfigWindow.cs	502	internal-id	-	Config.AudioOffDesc			Native locale key, rendered through Localization/locales/zh-TW.json.
+f25acc7aa6	Windows/ConfigWindow.cs	508	internal-id	-	Config.OutputSettings			Native locale key, rendered through Localization/locales/zh-TW.json.
+6510fe7403	Windows/ConfigWindow.cs	511	internal-id	-	Config.OutputDirectory			Native locale key, rendered through Localization/locales/zh-TW.json.
+7875ed739f	Windows/ConfigWindow.cs	518	internal-id	-	Config.CurrentPath			Native locale key, rendered through Localization/locales/zh-TW.json.
+bea8827ea4	Windows/ConfigWindow.cs	520	internal-id	-	Config.OpenOutputDir			Native locale key, rendered through Localization/locales/zh-TW.json.
 35f8cc01e5	Windows/ConfigWindow.cs	528	review	-	Failed to open directory: {0}			
-3db1bda4c4	Windows/ConfigWindow.cs	533	translate	P1	Config.RecordingList			
-e43b18606d	Windows/ConfigWindow.cs	537	translate	P1	Config.RetentionDays			
-5b0b8b9723	Windows/ConfigWindow.cs	546	translate	P1	Config.CleanupOff			
-26e852b494	Windows/ConfigWindow.cs	550	translate	P1	Config.CleanupDesc			
+3db1bda4c4	Windows/ConfigWindow.cs	533	internal-id	-	Config.RecordingList			Native locale key, rendered through Localization/locales/zh-TW.json.
+e43b18606d	Windows/ConfigWindow.cs	537	internal-id	-	Config.RetentionDays			Native locale key, rendered through Localization/locales/zh-TW.json.
+5b0b8b9723	Windows/ConfigWindow.cs	546	internal-id	-	Config.CleanupOff			Native locale key, rendered through Localization/locales/zh-TW.json.
+26e852b494	Windows/ConfigWindow.cs	550	internal-id	-	Config.CleanupDesc			Native locale key, rendered through Localization/locales/zh-TW.json.
 b282331aa3	Windows/ConfigWindow.cs	581	review	-	Failed to open Discord invite: {0}			
-6403634a1b	Windows/FloatingRecordWindow.cs	41	translate	P0	Pocket Recorder			
-770b932a99	Windows/FloatingRecordWindow.cs	89	translate	P1	Floating.TooltipDownloading			
-68a37f127d	Windows/FloatingRecordWindow.cs	91	translate	P1	Floating.TooltipStop			
-7983d4c966	Windows/FloatingRecordWindow.cs	93	translate	P1	Floating.TooltipSaving			
-a2e6936060	Windows/FloatingRecordWindow.cs	94	translate	P1	Floating.TooltipStart			
+6403634a1b	Windows/FloatingRecordWindow.cs	41	preserve	-	Pocket Recorder			Plugin name and message wrapper.
+770b932a99	Windows/FloatingRecordWindow.cs	89	internal-id	-	Floating.TooltipDownloading			Native locale key, rendered through Localization/locales/zh-TW.json.
+68a37f127d	Windows/FloatingRecordWindow.cs	91	internal-id	-	Floating.TooltipStop			Native locale key, rendered through Localization/locales/zh-TW.json.
+7983d4c966	Windows/FloatingRecordWindow.cs	93	internal-id	-	Floating.TooltipSaving			Native locale key, rendered through Localization/locales/zh-TW.json.
+a2e6936060	Windows/FloatingRecordWindow.cs	94	internal-id	-	Floating.TooltipStart			Native locale key, rendered through Localization/locales/zh-TW.json.
 8787f3a809	Windows/FloatingRecordWindow.cs	105	internal-id	-	PocketRecorderFloatingMenu			
 92c023b043	Windows/FloatingRecordWindow.cs	110	internal-id	-	PocketRecorderFloatingMenu			
-7bbb11f904	Windows/FloatingRecordWindow.cs	112	translate	P1	Floating.OpenSettings			
-2298e458ca	Windows/FloatingRecordWindow.cs	115	translate	P1	Floating.RecordingList			
-c45d90a117	Windows/FloatingRecordWindow.cs	118	translate	P1	Floating.OpenOutputDir			
-4ae9638e4a	Windows/FloatingRecordWindow.cs	121	translate	P1	Floating.ResetPosition			
-d28e7d17a7	Windows/FloatingRecordWindow.cs	131	translate	P1	Floating.ShowFloatingButton			
+7bbb11f904	Windows/FloatingRecordWindow.cs	112	internal-id	-	Floating.OpenSettings			Native locale key, rendered through Localization/locales/zh-TW.json.
+2298e458ca	Windows/FloatingRecordWindow.cs	115	internal-id	-	Floating.RecordingList			Native locale key, rendered through Localization/locales/zh-TW.json.
+c45d90a117	Windows/FloatingRecordWindow.cs	118	internal-id	-	Floating.OpenOutputDir			Native locale key, rendered through Localization/locales/zh-TW.json.
+4ae9638e4a	Windows/FloatingRecordWindow.cs	121	internal-id	-	Floating.ResetPosition			Native locale key, rendered through Localization/locales/zh-TW.json.
+d28e7d17a7	Windows/FloatingRecordWindow.cs	131	internal-id	-	Floating.ShowFloatingButton			Native locale key, rendered through Localization/locales/zh-TW.json.
 5a54e9e401	Windows/FloatingRecordWindow.cs	147	internal-id	-				
-38f4ecd359	Windows/FloatingRecordWindow.cs	175	translate	P1	Floating.StarActive			
-446cfac174	Windows/FloatingRecordWindow.cs	175	translate	P1	Floating.StarMark			
+38f4ecd359	Windows/FloatingRecordWindow.cs	175	internal-id	-	Floating.StarActive			Native locale key, rendered through Localization/locales/zh-TW.json.
+446cfac174	Windows/FloatingRecordWindow.cs	175	internal-id	-	Floating.StarMark			Native locale key, rendered through Localization/locales/zh-TW.json.
 0ab7c80780	Windows/FloatingRecordWindow.cs	236	review	-	images			
 17b4ad1c3b	Windows/FloatingRecordWindow.cs	237	preserve	-	star-normal.png			
 f3813a64f5	Windows/FloatingRecordWindow.cs	238	preserve	-	star-hover.png			
@@ -1581,41 +1582,41 @@ a561a1c66a	Windows/FloatingRecordWindow.cs	381	log	-	Failed to open output direc
 61b66c357b	Windows/RecordingListWindow.cs	14	preserve	-	★			
 f95de858db	Windows/RecordingListWindow.cs	15	preserve	-	☆			
 4d4385bedc	Windows/RecordingListWindow.cs	32	internal-id	-				
-0a28ca7f69	Windows/RecordingListWindow.cs	47	translate	P1	List.WindowTitle			
+0a28ca7f69	Windows/RecordingListWindow.cs	47	internal-id	-	List.WindowTitle			Native locale key, rendered through Localization/locales/zh-TW.json.
 d705721474	Windows/RecordingListWindow.cs	47	internal-id	-	###PocketRecorderRecordingList			
-7249bffc67	Windows/RecordingListWindow.cs	62	translate	P1	List.NoFiles			
-d4fe9a0402	Windows/RecordingListWindow.cs	74	translate	P1	List.Refresh			
-fd2bceb10e	Windows/RecordingListWindow.cs	78	translate	P1	List.OpenOutputDir			
-473440e18d	Windows/RecordingListWindow.cs	82	translate	P1	List.FileCount			
+7249bffc67	Windows/RecordingListWindow.cs	62	internal-id	-	List.NoFiles			Native locale key, rendered through Localization/locales/zh-TW.json.
+d4fe9a0402	Windows/RecordingListWindow.cs	74	internal-id	-	List.Refresh			Native locale key, rendered through Localization/locales/zh-TW.json.
+fd2bceb10e	Windows/RecordingListWindow.cs	78	internal-id	-	List.OpenOutputDir			Native locale key, rendered through Localization/locales/zh-TW.json.
+473440e18d	Windows/RecordingListWindow.cs	82	internal-id	-	List.FileCount			Native locale key, rendered through Localization/locales/zh-TW.json.
 0b99f8ea47	Windows/RecordingListWindow.cs	94	internal-id	-				
 2aba1c84ba	Windows/RecordingListWindow.cs	97	preserve	-	★			
-53f0234441	Windows/RecordingListWindow.cs	98	translate	P1	List.ColFile			
-bf40bc2b1f	Windows/RecordingListWindow.cs	99	translate	P1	List.ColTime			
-20b87f1261	Windows/RecordingListWindow.cs	100	translate	P1	List.ColDuration			
-ed90555a33	Windows/RecordingListWindow.cs	101	translate	P1	List.ColSize			
-71af39fec1	Windows/RecordingListWindow.cs	102	translate	P1	List.ColActions			
+53f0234441	Windows/RecordingListWindow.cs	98	internal-id	-	List.ColFile			Native locale key, rendered through Localization/locales/zh-TW.json.
+bf40bc2b1f	Windows/RecordingListWindow.cs	99	internal-id	-	List.ColTime			Native locale key, rendered through Localization/locales/zh-TW.json.
+20b87f1261	Windows/RecordingListWindow.cs	100	internal-id	-	List.ColDuration			Native locale key, rendered through Localization/locales/zh-TW.json.
+ed90555a33	Windows/RecordingListWindow.cs	101	internal-id	-	List.ColSize			Native locale key, rendered through Localization/locales/zh-TW.json.
+71af39fec1	Windows/RecordingListWindow.cs	102	internal-id	-	List.ColActions			Native locale key, rendered through Localization/locales/zh-TW.json.
 3b05521e6e	Windows/RecordingListWindow.cs	122	preserve	-	★			
-a3fdc24416	Windows/RecordingListWindow.cs	123	translate	P1	List.ColFile			
-da99f19676	Windows/RecordingListWindow.cs	124	translate	P1	List.ColTime			
-c12f21f1f5	Windows/RecordingListWindow.cs	125	translate	P1	List.ColDuration			
-b34ab05866	Windows/RecordingListWindow.cs	126	translate	P1	List.ColSize			
-e27e6bb7cb	Windows/RecordingListWindow.cs	127	translate	P1	List.ColActions			
+a3fdc24416	Windows/RecordingListWindow.cs	123	internal-id	-	List.ColFile			Native locale key, rendered through Localization/locales/zh-TW.json.
+da99f19676	Windows/RecordingListWindow.cs	124	internal-id	-	List.ColTime			Native locale key, rendered through Localization/locales/zh-TW.json.
+c12f21f1f5	Windows/RecordingListWindow.cs	125	internal-id	-	List.ColDuration			Native locale key, rendered through Localization/locales/zh-TW.json.
+b34ab05866	Windows/RecordingListWindow.cs	126	internal-id	-	List.ColSize			Native locale key, rendered through Localization/locales/zh-TW.json.
+e27e6bb7cb	Windows/RecordingListWindow.cs	127	internal-id	-	List.ColActions			Native locale key, rendered through Localization/locales/zh-TW.json.
 e86f800c60	Windows/RecordingListWindow.cs	134	preserve	-	 ↑			
 2728b988cd	Windows/RecordingListWindow.cs	134	preserve	-	 ↓			
 4cad2f7eef	Windows/RecordingListWindow.cs	138	preserve	-	{0}{1}			
 1c983f3fa9	Windows/RecordingListWindow.cs	178	review	-	MM-dd HH:mm:ss			
-4e1245f6fb	Windows/RecordingListWindow.cs	253	translate	P1	List.CannotRenameRecording			
-af1d94cfc5	Windows/RecordingListWindow.cs	253	translate	P1	List.StarRemove			
-9e0b997fe4	Windows/RecordingListWindow.cs	253	translate	P1	List.StarMark			
-b37668908e	Windows/RecordingListWindow.cs	261	translate	P1	List.Play			
-16f9f40eec	Windows/RecordingListWindow.cs	265	translate	P1	List.Locate			
-e4387f3b9e	Windows/RecordingListWindow.cs	272	translate	P1	List.Confirm			
-44b052e3f1	Windows/RecordingListWindow.cs	276	translate	P1	List.Cancel			
-7bf8f3b23a	Windows/RecordingListWindow.cs	279	translate	P1	List.Delete			
-28291ea829	Windows/RecordingListWindow.cs	288	translate	P1	List.CannotOperateRecording			
-5c2c7fcb72	Windows/RecordingListWindow.cs	326	translate	P1	List.OutputDirNotExist			
+4e1245f6fb	Windows/RecordingListWindow.cs	253	internal-id	-	List.CannotRenameRecording			Native locale key, rendered through Localization/locales/zh-TW.json.
+af1d94cfc5	Windows/RecordingListWindow.cs	253	internal-id	-	List.StarRemove			Native locale key, rendered through Localization/locales/zh-TW.json.
+9e0b997fe4	Windows/RecordingListWindow.cs	253	internal-id	-	List.StarMark			Native locale key, rendered through Localization/locales/zh-TW.json.
+b37668908e	Windows/RecordingListWindow.cs	261	internal-id	-	List.Play			Native locale key, rendered through Localization/locales/zh-TW.json.
+16f9f40eec	Windows/RecordingListWindow.cs	265	internal-id	-	List.Locate			Native locale key, rendered through Localization/locales/zh-TW.json.
+e4387f3b9e	Windows/RecordingListWindow.cs	272	internal-id	-	List.Confirm			Native locale key, rendered through Localization/locales/zh-TW.json.
+44b052e3f1	Windows/RecordingListWindow.cs	276	internal-id	-	List.Cancel			Native locale key, rendered through Localization/locales/zh-TW.json.
+7bf8f3b23a	Windows/RecordingListWindow.cs	279	internal-id	-	List.Delete			Native locale key, rendered through Localization/locales/zh-TW.json.
+28291ea829	Windows/RecordingListWindow.cs	288	internal-id	-	List.CannotOperateRecording			Native locale key, rendered through Localization/locales/zh-TW.json.
+5c2c7fcb72	Windows/RecordingListWindow.cs	326	internal-id	-	List.OutputDirNotExist			Native locale key, rendered through Localization/locales/zh-TW.json.
 d6fa322444	Windows/RecordingListWindow.cs	332	review	-	*.mp4			
-33a9600aef	Windows/RecordingListWindow.cs	355	translate	P1	List.ReadListFailed			
+33a9600aef	Windows/RecordingListWindow.cs	355	internal-id	-	List.ReadListFailed			Native locale key, rendered through Localization/locales/zh-TW.json.
 159ec83004	Windows/RecordingListWindow.cs	356	log	-	[RecordingList] Refresh failed: {0}			
 ccec577b8c	Windows/RecordingListWindow.cs	392	log	-	[RecordingList] Action failed: {0}			
 80597ea129	Windows/RecordingListWindow.cs	434	preserve	-	B			

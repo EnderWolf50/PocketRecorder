@@ -8,6 +8,7 @@
 
 ## Changes
 
+- Localize command-list help for /pocketrecorder and /pktr using Cmd.CommandHelp in the four native locale files. Refresh the registered help when the plugin language changes or Auto follows a change to Dalamud’s language.
 - `060e9a3`, `PocketRecorder.csproj` and `PocketRecorder.json`. Target .NET 9, declare API 13, and add DalamudPackager 13.1.0. Exclude the vendored API 15 DLLs from MSBuild's candidate files so the explicit host reference paths win. Remove the nonfunctional extra NuGet source. The plugin version remains 1.0.5.25.
 - `1e09f48`, `Plugin.cs` and `Recording/AutoDutyRecordingService.cs`. Match API 13's `DutyWiped` and `TerritoryChanged` delegate signatures. Read countdown values through the Taiwan ClientStructs fields. Reflection confirmed `TimeRemaining` at `0x28` and `Active` at `0x38`, the same offsets used by upstream. Read the current content-finder condition and territory using the same game state and current-client Lumina rows as upstream.
 - `937ee44`, `Plugin.cs` and `Windows/FloatingRecordWindow.cs`. Resolve the same floating-button textures through Dalamud's injected texture provider.
@@ -58,6 +59,8 @@ Pending on the Taiwan client:
 - Compare overlay-on and overlay-off output with and without ReShade, including repeated start and stop.
 - Confirm the NVENC driver warning shows the toast and colored chat error and plays its notification sound.
 - With Dalamud's language `tw` and the plugin language on Auto, check that the settings window, floating button, recording list and chat messages show Traditional Chinese; after switching Dalamud to English, check they show English.
+
+- Pending in game: With PocketRecorder on Auto and Dalamud in tw, check both aliases in the command list and run /pktr help. Change the plugin language to English and check both aliases and the chat help again.
 
 ## Rebase policy
 

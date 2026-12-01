@@ -30,6 +30,8 @@ public sealed class Plugin : IDalamudPlugin
     [PluginService] internal static IDataManager DataManager { get; private set; } = null!;
     [PluginService] internal static ITextureProvider TextureProvider { get; private set; } = null!;
 
+    private readonly CommandInfo _commandInfo;
+
     internal Configuration Config { get; }
     internal IRecorderEnvironment Environment { get; }
     internal GameGraphicsDeviceProbeCache GameGraphicsDeviceProbeCache { get; }
@@ -70,8 +72,10 @@ public sealed class Plugin : IDalamudPlugin
         PluginInterface.UiBuilder.Draw += OnUiBuilderDraw;
         PluginInterface.UiBuilder.OpenConfigUi += () => ConfigWindow.IsOpen = true;
 
-        AddCommandHandler(CommandName);
-        AddCommandHandler(ShortCommandName);
+        _commandInfo = new CommandInfo(OnCommand) { HelpMessage = Loc.T("Cmd.CommandHelp") };
+        CommandManager.AddHandler(CommandName, _commandInfo);
+        CommandManager.AddHandler(ShortCommandName, _commandInfo);
+        PluginInterface.LanguageChanged += OnDalamudLanguageChanged;
 
         StartBackgroundWarmup();
         GameGraphicsDeviceProbeCache.StartWarmup();
@@ -135,12 +139,16 @@ public sealed class Plugin : IDalamudPlugin
         thread.Start();
     }
 
-    private void AddCommandHandler(string commandName)
+    internal void ApplyLanguage(string dalamudLanguage)
     {
-        CommandManager.AddHandler(commandName, new CommandInfo(OnCommand)
-        {
-            HelpMessage = "Pocket Recorder: start, end, toggle, status, list, autorecord on/off/toggle, floating on/off/toggle, fps, bitrate, audio, mic, overlay, output, config, help。",
-        });
+        Loc.Initialize(Config.Language, dalamudLanguage);
+        _commandInfo.HelpMessage = Loc.T("Cmd.CommandHelp");
+    }
+
+    private void OnDalamudLanguageChanged(string language)
+    {
+        if (Config.Language == AppLanguage.Auto)
+            ApplyLanguage(language);
     }
 
     private void OnCommand(string command, string args)
@@ -511,6 +519,7 @@ public sealed class Plugin : IDalamudPlugin
 
     public void Dispose()
     {
+        PluginInterface.LanguageChanged -= OnDalamudLanguageChanged;
         RetentionCleanupService.Dispose();
         AutoDutyRecordingService.Dispose();
         RecordingService.Dispose();

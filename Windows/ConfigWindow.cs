@@ -172,7 +172,7 @@ internal sealed class ConfigWindow : Window
         {
             config.Language = langValues[langIdx];
             SaveConfig(config);
-            Loc.Initialize(config.Language, Plugin.PluginInterface.UiLanguage);
+            _plugin.ApplyLanguage(Plugin.PluginInterface.UiLanguage);
         }
 
         ImGui.Separator();

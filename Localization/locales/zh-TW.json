@@ -169,6 +169,7 @@
   "Cmd.OverlayUsage": "用法: overlay on | off | toggle | status",
   "Cmd.OverlayOn": "錄製 Dalamud 介面已開啟，下次錄製生效。",
   "Cmd.OverlayOff": "錄製 Dalamud 介面已關閉，下次錄製生效。",
+  "Cmd.CommandHelp": "Pocket Recorder 指令：start、end、toggle、status、list、autorecord on/off/toggle、floating on/off/toggle、fps、bitrate、audio、mic、overlay、output、config、help。",
   "Cmd.HelpLine1": "指令: start, end, toggle, status, config, output",
   "Cmd.HelpLine2": "錄影清單: list",
   "Cmd.HelpLine3": "自動錄製: autorecord on/off/toggle/status",

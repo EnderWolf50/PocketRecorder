@@ -169,6 +169,7 @@
   "Cmd.OverlayUsage": "使用法: overlay on | off | toggle | status",
   "Cmd.OverlayOn": "Dalamud UI 録画を有効にしました。次回録画から反映されます。",
   "Cmd.OverlayOff": "Dalamud UI 録画を無効にしました。次回録画から反映されます。",
+  "Cmd.CommandHelp": "Pocket Recorder のコマンド：start、end、toggle、status、list、autorecord on/off/toggle、floating on/off/toggle、fps、bitrate、audio、mic、overlay、output、config、help。",
   "Cmd.HelpLine1": "コマンド: start, end, toggle, status, config, output",
   "Cmd.HelpLine2": "録画リスト: list",
   "Cmd.HelpLine3": "自動録画: autorecord on/off/toggle/status",
